@@ -1,0 +1,308 @@
+playerId,posicion_bloqueo,n_bloqueos,recurso_principal,pct_principal,pct_show,pct_soft,pct_switch,pct_ice,pct_blitz,pct_none,pct_over,pct_under
+15362,Defensor del bloqueador,3,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+15362,Defensor del base (bloqueo),9,over,66.7,0.0,0.0,11.1,0.0,0.0,0.0,66.7,22.2
+15369,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+15369,Defensor del base (bloqueo),18,over,94.4,0.0,0.0,0.0,0.0,0.0,0.0,94.4,5.6
+35852,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+35852,Defensor del base (bloqueo),4,over,75.0,0.0,0.0,25.0,0.0,0.0,0.0,75.0,0.0
+30735,Defensor del bloqueador,6,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+30735,Defensor del base (bloqueo),16,over,68.8,0.0,0.0,18.8,0.0,0.0,0.0,68.8,12.5
+34832,Defensor del bloqueador,17,soft,47.1,29.4,47.1,17.6,5.9,0.0,0.0,0.0,0.0
+24597,Defensor del bloqueador,25,soft,56.0,32.0,56.0,8.0,4.0,0.0,0.0,0.0,0.0
+24598,Defensor del bloqueador,5,show,60.0,60.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0
+24598,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+34838,Defensor del bloqueador,11,soft,54.5,36.4,54.5,9.1,0.0,0.0,0.0,0.0,0.0
+34838,Defensor del base (bloqueo),2,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+15394,Defensor del bloqueador,3,show,66.7,66.7,0.0,33.3,0.0,0.0,0.0,0.0,0.0
+15394,Defensor del base (bloqueo),26,over,65.4,0.0,0.0,23.1,3.8,0.0,0.0,65.4,7.7
+34854,Defensor del base (bloqueo),16,over,62.5,0.0,0.0,18.8,0.0,0.0,0.0,62.5,18.8
+58436,Defensor del base (bloqueo),14,over,85.7,0.0,0.0,0.0,0.0,0.0,0.0,85.7,14.3
+18503,Defensor del bloqueador,18,soft,61.1,16.7,61.1,16.7,0.0,0.0,5.6,0.0,0.0
+18503,Defensor del base (bloqueo),2,switch,50.0,0.0,0.0,50.0,0.0,0.0,0.0,50.0,0.0
+34896,Defensor del bloqueador,17,soft,35.3,23.5,35.3,35.3,0.0,0.0,5.9,0.0,0.0
+34896,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59475,Defensor del base (bloqueo),6,under,50.0,0.0,0.0,33.3,0.0,0.0,0.0,16.7,50.0
+34905,Defensor del bloqueador,7,soft,57.1,28.6,57.1,14.3,0.0,0.0,0.0,0.0,0.0
+18522,Defensor del bloqueador,4,switch,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+18522,Defensor del base (bloqueo),4,switch,50.0,0.0,0.0,50.0,0.0,0.0,0.0,25.0,25.0
+15452,Defensor del bloqueador,2,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+15452,Defensor del base (bloqueo),9,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+18534,Defensor del bloqueador,2,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+18534,Defensor del base (bloqueo),8,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+34919,Defensor del bloqueador,3,show,33.3,33.3,33.3,33.3,0.0,0.0,0.0,0.0,0.0
+34919,Defensor del base (bloqueo),20,over,75.0,0.0,0.0,15.0,0.0,0.0,0.0,75.0,10.0
+58474,Defensor del base (bloqueo),45,over,84.4,0.0,0.0,4.4,0.0,2.2,0.0,84.4,8.9
+24684,Defensor del bloqueador,2,show,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+24684,Defensor del base (bloqueo),14,over,42.9,0.0,0.0,35.7,0.0,0.0,0.0,42.9,21.4
+61550,Defensor del base (bloqueo),19,under,52.6,0.0,0.0,0.0,5.3,0.0,0.0,42.1,52.6
+15487,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+15487,Defensor del base (bloqueo),14,over,78.6,0.0,0.0,7.1,0.0,0.0,0.0,78.6,14.3
+34943,Defensor del base (bloqueo),28,over,75.0,0.0,0.0,10.7,0.0,0.0,0.0,75.0,14.3
+34945,Defensor del base (bloqueo),27,over,63.0,0.0,0.0,14.8,0.0,0.0,0.0,63.0,22.2
+59527,Defensor del bloqueador,2,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+34962,Defensor del bloqueador,19,show,36.8,36.8,31.6,31.6,0.0,0.0,0.0,0.0,0.0
+34982,Defensor del bloqueador,2,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+34982,Defensor del base (bloqueo),42,over,69.0,0.0,0.0,7.1,2.4,0.0,0.0,69.0,21.4
+31918,Defensor del bloqueador,7,show,57.1,57.1,42.9,0.0,0.0,0.0,0.0,0.0,0.0
+31918,Defensor del base (bloqueo),1,blitz,100.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0
+34992,Defensor del bloqueador,3,soft,66.7,0.0,66.7,0.0,33.3,0.0,0.0,0.0,0.0
+34992,Defensor del base (bloqueo),8,over,37.5,0.0,0.0,25.0,25.0,0.0,0.0,37.5,12.5
+36019,Defensor del bloqueador,46,soft,76.1,21.7,76.1,2.2,0.0,0.0,0.0,0.0,0.0
+28857,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+28857,Defensor del base (bloqueo),5,over,60.0,0.0,0.0,20.0,0.0,0.0,0.0,60.0,20.0
+22724,Defensor del bloqueador,8,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+22729,Defensor del base (bloqueo),13,under,38.5,0.0,0.0,23.1,0.0,0.0,0.0,38.5,38.5
+35028,Defensor del bloqueador,2,switch,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+35028,Defensor del base (bloqueo),4,over,75.0,0.0,0.0,25.0,0.0,0.0,0.0,75.0,0.0
+22740,Defensor del bloqueador,22,show,68.2,68.2,27.3,4.5,0.0,0.0,0.0,0.0,0.0
+94471,Defensor del bloqueador,12,soft,75.0,8.3,75.0,16.7,0.0,0.0,0.0,0.0,0.0
+15630,Defensor del bloqueador,24,soft,54.2,41.7,54.2,4.2,0.0,0.0,0.0,0.0,0.0
+15630,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,50.0
+35096,Defensor del bloqueador,10,soft,40.0,30.0,40.0,30.0,0.0,0.0,0.0,0.0,0.0
+35096,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+22847,Defensor del bloqueador,11,show,63.6,63.6,36.4,0.0,0.0,0.0,0.0,0.0,0.0
+22847,Defensor del base (bloqueo),13,over,76.9,0.0,0.0,7.7,0.0,0.0,0.0,76.9,15.4
+15680,Defensor del bloqueador,2,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+15680,Defensor del base (bloqueo),2,switch,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,50.0
+28010,Defensor del bloqueador,8,soft,75.0,25.0,75.0,0.0,0.0,0.0,0.0,0.0,0.0
+22895,Defensor del base (bloqueo),23,over,56.5,0.0,0.0,13.0,0.0,0.0,0.0,56.5,30.4
+24949,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+24949,Defensor del base (bloqueo),9,over,66.7,0.0,0.0,22.2,0.0,0.0,0.0,66.7,11.1
+28032,Defensor del bloqueador,35,soft,45.7,34.3,45.7,20.0,0.0,0.0,0.0,0.0,0.0
+58771,Defensor del bloqueador,5,switch,40.0,40.0,20.0,40.0,0.0,0.0,0.0,0.0,0.0
+58771,Defensor del base (bloqueo),2,switch,50.0,0.0,0.0,50.0,0.0,0.0,0.0,50.0,0.0
+35222,Defensor del bloqueador,21,show,38.1,38.1,33.3,28.6,0.0,0.0,0.0,0.0,0.0
+35222,Defensor del base (bloqueo),4,switch,75.0,0.0,0.0,75.0,0.0,0.0,0.0,25.0,0.0
+59104,Defensor del base (bloqueo),33,over,78.8,0.0,0.0,0.0,0.0,3.0,0.0,78.8,18.2
+15780,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+15780,Defensor del base (bloqueo),8,over,62.5,0.0,0.0,25.0,0.0,0.0,0.0,62.5,12.5
+446,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+446,Defensor del base (bloqueo),4,under,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+8673,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+8673,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+24056,Defensor del bloqueador,8,switch,50.0,25.0,25.0,50.0,0.0,0.0,0.0,0.0,0.0
+28155,Defensor del bloqueador,6,switch,50.0,33.3,16.7,50.0,0.0,0.0,0.0,0.0,0.0
+28155,Defensor del base (bloqueo),1,under,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+35326,Defensor del bloqueador,8,show,62.5,62.5,25.0,12.5,0.0,0.0,0.0,0.0,0.0
+35326,Defensor del base (bloqueo),3,switch,66.7,0.0,0.0,66.7,0.0,0.0,0.0,0.0,33.3
+63998,Defensor del bloqueador,1,none,100.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0
+63998,Defensor del base (bloqueo),5,over,80.0,0.0,0.0,20.0,0.0,0.0,0.0,80.0,0.0
+23056,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+23056,Defensor del base (bloqueo),13,over,84.6,0.0,0.0,0.0,0.0,0.0,0.0,84.6,15.4
+35376,Defensor del bloqueador,3,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+35376,Defensor del base (bloqueo),7,over,42.9,0.0,0.0,14.3,0.0,0.0,0.0,42.9,42.9
+11845,Defensor del bloqueador,8,show,50.0,50.0,25.0,25.0,0.0,0.0,0.0,0.0,0.0
+11845,Defensor del base (bloqueo),4,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+35402,Defensor del bloqueador,3,switch,33.3,33.3,33.3,33.3,0.0,0.0,0.0,0.0,0.0
+35402,Defensor del base (bloqueo),4,under,75.0,0.0,0.0,25.0,0.0,0.0,0.0,0.0,75.0
+32336,Defensor del bloqueador,3,show,66.7,66.7,33.3,0.0,0.0,0.0,0.0,0.0,0.0
+32336,Defensor del base (bloqueo),28,over,60.7,0.0,0.0,17.9,0.0,0.0,0.0,60.7,21.4
+28247,Defensor del bloqueador,21,soft,52.4,38.1,52.4,9.5,0.0,0.0,0.0,0.0,0.0
+28247,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+25182,Defensor del bloqueador,6,soft,50.0,33.3,50.0,16.7,0.0,0.0,0.0,0.0,0.0
+25182,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+19069,Defensor del bloqueador,19,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+35475,Defensor del base (bloqueo),2,over,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+59036,Defensor del bloqueador,3,switch,33.3,33.3,33.3,33.3,0.0,0.0,0.0,0.0,0.0
+59036,Defensor del base (bloqueo),13,over,46.2,0.0,0.0,30.8,7.7,0.0,0.0,46.2,15.4
+28336,Defensor del base (bloqueo),14,over,78.6,0.0,0.0,14.3,0.0,0.0,0.0,78.6,7.1
+25271,Defensor del bloqueador,2,switch,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+25271,Defensor del base (bloqueo),11,over,63.6,0.0,0.0,27.3,0.0,0.0,0.0,63.6,9.1
+59075,Defensor del bloqueador,6,soft,50.0,33.3,50.0,16.7,0.0,0.0,0.0,0.0,0.0
+24268,Defensor del base (bloqueo),20,over,80.0,0.0,0.0,15.0,0.0,0.0,0.0,80.0,5.0
+59089,Defensor del bloqueador,28,switch,46.4,28.6,21.4,46.4,3.6,0.0,0.0,0.0,0.0
+59089,Defensor del base (bloqueo),2,switch,50.0,0.0,0.0,50.0,0.0,0.0,0.0,50.0,0.0
+59090,Defensor del bloqueador,27,soft,59.3,18.5,59.3,11.1,11.1,0.0,0.0,0.0,0.0
+59090,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,50.0
+59091,Defensor del bloqueador,2,switch,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+59091,Defensor del base (bloqueo),3,over,66.7,0.0,0.0,0.0,33.3,0.0,0.0,66.7,0.0
+59092,Defensor del bloqueador,5,show,60.0,60.0,40.0,0.0,0.0,0.0,0.0,0.0,0.0
+59092,Defensor del base (bloqueo),2,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59093,Defensor del bloqueador,2,switch,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+59093,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59095,Defensor del bloqueador,6,soft,33.3,33.3,33.3,33.3,0.0,0.0,0.0,0.0,0.0
+59095,Defensor del base (bloqueo),9,over,77.8,0.0,0.0,22.2,0.0,0.0,0.0,77.8,0.0
+59096,Defensor del bloqueador,44,soft,65.9,22.7,65.9,6.8,0.0,0.0,4.5,0.0,0.0
+59096,Defensor del base (bloqueo),2,over,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+24280,Defensor del base (bloqueo),5,over,60.0,0.0,0.0,0.0,0.0,0.0,0.0,60.0,40.0
+59097,Defensor del base (bloqueo),9,over,66.7,0.0,0.0,22.2,0.0,0.0,0.0,66.7,11.1
+59099,Defensor del bloqueador,3,switch,66.7,33.3,0.0,66.7,0.0,0.0,0.0,0.0,0.0
+59099,Defensor del base (bloqueo),21,over,76.2,0.0,0.0,14.3,0.0,0.0,0.0,76.2,9.5
+59100,Defensor del bloqueador,3,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59100,Defensor del base (bloqueo),6,over,66.7,0.0,0.0,16.7,0.0,0.0,0.0,66.7,16.7
+59101,Defensor del bloqueador,11,soft,63.6,9.1,63.6,27.3,0.0,0.0,0.0,0.0,0.0
+59101,Defensor del base (bloqueo),2,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59102,Defensor del bloqueador,18,soft,44.4,38.9,44.4,16.7,0.0,0.0,0.0,0.0,0.0
+59102,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+59103,Defensor del bloqueador,49,show,67.3,67.3,18.4,12.2,0.0,2.0,0.0,0.0,0.0
+59103,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59098,Defensor del base (bloqueo),6,over,83.3,0.0,0.0,0.0,0.0,0.0,0.0,83.3,16.7
+59105,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59105,Defensor del base (bloqueo),18,over,66.7,0.0,0.0,33.3,0.0,0.0,0.0,66.7,0.0
+59106,Defensor del bloqueador,26,show,76.9,76.9,15.4,7.7,0.0,0.0,0.0,0.0,0.0
+59107,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59107,Defensor del base (bloqueo),7,over,57.1,0.0,0.0,42.9,0.0,0.0,0.0,57.1,0.0
+59108,Defensor del bloqueador,4,soft,50.0,25.0,50.0,25.0,0.0,0.0,0.0,0.0,0.0
+59108,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+31457,Defensor del bloqueador,3,show,66.7,66.7,0.0,33.3,0.0,0.0,0.0,0.0,0.0
+31457,Defensor del base (bloqueo),5,over,40.0,0.0,0.0,20.0,0.0,0.0,0.0,40.0,40.0
+59110,Defensor del bloqueador,44,soft,52.3,38.6,52.3,9.1,0.0,0.0,0.0,0.0,0.0
+28390,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+28390,Defensor del base (bloqueo),7,over,57.1,0.0,0.0,0.0,0.0,0.0,0.0,57.1,42.9
+59112,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59112,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+59113,Defensor del bloqueador,4,show,50.0,50.0,25.0,25.0,0.0,0.0,0.0,0.0,0.0
+59113,Defensor del base (bloqueo),5,under,60.0,0.0,0.0,20.0,0.0,0.0,0.0,20.0,60.0
+59114,Defensor del bloqueador,2,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59115,Defensor del bloqueador,2,soft,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+59115,Defensor del base (bloqueo),2,over,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+59116,Defensor del bloqueador,2,switch,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+59116,Defensor del base (bloqueo),13,over,76.9,0.0,0.0,0.0,0.0,0.0,0.0,76.9,23.1
+59117,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+25326,Defensor del bloqueador,7,show,71.4,71.4,28.6,0.0,0.0,0.0,0.0,0.0,0.0
+59119,Defensor del bloqueador,14,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59118,Defensor del bloqueador,28,soft,60.7,35.7,60.7,3.6,0.0,0.0,0.0,0.0,0.0
+59118,Defensor del base (bloqueo),4,over,75.0,0.0,0.0,0.0,0.0,0.0,0.0,75.0,25.0
+59120,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59120,Defensor del base (bloqueo),12,over,75.0,0.0,0.0,0.0,0.0,0.0,0.0,75.0,25.0
+59122,Defensor del bloqueador,14,show,64.3,64.3,14.3,21.4,0.0,0.0,0.0,0.0,0.0
+59122,Defensor del base (bloqueo),13,over,46.2,0.0,0.0,23.1,0.0,0.0,0.0,46.2,30.8
+59121,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59121,Defensor del base (bloqueo),1,under,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+59124,Defensor del bloqueador,13,show,61.5,61.5,15.4,23.1,0.0,0.0,0.0,0.0,0.0
+59123,Defensor del base (bloqueo),20,over,70.0,0.0,0.0,20.0,0.0,0.0,0.0,70.0,10.0
+59126,Defensor del bloqueador,11,show,81.8,81.8,9.1,9.1,0.0,0.0,0.0,0.0,0.0
+59127,Defensor del bloqueador,34,show,55.9,55.9,32.4,11.8,0.0,0.0,0.0,0.0,0.0
+59127,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59125,Defensor del base (bloqueo),3,under,33.3,0.0,0.0,33.3,0.0,0.0,0.0,33.3,33.3
+28410,Defensor del bloqueador,2,soft,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+28410,Defensor del base (bloqueo),16,over,62.5,0.0,0.0,6.2,0.0,0.0,0.0,62.5,31.2
+59131,Defensor del bloqueador,2,soft,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+59132,Defensor del bloqueador,28,show,39.3,39.3,39.3,21.4,0.0,0.0,0.0,0.0,0.0
+59133,Defensor del bloqueador,6,soft,66.7,0.0,66.7,33.3,0.0,0.0,0.0,0.0,0.0
+59133,Defensor del base (bloqueo),3,switch,66.7,0.0,0.0,66.7,0.0,0.0,0.0,33.3,0.0
+35581,Defensor del bloqueador,5,switch,60.0,20.0,20.0,60.0,0.0,0.0,0.0,0.0,0.0
+35581,Defensor del base (bloqueo),19,over,73.7,0.0,0.0,10.5,0.0,0.0,0.0,73.7,15.8
+59135,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59135,Defensor del base (bloqueo),22,over,72.7,0.0,0.0,9.1,4.5,0.0,0.0,72.7,13.6
+59136,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59136,Defensor del base (bloqueo),7,over,85.7,0.0,0.0,14.3,0.0,0.0,0.0,85.7,0.0
+59137,Defensor del bloqueador,5,soft,40.0,20.0,40.0,40.0,0.0,0.0,0.0,0.0,0.0
+59138,Defensor del bloqueador,24,show,45.8,45.8,33.3,12.5,8.3,0.0,0.0,0.0,0.0
+59134,Defensor del base (bloqueo),15,over,73.3,0.0,0.0,20.0,0.0,0.0,0.0,73.3,6.7
+59139,Defensor del base (bloqueo),11,over,54.5,0.0,0.0,27.3,9.1,0.0,0.0,54.5,9.1
+59141,Defensor del bloqueador,12,show,58.3,58.3,41.7,0.0,0.0,0.0,0.0,0.0,0.0
+59140,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+59143,Defensor del bloqueador,24,show,75.0,75.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0
+59144,Defensor del bloqueador,2,show,50.0,50.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0
+59144,Defensor del base (bloqueo),18,over,83.3,0.0,0.0,0.0,0.0,0.0,0.0,83.3,16.7
+59142,Defensor del base (bloqueo),25,over,92.0,0.0,0.0,0.0,0.0,0.0,0.0,92.0,8.0
+59146,Defensor del base (bloqueo),20,over,75.0,0.0,0.0,15.0,0.0,0.0,0.0,75.0,10.0
+59147,Defensor del bloqueador,42,soft,78.6,16.7,78.6,2.4,2.4,0.0,0.0,0.0,0.0
+59147,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59148,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59149,Defensor del base (bloqueo),1,ice,100.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+59151,Defensor del bloqueador,2,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59151,Defensor del base (bloqueo),38,over,81.6,0.0,0.0,10.5,2.6,0.0,0.0,81.6,5.3
+59152,Defensor del bloqueador,15,soft,66.7,6.7,66.7,20.0,6.7,0.0,0.0,0.0,0.0
+59153,Defensor del bloqueador,2,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59154,Defensor del base (bloqueo),11,over,63.6,0.0,0.0,9.1,9.1,0.0,0.0,63.6,18.2
+59155,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,50.0
+59156,Defensor del bloqueador,30,soft,60.0,26.7,60.0,13.3,0.0,0.0,0.0,0.0,0.0
+59156,Defensor del base (bloqueo),2,under,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+59157,Defensor del bloqueador,31,soft,51.6,35.5,51.6,12.9,0.0,0.0,0.0,0.0,0.0
+59158,Defensor del bloqueador,4,soft,50.0,25.0,50.0,25.0,0.0,0.0,0.0,0.0,0.0
+59158,Defensor del base (bloqueo),15,over,80.0,0.0,0.0,13.3,0.0,0.0,0.0,80.0,6.7
+59160,Defensor del bloqueador,6,show,33.3,33.3,16.7,33.3,16.7,0.0,0.0,0.0,0.0
+59160,Defensor del base (bloqueo),3,under,66.7,0.0,0.0,33.3,0.0,0.0,0.0,0.0,66.7
+59161,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59161,Defensor del base (bloqueo),11,over,63.6,0.0,0.0,27.3,0.0,0.0,0.0,63.6,9.1
+59162,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59162,Defensor del base (bloqueo),9,over,88.9,0.0,0.0,11.1,0.0,0.0,0.0,88.9,0.0
+59163,Defensor del bloqueador,2,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+59163,Defensor del base (bloqueo),11,over,63.6,0.0,0.0,36.4,0.0,0.0,0.0,63.6,0.0
+59164,Defensor del base (bloqueo),4,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59165,Defensor del bloqueador,28,show,53.6,53.6,42.9,3.6,0.0,0.0,0.0,0.0,0.0
+59167,Defensor del bloqueador,2,show,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+59167,Defensor del base (bloqueo),15,over,60.0,0.0,0.0,26.7,0.0,0.0,0.0,60.0,13.3
+59170,Defensor del bloqueador,30,soft,63.3,26.7,63.3,10.0,0.0,0.0,0.0,0.0,0.0
+59174,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59174,Defensor del base (bloqueo),5,over,40.0,0.0,0.0,20.0,0.0,0.0,0.0,40.0,40.0
+59175,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,50.0
+59179,Defensor del bloqueador,9,show,66.7,66.7,0.0,22.2,0.0,0.0,11.1,0.0,0.0
+59180,Defensor del base (bloqueo),3,over,66.7,0.0,0.0,33.3,0.0,0.0,0.0,66.7,0.0
+59181,Defensor del bloqueador,12,show,83.3,83.3,8.3,8.3,0.0,0.0,0.0,0.0,0.0
+59181,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59183,Defensor del base (bloqueo),27,over,81.5,0.0,0.0,3.7,0.0,0.0,0.0,81.5,14.8
+59184,Defensor del bloqueador,5,soft,60.0,20.0,60.0,20.0,0.0,0.0,0.0,0.0,0.0
+59184,Defensor del base (bloqueo),11,over,63.6,0.0,0.0,27.3,0.0,0.0,0.0,63.6,9.1
+59186,Defensor del base (bloqueo),4,over,75.0,0.0,0.0,0.0,0.0,0.0,0.0,75.0,25.0
+31539,Defensor del bloqueador,12,soft,66.7,8.3,66.7,16.7,8.3,0.0,0.0,0.0,0.0
+59188,Defensor del bloqueador,4,soft,50.0,25.0,50.0,25.0,0.0,0.0,0.0,0.0,0.0
+59188,Defensor del base (bloqueo),6,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59187,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59190,Defensor del bloqueador,2,switch,50.0,50.0,0.0,50.0,0.0,0.0,0.0,0.0,0.0
+59189,Defensor del base (bloqueo),7,over,85.7,0.0,0.0,0.0,0.0,0.0,0.0,85.7,14.3
+59192,Defensor del bloqueador,4,soft,75.0,25.0,75.0,0.0,0.0,0.0,0.0,0.0,0.0
+59191,Defensor del base (bloqueo),3,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59201,Defensor del bloqueador,2,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+59201,Defensor del base (bloqueo),2,under,50.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,50.0
+59204,Defensor del bloqueador,54,show,51.9,51.9,38.9,9.3,0.0,0.0,0.0,0.0,0.0
+59204,Defensor del base (bloqueo),1,under,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+59205,Defensor del bloqueador,2,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59205,Defensor del base (bloqueo),12,over,83.3,0.0,0.0,16.7,0.0,0.0,0.0,83.3,0.0
+59206,Defensor del bloqueador,5,soft,40.0,20.0,40.0,40.0,0.0,0.0,0.0,0.0,0.0
+59206,Defensor del base (bloqueo),8,over,75.0,0.0,0.0,25.0,0.0,0.0,0.0,75.0,0.0
+59207,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59207,Defensor del base (bloqueo),29,over,51.7,0.0,0.0,6.9,0.0,0.0,0.0,51.7,41.4
+59208,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59208,Defensor del base (bloqueo),9,over,77.8,0.0,0.0,11.1,0.0,0.0,0.0,77.8,11.1
+59211,Defensor del bloqueador,16,show,50.0,50.0,37.5,12.5,0.0,0.0,0.0,0.0,0.0
+59213,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59213,Defensor del base (bloqueo),16,over,62.5,0.0,0.0,25.0,0.0,0.0,0.0,62.5,12.5
+59214,Defensor del base (bloqueo),13,over,61.5,0.0,0.0,7.7,0.0,0.0,0.0,61.5,30.8
+59215,Defensor del bloqueador,2,show,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+59215,Defensor del base (bloqueo),11,over,90.9,0.0,0.0,0.0,0.0,0.0,0.0,90.9,9.1
+59217,Defensor del bloqueador,9,show,66.7,66.7,11.1,22.2,0.0,0.0,0.0,0.0,0.0
+59217,Defensor del base (bloqueo),3,switch,66.7,0.0,0.0,66.7,0.0,0.0,0.0,0.0,33.3
+59219,Defensor del bloqueador,2,show,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+59220,Defensor del bloqueador,2,soft,50.0,0.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0
+59220,Defensor del base (bloqueo),17,over,70.6,0.0,0.0,5.9,0.0,5.9,0.0,70.6,17.6
+59221,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59221,Defensor del base (bloqueo),5,over,80.0,0.0,0.0,20.0,0.0,0.0,0.0,80.0,0.0
+25431,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+25431,Defensor del base (bloqueo),24,over,75.0,0.0,0.0,8.3,0.0,0.0,0.0,75.0,16.7
+59227,Defensor del bloqueador,6,show,50.0,50.0,50.0,0.0,0.0,0.0,0.0,0.0,0.0
+59229,Defensor del bloqueador,5,show,60.0,60.0,20.0,20.0,0.0,0.0,0.0,0.0,0.0
+59233,Defensor del base (bloqueo),13,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+31587,Defensor del base (bloqueo),7,over,85.7,0.0,0.0,0.0,0.0,0.0,0.0,85.7,14.3
+59237,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+59237,Defensor del base (bloqueo),9,over,88.9,0.0,0.0,11.1,0.0,0.0,0.0,88.9,0.0
+59246,Defensor del base (bloqueo),3,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+35726,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59290,Defensor del bloqueador,1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59290,Defensor del base (bloqueo),22,over,63.6,0.0,0.0,13.6,4.5,0.0,0.0,63.6,18.2
+59295,Defensor del bloqueador,1,show,100.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+59295,Defensor del base (bloqueo),22,under,54.5,0.0,0.0,13.6,0.0,0.0,0.0,31.8,54.5
+59301,Defensor del bloqueador,13,soft,61.5,23.1,61.5,7.7,0.0,7.7,0.0,0.0,0.0
+59301,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+28591,Defensor del bloqueador,7,soft,71.4,28.6,71.4,0.0,0.0,0.0,0.0,0.0,0.0
+24504,Defensor del bloqueador,3,soft,66.7,33.3,66.7,0.0,0.0,0.0,0.0,0.0,0.0
+24504,Defensor del base (bloqueo),15,switch,53.3,0.0,0.0,53.3,6.7,0.0,0.0,20.0,20.0
+23482,Defensor del bloqueador,25,soft,60.0,28.0,60.0,12.0,0.0,0.0,0.0,0.0,0.0
+18363,Defensor del bloqueador,6,soft,50.0,16.7,50.0,33.3,0.0,0.0,0.0,0.0,0.0
+18363,Defensor del base (bloqueo),3,switch,66.7,0.0,0.0,66.7,0.0,0.0,0.0,0.0,33.3
+31700,Defensor del bloqueador,22,show,86.4,86.4,13.6,0.0,0.0,0.0,0.0,0.0,0.0
+35806,Defensor del base (bloqueo),5,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+19426,Defensor del bloqueador,35,show,62.9,62.9,31.4,2.9,2.9,0.0,0.0,0.0,0.0
+28648,Defensor del base (bloqueo),4,over,50.0,0.0,0.0,0.0,0.0,0.0,0.0,50.0,50.0
+35821,Defensor del bloqueador,12,show,50.0,50.0,41.7,8.3,0.0,0.0,0.0,0.0,0.0
+35821,Defensor del base (bloqueo),1,over,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0
+59374,Defensor del base (bloqueo),3,over,66.7,0.0,0.0,33.3,0.0,0.0,0.0,66.7,0.0
+15347,Defensor del base (bloqueo),35,over,54.3,0.0,0.0,5.7,0.0,0.0,0.0,54.3,40.0
+58359,Defensor del bloqueador,1,soft,100.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+58359,Defensor del base (bloqueo),5,under,60.0,0.0,0.0,0.0,0.0,0.0,0.0,40.0,60.0
+58361,Defensor del bloqueador,42,soft,42.9,38.1,42.9,19.0,0.0,0.0,0.0,0.0,0.0
+58361,Defensor del base (bloqueo),1,switch,100.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0
+59386,Defensor del bloqueador,1,blitz,100.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0
+31739,Defensor del base (bloqueo),75,over,53.3,0.0,0.0,14.7,0.0,0.0,0.0,53.3,32.0

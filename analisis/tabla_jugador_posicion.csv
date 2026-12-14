@@ -1,0 +1,237 @@
+posicion,rol,puesto,nombre,equipo,casos,media_o_pct,metrica,nota
+C,Defensor del bloqueador,1,Francisco Guerra,Lenovo Tenerife,11,-3.1639927155689604,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,2,Tryggvi Hlinason,Bilbao Basket,27,-2.1123511083380127,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,3,Willy Hernangomez,BC Barcelona,10,-3.6433617953992417,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,4,Ruben Guerrero,BC MoraBanc Andorra,5,-6.222144009150746,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,5,Youssoupha Fall,BC Barcelona,19,-3.265942327864242,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,6,Martinas Geben,Basquet Girona,20,-3.5815399028044355,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,7,Emanuel Ion Cate,CB UCAM Murcia,23,-4.0315343200265055,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,8,Zach Hankins,Coviran Granada,16,-5.8763570114932335,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,9,Jordan Sakho,Leche Rio Breogan,18,-5.573280072693756,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,10,Kaodirichi Akobundu-Ehiogu,BAXI Manresa,16,-8.195119667103391,residuo medio (negativo = mejor),5.0
+C,Defensor del bloqueador,11,Mike Tobey,Dreamland Gran Canaria,18,0.0529135539217789,residuo medio (negativo = mejor),4.0
+C,Defensor del bloqueador,12,Walter Tavares,Real Madrid,24,-0.2925722371596819,residuo medio (negativo = mejor),4.0
+C,Defensor del bloqueador,13,Khalifa Diop,Bitci Baskonia,13,-1.575657894713859,residuo medio (negativo = mejor),4.0
+C,Defensor del bloqueador,14,Kur Kuath,Dreamland Gran Canaria,20,-1.536476128768801,residuo medio (negativo = mejor),4.0
+C,Defensor del bloqueador,15,Bojan Dubljevic,Casademont Zaragoza,26,-1.6630879047190217,residuo medio (negativo = mejor),4.0
+C,Defensor del bloqueador,16,Babatunde Olumuyiwa,Coviran Granada,10,0.963410091372556,residuo medio (negativo = mejor),3.0
+C,Defensor del bloqueador,17,Bassala Bagayoko,Bilbao Basket,11,0.7085952174883597,residuo medio (negativo = mejor),3.0
+C,Defensor del bloqueador,18,Gabriel Olaseni,Casademont Zaragoza,26,0.3095348877467203,residuo medio (negativo = mejor),3.0
+C,Defensor del bloqueador,19,Moussa Diagne,CB UCAM Murcia,13,0.4386120783655016,residuo medio (negativo = mejor),3.0
+C,Defensor del bloqueador,20,Augustine Rubit,Malaga,10,0.2122793798059866,residuo medio (negativo = mejor),3.0
+C,Defensor del bloqueador,21,Grant Golden,BAXI Manresa,15,2.2237395169197653,residuo medio (negativo = mejor),2.0
+C,Defensor del bloqueador,22,Mervedi Kasekelayi Miteo,Dreamland Gran Canaria,5,4.698267349879101,residuo medio (negativo = mejor),2.0
+C,Defensor del bloqueador,23,Alex Len,Real Madrid,10,2.5696575373421533,residuo medio (negativo = mejor),2.0
+C,Defensor del bloqueador,24,Ante Tomic,Club Joventut Badalona,25,1.215645336643289,residuo medio (negativo = mejor),2.0
+C,Defensor del bloqueador,25,Danko Brankovic,Leche Rio Breogan,27,0.9301377572671168,residuo medio (negativo = mejor),2.0
+C,Defensor del bloqueador,26,Mamadi Diakite,Bitci Baskonia,8,1.402465429915658,residuo medio (negativo = mejor),2.0
+C,Defensor del bloqueador,27,Neal Sako,Valencia BC,16,7.251017497248503,residuo medio (negativo = mejor),1.0
+C,Defensor del bloqueador,28,Joel Soriano,Casademont Zaragoza,19,5.155093205599095,residuo medio (negativo = mejor),1.0
+C,Defensor del bloqueador,29,Luke Fischer,San Pablo Burgos,17,5.448051966045555,residuo medio (negativo = mejor),1.0
+C,Defensor del bloqueador,30,Giorgi Shermadini,Lenovo Tenerife,19,3.5740019658746465,residuo medio (negativo = mejor),1.0
+C,Defensor del bloqueador,31,Artem Pustovyi,BC MoraBanc Andorra,23,2.22596333538446,residuo medio (negativo = mejor),1.0
+C,Defensor del bloqueador,32,Aleksander Balcerowski,Malaga,23,2.080171417866618,residuo medio (negativo = mejor),1.0
+C,Defensor del bloqueador,33,Ethan Happ,San Pablo Burgos,17,2.3831592985753947,residuo medio (negativo = mejor),1.0
+C,Rebote (cerca del aro),1,Tryggvi Hlinason,Bilbao Basket,15,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),2,Zach Hankins,Coviran Granada,11,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),3,Grant Golden,BAXI Manresa,10,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),4,Ethan Happ,San Pablo Burgos,9,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),5,Khalifa Diop,Bitci Baskonia,9,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),6,Walter Tavares,Real Madrid,7,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),7,Luke Fischer,San Pablo Burgos,6,100.0,% rebote defensivo,5.0
+C,Rebote (cerca del aro),8,Martinas Geben,Basquet Girona,12,88.88888888888889,% rebote defensivo,4.0
+C,Rebote (cerca del aro),9,Youssoupha Fall,BC Barcelona,13,87.5,% rebote defensivo,4.0
+C,Rebote (cerca del aro),10,Artem Pustovyi,BC MoraBanc Andorra,12,85.71428571428571,% rebote defensivo,4.0
+C,Rebote (cerca del aro),11,Emanuel Ion Cate,CB UCAM Murcia,11,80.0,% rebote defensivo,4.0
+C,Rebote (cerca del aro),12,Giorgi Shermadini,Lenovo Tenerife,10,75.0,% rebote defensivo,4.0
+C,Rebote (cerca del aro),13,Ante Tomic,Club Joventut Badalona,11,71.42857142857143,% rebote defensivo,3.0
+C,Rebote (cerca del aro),14,Kaodirichi Akobundu-Ehiogu,BAXI Manresa,5,66.66666666666667,% rebote defensivo,3.0
+C,Rebote (cerca del aro),15,Archange Izaw Bolavie,BAXI Manresa,5,66.66666666666667,% rebote defensivo,3.0
+C,Rebote (cerca del aro),16,Neal Sako,Valencia BC,7,66.66666666666667,% rebote defensivo,3.0
+C,Rebote (cerca del aro),17,Joel Soriano,Casademont Zaragoza,7,66.66666666666667,% rebote defensivo,2.0
+C,Rebote (cerca del aro),18,Kur Kuath,Dreamland Gran Canaria,17,66.66666666666667,% rebote defensivo,2.0
+C,Rebote (cerca del aro),19,Mamadi Diakite,Bitci Baskonia,6,60.0,% rebote defensivo,2.0
+C,Rebote (cerca del aro),20,Aleksander Balcerowski,Malaga,9,57.142857142857146,% rebote defensivo,2.0
+C,Rebote (cerca del aro),21,Juan Fernandez,Basquet Girona,6,50.0,% rebote defensivo,2.0
+C,Rebote (cerca del aro),22,Mike Tobey,Dreamland Gran Canaria,14,57.142857142857146,% rebote defensivo,2.0
+C,Rebote (cerca del aro),23,Babatunde Olumuyiwa,Coviran Granada,10,50.0,% rebote defensivo,1.0
+C,Rebote (cerca del aro),24,Bojan Dubljevic,Casademont Zaragoza,11,50.0,% rebote defensivo,1.0
+C,Rebote (cerca del aro),25,Gabriel Olaseni,Casademont Zaragoza,12,50.0,% rebote defensivo,1.0
+C,Rebote (cerca del aro),26,Bassala Bagayoko,Bilbao Basket,6,33.333333333333336,% rebote defensivo,1.0
+C,Rebote (cerca del aro),27,Jordan Sakho,Leche Rio Breogan,7,33.333333333333336,% rebote defensivo,1.0
+C,Rebote (cerca del aro),28,Bakary Dibba,Leche Rio Breogan,15,42.85714285714285,% rebote defensivo,1.0
+C,Rebote (cerca del aro),29,Danko Brankovic,Leche Rio Breogan,12,33.333333333333336,% rebote defensivo,1.0
+C,Rebote (cerca del aro),30,Augustine Rubit,Malaga,5,0.0,% rebote defensivo,1.0
+PF,Defensor de base,1,Yves Pons,BC MoraBanc Andorra,7,-1.828822636504492,residuo medio (negativo = mejor),4.0
+PF,Defensor del bloqueador,1,Chuma Okeke,Real Madrid,7,-7.42536403500413,residuo medio (negativo = mejor),5.0
+PF,Defensor del bloqueador,2,Luka Bozic,Coviran Granada,6,-9.704904369743996,residuo medio (negativo = mejor),5.0
+PF,Defensor del bloqueador,3,Devin Robinson,Casademont Zaragoza,15,0.060276430728508,residuo medio (negativo = mejor),4.0
+PF,Defensor del bloqueador,4,Trey Lyles,Real Madrid,7,-0.1673083251631081,residuo medio (negativo = mejor),4.0
+PF,Defensor del bloqueador,5,Nikola Maric,Basquet Girona,13,-0.5613249903327959,residuo medio (negativo = mejor),4.0
+PF,Defensor del bloqueador,6,James Webb,Malaga,5,-3.110570647019313,residuo medio (negativo = mejor),4.0
+PF,Defensor del bloqueador,7,Usman Garuba Alari,Real Madrid,10,-1.9152876803382348,residuo medio (negativo = mejor),4.0
+PF,Defensor del bloqueador,8,Jermaine Samuels,San Pablo Burgos,5,1.793333638560282,residuo medio (negativo = mejor),3.0
+PF,Defensor del bloqueador,9,Justin McKoy,BC MoraBanc Andorra,6,1.148592234325319,residuo medio (negativo = mejor),3.0
+PF,Defensor del bloqueador,10,Marcis Steinbergs,BAXI Manresa,10,0.6933220409572712,residuo medio (negativo = mejor),3.0
+PF,Defensor del bloqueador,11,Pierre Pelos,Dreamland Gran Canaria,19,0.4623056688235972,residuo medio (negativo = mejor),3.0
+PF,Defensor del bloqueador,12,Dragan Apic,Leche Rio Breogan,26,0.3939293767088771,residuo medio (negativo = mejor),3.0
+PF,Defensor del bloqueador,13,Emir Sulejmanovic,Malaga,5,4.096659636930139,residuo medio (negativo = mejor),2.0
+PF,Defensor del bloqueador,14,Michael Ruzic,Club Joventut Badalona,13,1.7807201238514772,residuo medio (negativo = mejor),2.0
+PF,Defensor del bloqueador,15,Nathan Reuvers,Valencia BC,15,1.181149310142693,residuo medio (negativo = mejor),2.0
+PF,Defensor del bloqueador,16,Yves Pons,BC MoraBanc Andorra,10,6.684803983717617,residuo medio (negativo = mejor),1.0
+PF,Defensor del bloqueador,17,Chimezie Metu,Dreamland Gran Canaria,10,6.518594939074463,residuo medio (negativo = mejor),1.0
+PF,Defensor del bloqueador,18,Luke Petrasek,Bilbao Basket,10,3.30554227299773,residuo medio (negativo = mejor),1.0
+PF,Defensor del bloqueador,19,Jaime Pradilla,Valencia BC,9,3.272009952367766,residuo medio (negativo = mejor),1.0
+PF,Rebote (cerca del aro),1,Jermaine Samuels,San Pablo Burgos,9,100.0,% rebote defensivo,5.0
+PF,Rebote (cerca del aro),2,Chuma Okeke,Real Madrid,8,100.0,% rebote defensivo,5.0
+PF,Rebote (cerca del aro),3,Marcis Steinbergs,BAXI Manresa,8,100.0,% rebote defensivo,5.0
+PF,Rebote (cerca del aro),4,Luka Bozic,Coviran Granada,8,100.0,% rebote defensivo,5.0
+PF,Rebote (cerca del aro),5,James Webb,Malaga,7,100.0,% rebote defensivo,5.0
+PF,Rebote (cerca del aro),6,Luke Petrasek,Bilbao Basket,6,100.0,% rebote defensivo,4.0
+PF,Rebote (cerca del aro),7,Justin McKoy,BC MoraBanc Andorra,5,100.0,% rebote defensivo,4.0
+PF,Rebote (cerca del aro),8,Michael Ruzic,Club Joventut Badalona,7,80.0,% rebote defensivo,4.0
+PF,Rebote (cerca del aro),9,Clement Frisch,Bitci Baskonia,5,75.0,% rebote defensivo,3.0
+PF,Rebote (cerca del aro),10,Trey Lyles,Real Madrid,5,66.66666666666667,% rebote defensivo,3.0
+PF,Rebote (cerca del aro),11,Aaron Doornekamp,Lenovo Tenerife,6,66.66666666666667,% rebote defensivo,3.0
+PF,Rebote (cerca del aro),12,Jaime Pradilla,Valencia BC,11,66.66666666666667,% rebote defensivo,2.0
+PF,Rebote (cerca del aro),13,Pierre Pelos,Dreamland Gran Canaria,17,66.66666666666667,% rebote defensivo,2.0
+PF,Rebote (cerca del aro),14,Dragan Apic,Leche Rio Breogan,20,66.66666666666667,% rebote defensivo,2.0
+PF,Rebote (cerca del aro),15,Braxton Key,Valencia BC,6,50.0,% rebote defensivo,2.0
+PF,Rebote (cerca del aro),16,Nathan Reuvers,Valencia BC,8,50.0,% rebote defensivo,1.0
+PF,Rebote (cerca del aro),17,Mihajlo Andric,Leche Rio Breogan,10,50.0,% rebote defensivo,1.0
+PF,Rebote (cerca del aro),18,Devin Robinson,Casademont Zaragoza,13,40.0,% rebote defensivo,1.0
+PF,Rebote (cerca del aro),19,Nikola Maric,Basquet Girona,8,25.0,% rebote defensivo,1.0
+PF,Rebote (cerca del aro),20,Killian Tillie,Malaga,5,0.0,% rebote defensivo,1.0
+PF,Rebote (cerca del aro),21,Louis Olinde,BAXI Manresa,6,0.0,% rebote defensivo,1.0
+PG,Ayuda fuerte,1,DeWayne Russell,Leche Rio Breogan,6,-5.6761139863762535,residuo medio (negativo = mejor),5.0
+PG,Ayuda fuerte,2,Juan Ignacio Marcos,BC Barcelona,5,-7.070641389782836,residuo medio (negativo = mejor),5.0
+PG,Ayuda fuerte,3,Theo Maledon,Real Madrid,8,-3.4941557527290845,residuo medio (negativo = mejor),4.0
+PG,Ayuda fuerte,4,Dominik Mavra,Leche Rio Breogan,5,-5.455265148042274,residuo medio (negativo = mejor),4.0
+PG,Ayuda fuerte,5,Trae Bell-Haynes,Casademont Zaragoza,5,-4.743925036787114,residuo medio (negativo = mejor),3.0
+PG,Ayuda fuerte,6,Juan Nunez Garcia,BC Barcelona,5,-0.4591587001037069,residuo medio (negativo = mejor),2.0
+PG,Ayuda fuerte,7,Jon Axel Gudmundsson,San Pablo Burgos,6,-3.083110973568951,residuo medio (negativo = mejor),2.0
+PG,Ayuda fuerte,8,Raul Neto,San Pablo Burgos,7,8.455681577400544,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,1,Derek Ryan Needham,Basquet Girona,11,-3.2501152614307505,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,2,Melwin Jan Pantzar,Bilbao Basket,23,-2.467579617278852,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,3,Michael Forrest,CB UCAM Murcia,6,-6.044860435504563,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,4,Jonathan Rousselle,Coviran Granada,11,-3.948560230952256,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,5,Facundo Campazzo,Real Madrid,15,-3.342192570629216,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,6,Hugo Benitez,BAXI Manresa,14,-4.577602715738651,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,7,David Dejulius,CB UCAM Murcia,18,-4.538202100470004,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,8,Jordan Walker,Leche Rio Breogan,5,-14.09351326578402,residuo medio (negativo = mejor),5.0
+PG,Defensor de base,9,Alberto Diaz,Malaga,13,-0.9180939089584462,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,10,Marco Spissu,Casademont Zaragoza,19,-0.895273011877492,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,11,Bruno Fitipaldo,Lenovo Tenerife,9,-1.6870255632057594,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,12,Otis Livingston II,Basquet Girona,9,-1.7727298773141476,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,13,Juan Ignacio Marcos,BC Barcelona,9,-1.9274057538854552,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,14,Juan Nunez Garcia,BC Barcelona,11,-2.4348385121598626,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,15,Dominik Mavra,Leche Rio Breogan,20,-1.8164927273633733,residuo medio (negativo = mejor),4.0
+PG,Defensor de base,16,Ludvig Hakanson,Club Joventut Badalona,14,0.4915029924043418,residuo medio (negativo = mejor),3.0
+PG,Defensor de base,17,Andres Feliz Sarita,Real Madrid,15,0.3703075950359692,residuo medio (negativo = mejor),3.0
+PG,Defensor de base,18,Jon Axel Gudmundsson,San Pablo Burgos,8,0.350452858352591,residuo medio (negativo = mejor),3.0
+PG,Defensor de base,19,Arturs Kurucs,Leche Rio Breogan,14,-0.2526260749812485,residuo medio (negativo = mejor),3.0
+PG,Defensor de base,20,Rafael Villar Cornago,Bitci Baskonia,6,-1.170264877092999,residuo medio (negativo = mejor),3.0
+PG,Defensor de base,21,DeWayne Russell,Leche Rio Breogan,29,-0.5264179760408356,residuo medio (negativo = mejor),3.0
+PG,Defensor de base,22,Marcelinho Huertas,Lenovo Tenerife,10,2.358920320624496,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,23,Andrew Albicy,Dreamland Gran Canaria,10,1.6934618877012195,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,24,Ziga Samar,Dreamland Gran Canaria,5,2.6462130707446128,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,25,Brandon Jefferson,Dreamland Gran Canaria,11,1.315700818358907,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,26,Theo Maledon,Real Madrid,12,1.167277889090841,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,27,Daniel Perez,BAXI Manresa,11,0.9865384307011376,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,28,Jean Claudio Montero,Valencia BC,10,0.9594247030743212,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,29,Jonah Radebaugh,CB UCAM Murcia,7,1.2039014231488447,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,30,Micah Speight,Coviran Granada,10,0.9194242034206552,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,31,Patty Mills,Lenovo Tenerife,13,0.6785230097628365,residuo medio (negativo = mejor),2.0
+PG,Defensor de base,32,Raul Neto,San Pablo Burgos,18,9.036911518872332,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,33,Kendrick Perry,Malaga,10,9.504763849931916,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,34,Carlos Alocen,Dreamland Gran Canaria,11,4.970055992074774,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,35,Omari Moore,Valencia BC,10,4.262729996038288,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,36,Trae Bell-Haynes,Casademont Zaragoza,38,1.9425504149166573,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,37,Ricky Rubio,Club Joventut Badalona,16,2.4878832449060067,residuo medio (negativo = mejor),1.0
+PG,Defensor de base,38,Trent Forrest,Bitci Baskonia,9,2.9388367841953342,residuo medio (negativo = mejor),1.0
+PG,Defensor del bloqueador,1,Marcelinho Huertas,Lenovo Tenerife,9,0.8884042070094126,residuo medio (negativo = mejor),3.0
+PG,Rebote (cerca del aro),1,Carlos Alocen,Dreamland Gran Canaria,6,100.0,% rebote defensivo,5.0
+PG,Rebote (cerca del aro),2,Jon Axel Gudmundsson,San Pablo Burgos,6,100.0,% rebote defensivo,4.0
+PG,Rebote (cerca del aro),3,Ricky Rubio,Club Joventut Badalona,6,100.0,% rebote defensivo,4.0
+PG,Rebote (cerca del aro),4,Melwin Jan Pantzar,Bilbao Basket,5,100.0,% rebote defensivo,4.0
+PG,Rebote (cerca del aro),5,Jonathan Rousselle,Coviran Granada,5,100.0,% rebote defensivo,4.0
+PG,Rebote (cerca del aro),6,Jonah Radebaugh,CB UCAM Murcia,5,80.0,% rebote defensivo,4.0
+PG,Rebote (cerca del aro),7,Trent Forrest,Bitci Baskonia,5,75.0,% rebote defensivo,3.0
+PG,Rebote (cerca del aro),8,Andres Feliz Sarita,Real Madrid,5,66.66666666666667,% rebote defensivo,3.0
+PG,Rebote (cerca del aro),9,Theo Maledon,Real Madrid,5,66.66666666666667,% rebote defensivo,3.0
+PG,Rebote (cerca del aro),10,David Dejulius,CB UCAM Murcia,8,66.66666666666667,% rebote defensivo,2.0
+PG,Rebote (cerca del aro),11,Juan Nunez Garcia,BC Barcelona,7,50.0,% rebote defensivo,2.0
+PG,Rebote (cerca del aro),12,Arturs Kurucs,Leche Rio Breogan,9,16.666666666666668,% rebote defensivo,1.0
+SF,Ayuda fuerte,1,Aleksandar Aranitovic,Leche Rio Breogan,5,-3.9685204790736255,residuo medio (negativo = mejor),3.0
+SF,Defensor de base,1,Howard Sant-Roos,CB UCAM Murcia,8,-3.287652956618771,residuo medio (negativo = mejor),5.0
+SF,Defensor de base,2,Agustin Ubal,BAXI Manresa,6,-8.15003699629358,residuo medio (negativo = mejor),5.0
+SF,Defensor de base,3,Elias Valtonen,Coviran Granada,8,-9.588599313652663,residuo medio (negativo = mejor),5.0
+SF,Defensor de base,4,Sergi Martinez Costa,Basquet Girona,5,-2.6920124652838937,residuo medio (negativo = mejor),4.0
+SF,Defensor de base,5,Timothe Luwawu-Cabarrot,Bitci Baskonia,6,0.0097765401785583,residuo medio (negativo = mejor),3.0
+SF,Defensor de base,6,Chris Duarte,Malaga,10,-0.2676449419968335,residuo medio (negativo = mejor),3.0
+SF,Defensor de base,7,Adam Hanga,Club Joventut Badalona,7,2.0565019929688395,residuo medio (negativo = mejor),2.0
+SF,Defensor de base,8,Santiago Yusta,Casademont Zaragoza,9,6.621779468242277,residuo medio (negativo = mejor),1.0
+SF,Defensor de base,9,Alberto Abalde,Real Madrid,7,6.279687742420815,residuo medio (negativo = mejor),1.0
+SF,Defensor de base,10,Aleksandar Aranitovic,Leche Rio Breogan,5,4.649252462795145,residuo medio (negativo = mejor),1.0
+SF,Defensor del bloqueador,1,Konstantin Iroslavov Kostadinov,BC MoraBanc Andorra,11,-2.303567812164079,residuo medio (negativo = mejor),4.0
+SF,Defensor del bloqueador,2,Rodions Kurucs,Bitci Baskonia,6,1.268979379157524,residuo medio (negativo = mejor),3.0
+SF,Defensor del bloqueador,3,Miguel Allen Montesdeoca,Club Joventut Badalona,9,2.808843739797633,residuo medio (negativo = mejor),2.0
+SF,Defensor del bloqueador,4,Eric Vila,Dreamland Gran Canaria,5,2.7072569521365337,residuo medio (negativo = mejor),2.0
+SF,Defensor del bloqueador,5,Eugene Omoruyi,Bitci Baskonia,5,5.9351013146351805,residuo medio (negativo = mejor),1.0
+SF,Rebote (cerca del aro),1,Miguel Allen Montesdeoca,Club Joventut Badalona,8,100.0,% rebote defensivo,5.0
+SF,Rebote (cerca del aro),2,Sergi Martinez Costa,Basquet Girona,8,100.0,% rebote defensivo,5.0
+SF,Rebote (cerca del aro),3,Howard Sant-Roos,CB UCAM Murcia,6,100.0,% rebote defensivo,5.0
+SF,Rebote (cerca del aro),4,Kameron Taylor,Valencia BC,6,100.0,% rebote defensivo,4.0
+SF,Rebote (cerca del aro),5,Aleksandar Aranitovic,Leche Rio Breogan,21,83.33333333333333,% rebote defensivo,4.0
+SF,Rebote (cerca del aro),6,Nico Brussino,Dreamland Gran Canaria,11,80.0,% rebote defensivo,4.0
+SF,Rebote (cerca del aro),7,Mindaugas Susinskas,Basquet Girona,6,80.0,% rebote defensivo,4.0
+SF,Rebote (cerca del aro),8,Agustin Ubal,BAXI Manresa,5,75.0,% rebote defensivo,3.0
+SF,Rebote (cerca del aro),9,Toni Nakic,CB UCAM Murcia,5,66.66666666666667,% rebote defensivo,3.0
+SF,Rebote (cerca del aro),10,Rokas Giedraitis,Lenovo Tenerife,5,66.66666666666667,% rebote defensivo,3.0
+SF,Rebote (cerca del aro),11,Yannick Kraag,Club Joventut Badalona,7,66.66666666666667,% rebote defensivo,2.0
+SF,Rebote (cerca del aro),12,Joel Parra Lopez,BC Barcelona,9,66.66666666666667,% rebote defensivo,2.0
+SF,Rebote (cerca del aro),13,Timothe Luwawu-Cabarrot,Bitci Baskonia,5,50.0,% rebote defensivo,2.0
+SF,Rebote (cerca del aro),14,Santiago Yusta,Casademont Zaragoza,7,33.333333333333336,% rebote defensivo,1.0
+SG,Ayuda fuerte,1,Francisco Alonso,Leche Rio Breogan,7,0.624587802728126,residuo medio (negativo = mejor),1.0
+SG,Defensor de base,1,Chase Audige,Malaga,6,-4.827693079696455,residuo medio (negativo = mejor),5.0
+SG,Defensor de base,2,Kevin Punter,BC Barcelona,6,-6.450307296278704,residuo medio (negativo = mejor),5.0
+SG,Defensor de base,3,Justin Jaworski,Bilbao Basket,10,-4.785614209415741,residuo medio (negativo = mejor),5.0
+SG,Defensor de base,4,Isaiah Wong,Dreamland Gran Canaria,23,-4.315342798469092,residuo medio (negativo = mejor),5.0
+SG,Defensor de base,5,Sergio Llull,Real Madrid,5,-15.496861661028372,residuo medio (negativo = mejor),5.0
+SG,Defensor de base,6,Jhivvan Jameel Jackson Melendez,San Pablo Burgos,8,-1.3164805879474524,residuo medio (negativo = mejor),4.0
+SG,Defensor de base,7,Nihad Dedovic,Malaga,8,-1.354784089532619,residuo medio (negativo = mejor),4.0
+SG,Defensor de base,8,Sir'Jabari Rice,BC MoraBanc Andorra,13,-1.059664724004545,residuo medio (negativo = mejor),4.0
+SG,Defensor de base,9,Joaquin Nazar Rodriguez Olivera,Casademont Zaragoza,6,-2.05279947442842,residuo medio (negativo = mejor),4.0
+SG,Defensor de base,10,Jose Francisco Ortega Soriano,BC MoraBanc Andorra,10,-1.4540902624259349,residuo medio (negativo = mejor),4.0
+SG,Defensor de base,11,Josep Busquets,Basquet Girona,6,-2.65455034987764,residuo medio (negativo = mejor),4.0
+SG,Defensor de base,12,Alfonso Plummer,BAXI Manresa,7,0.6774507572160567,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,13,Jaime Fernandez Bernabe,Lenovo Tenerife,8,0.5058659921084789,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,14,Dario Brizuela,BC Barcelona,5,0.6512048200642795,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,15,Gytis Radzevicius,Bitci Baskonia,5,0.5371235012438873,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,16,Matteo Spagnolo,Bitci Baskonia,10,-0.0347644706146034,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,17,Gonzalo Corbalan,San Pablo Burgos,10,-0.1323258437621813,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,18,Cameron Hunt,Club Joventut Badalona,13,-0.5974640548208527,residuo medio (negativo = mejor),3.0
+SG,Defensor de base,19,Darrun Hilliard,Bilbao Basket,6,3.094098911619023,residuo medio (negativo = mejor),2.0
+SG,Defensor de base,20,Aaron Best,BC MoraBanc Andorra,15,1.282722466753784,residuo medio (negativo = mejor),2.0
+SG,Defensor de base,21,Dylan Ennis,CB UCAM Murcia,5,1.6349970835926129,residuo medio (negativo = mejor),2.0
+SG,Defensor de base,22,Francisco Alonso,Leche Rio Breogan,9,1.047523600168542,residuo medio (negativo = mejor),2.0
+SG,Defensor de base,23,Kassius Robertson,Dreamland Gran Canaria,21,5.020337992820607,residuo medio (negativo = mejor),1.0
+SG,Defensor de base,24,Brancou Badio,Valencia BC,17,4.283233363930583,residuo medio (negativo = mejor),1.0
+SG,Defensor de base,25,Erik Stevenson,Casademont Zaragoza,7,5.96361482662923,residuo medio (negativo = mejor),1.0
+SG,Defensor de base,26,Margiris Normantas,Bilbao Basket,14,3.018265419787853,residuo medio (negativo = mejor),1.0
+SG,Defensor de base,27,Mark Hughes,Basquet Girona,6,3.918360125238221,residuo medio (negativo = mejor),1.0
+SG,Defensor del bloqueador,1,Dylan Ennis,CB UCAM Murcia,6,-4.2175796772817575,residuo medio (negativo = mejor),4.0
+SG,Defensor del bloqueador,2,Cameron Hunt,Club Joventut Badalona,6,2.0305027003593152,residuo medio (negativo = mejor),2.0
+SG,Rebote (cerca del aro),1,Matt Thomas,Coviran Granada,9,100.0,% rebote defensivo,5.0
+SG,Rebote (cerca del aro),2,Justin Jaworski,Bilbao Basket,7,100.0,% rebote defensivo,5.0
+SG,Rebote (cerca del aro),3,Jhivvan Jameel Jackson Melendez,San Pablo Burgos,6,100.0,% rebote defensivo,4.0
+SG,Rebote (cerca del aro),4,Aaron Best,BC MoraBanc Andorra,5,75.0,% rebote defensivo,3.0
+SG,Rebote (cerca del aro),5,Miguel Gonzalez,Casademont Zaragoza,5,75.0,% rebote defensivo,3.0
+SG,Rebote (cerca del aro),6,Darrun Hilliard,Bilbao Basket,6,66.66666666666667,% rebote defensivo,3.0
+SG,Rebote (cerca del aro),7,Dario Brizuela,BC Barcelona,6,66.66666666666667,% rebote defensivo,3.0
+SG,Rebote (cerca del aro),8,Nihad Dedovic,Malaga,7,66.66666666666667,% rebote defensivo,3.0
+SG,Rebote (cerca del aro),9,Isaiah Wong,Dreamland Gran Canaria,7,66.66666666666667,% rebote defensivo,2.0
+SG,Rebote (cerca del aro),10,Joaquin Nazar Rodriguez Olivera,Casademont Zaragoza,5,50.0,% rebote defensivo,2.0
+SG,Rebote (cerca del aro),11,Dylan Ennis,CB UCAM Murcia,6,50.0,% rebote defensivo,2.0
+SG,Rebote (cerca del aro),12,Kassius Robertson,Dreamland Gran Canaria,8,50.0,% rebote defensivo,1.0
+SG,Rebote (cerca del aro),13,Francisco Alonso,Leche Rio Breogan,11,50.0,% rebote defensivo,1.0

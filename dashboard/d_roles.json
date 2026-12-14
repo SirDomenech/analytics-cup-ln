@@ -1,0 +1,1 @@
+{"title": "Roles por jugador", "description": "Casos, media, nota y ajuste por jugador y rol. Notas solo con 15 casos o más.", "source": {"kind": "file", "url": "/_blob/aac9bfe82c1d100eef30e12ea067c078", "name": "roles_por_jugador.csv", "format": "csv"}, "fixed": true, "updated": {"at": "2026-12-14T00:00:00Z", "by": "Claude"}}

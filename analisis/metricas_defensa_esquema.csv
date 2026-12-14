@@ -1,0 +1,610 @@
+playerId,defensas,tiros_def,calidad_permitida,pts_vs_esperado,equipo,volumen_pct,esquema,nombre
+446,67,8.0,50.30856466293335,4.199788943865635,Valencia BC,10.0,Todas,Kameron Taylor
+8673,18,1.0,26.911619186401367,-12.352395488074059,CB UCAM Murcia,2.3,Todas,Zach Hicks
+11845,111,8.0,34.82379627227783,5.8054744358904795,BC MoraBanc Andorra,13.9,Todas,Justin McKoy
+15347,156,13.0,30.50794161283053,-2.9367506081415966,Dreamland Gran Canaria,12.1,Todas,Isaiah Wong
+15362,46,5.0,38.966182708740234,-5.8138435347357404,CB UCAM Murcia,5.9,Todas,Michael Forrest
+15369,103,11.0,43.856640035455875,2.902399539515505,BC MoraBanc Andorra,12.9,Todas,Sir'Jabari Rice
+15394,107,12.0,35.20471159617106,-8.200895799544082,CB UCAM Murcia,13.8,Todas,David Dejulius
+15452,59,8.0,48.91988432407379,2.411800207475378,Malaga,7.8,Todas,Chase Audige
+15487,53,6.0,39.83081372578939,1.7962923897248004,Valencia BC,7.9,Todas,Omari Moore
+15630,63,8.0,46.79330897331238,-1.1462917592281654,BAXI Manresa,8.2,Todas,Kaodirichi Akobundu-Ehiogu
+15680,70,8.0,36.525588512420654,-7.849921742566261,BC Barcelona,10.4,Todas,Miles Norris
+15780,62,12.0,48.01795268058777,3.3770075411377753,Casademont Zaragoza,4.1,Todas,Erik Stevenson
+18363,103,4.0,53.48282051086426,6.7290105237821685,San Pablo Burgos,14.3,Todas,Jermaine Samuels
+18503,82,5.0,41.736623764038086,5.958309509650294,BAXI Manresa,10.6,Todas,Grant Golden
+18522,61,4.0,30.82162716984749,-4.644204481055894,BC Barcelona,9.1,Todas,Myles Cale
+18534,52,5.0,30.76022262573242,-9.15284949923658,BAXI Manresa,6.7,Todas,Alfonso Plummer
+19069,58,2.0,50.04339027404785,-1.6779927898809923,Basquet Girona,7.4,Todas,Nikola Maric
+19426,109,6.0,60.41147486368815,7.85856519811314,Dreamland Gran Canaria,8.5,Todas,Kur Kuath
+22724,50,3.0,30.075439929962158,-19.982180646770356,Bitci Baskonia,7.6,Todas,Eugene Omoruyi
+22729,76,6.0,40.39184888203939,1.6415798403437982,Malaga,10.0,Todas,Chris Duarte
+22740,61,5.0,52.546227264404294,2.3764659365163125,Valencia BC,9.1,Todas,Nathan Reuvers
+22847,98,8.0,39.12836837768555,-2.6942145414354197,BC MoraBanc Andorra,12.2,Todas,Yves Pons
+22895,72,7.0,49.69894436427525,3.0579124064363876,San Pablo Burgos,10.0,Todas,Jhivvan Jameel Jackson Melendez
+23056,103,18.0,41.17043368021647,-1.837370737198825,Bilbao Basket,14.1,Todas,Justin Jaworski
+23482,89,9.0,42.289599100748696,-0.6626745444501465,Casademont Zaragoza,5.8,Todas,Joel Soriano
+24056,62,11.0,57.03246342052113,7.90943022721788,Malaga,8.2,Todas,Killian Tillie
+24268,71,7.0,40.56814847673689,-5.356262663941317,Bitci Baskonia,10.8,Todas,Trent Forrest
+24280,59,4.0,32.869367599487305,-3.9534568751149344,Leche Rio Breogan,3.9,Todas,Keandre Cook
+24504,48,3.0,39.2394053141276,3.810484464099924,CB UCAM Murcia,6.2,Todas,Jonah Radebaugh
+24597,48,7.0,49.11529050554548,1.9205386358883463,Bitci Baskonia,7.3,Todas,Mamadi Diakite
+24598,56,4.0,41.896270751953125,1.5639203704128875,Valencia BC,8.3,Todas,Braxton Key
+24684,102,4.0,46.3099365234375,3.405970111848733,San Pablo Burgos,14.2,Todas,Jon Axel Gudmundsson
+24949,60,7.0,36.11100333077567,1.854439585544061,Bitci Baskonia,9.1,Todas,Markus Howard
+25182,66,3.0,54.07270431518555,8.231284963906914,Dreamland Gran Canaria,5.1,Todas,Eric Vila
+25271,59,7.0,35.32644884926932,-1.446868939656982,Coviran Granada,8.1,Todas,Elias Valtonen
+25326,25,0.0,,,Coviran Granada,3.4,Todas,Ivan Aurrecoechea
+25431,67,6.0,44.75588925679525,2.314077636083487,Real Madrid,10.5,Todas,Andres Feliz Sarita
+28010,58,5.0,42.4435791015625,-0.5765162238225315,Real Madrid,9.0,Todas,Chuma Okeke
+28032,85,7.0,46.82968739100865,5.339830215411708,San Pablo Burgos,11.8,Todas,Ethan Happ
+28155,57,5.0,34.2547061920166,-0.49121957579058917,Bilbao Basket,7.8,Todas,Martin Krampelj
+28247,78,10.0,48.98313865661621,-2.726407030188961,Coviran Granada,10.7,Todas,Zach Hankins
+28336,82,9.0,42.416707568698456,-2.9311155532634365,Basquet Girona,10.4,Todas,Otis Livingston II
+28390,78,3.0,45.517812410990395,2.9122969835764985,Basquet Girona,9.9,Todas,Mark Hughes
+28410,163,8.0,39.40647006034851,1.5631220958431786,Leche Rio Breogan,10.9,Todas,Francisco Alonso
+28591,18,0.0,,,BC MoraBanc Andorra,2.2,Todas,Ruben Guerrero
+28648,45,4.0,37.240355491638184,3.6502877115433296,Coviran Granada,6.2,Todas,Travis Munnings
+28857,66,5.0,38.51782073974609,-3.7226391547587583,Casademont Zaragoza,4.3,Todas,Justin Wright-Foreman
+30735,87,8.0,44.569636821746826,2.755774801709822,Club Joventut Badalona,13.0,Todas,Cameron Hunt
+31457,50,8.0,35.22006106376648,-7.020720065026904,BC MoraBanc Andorra,6.2,Todas,Shannon Evans
+31539,71,8.0,40.98204684257507,2.59165991984323,Dreamland Gran Canaria,5.5,Todas,Chimezie Metu
+31587,54,6.0,33.69759591420492,0.6164302480641997,Valencia BC,8.0,Todas,Darius Thompson
+31700,84,5.0,43.12191658020019,-3.8961375831158778,Basquet Girona,10.6,Todas,Martinas Geben
+31739,195,18.0,43.29032950931125,3.864388564975752,Casademont Zaragoza,12.7,Todas,Trae Bell-Haynes
+31918,25,1.0,19.336013793945312,8.072604833119264,Valencia BC,3.7,Todas,Yankuba Sima
+32336,147,20.0,43.44472198486328,-0.5271975478577307,Dreamland Gran Canaria,11.4,Todas,Kassius Robertson
+34832,25,3.0,39.15985933939616,-4.113585765015263,Real Madrid,3.9,Todas,Alex Len
+34838,65,6.0,56.146154721577965,6.7413952242314545,Real Madrid,10.1,Todas,Trey Lyles
+34854,75,8.0,41.1869695186615,-6.2660100823272495,Lenovo Tenerife,10.3,Todas,Patty Mills
+34896,37,5.0,42.84701919555664,-6.914747314488112,Real Madrid,5.8,Todas,Usman Garuba Alari
+34905,44,4.0,43.00820064544678,6.869653371181453,Club Joventut Badalona,6.6,Todas,Henri Drell
+34919,75,7.0,34.16881152561733,2.8278051196943528,Real Madrid,11.7,Todas,Theo Maledon
+34943,90,11.0,41.256730339743875,2.5851896672295713,Club Joventut Badalona,13.4,Todas,Ricky Rubio
+34945,78,12.0,45.31821950276693,10.241056213630971,San Pablo Burgos,10.9,Todas,Raul Neto
+34962,49,6.0,42.15808359781901,-6.703258803404403,BC Barcelona,7.3,Todas,Willy Hernangomez
+34982,82,9.0,32.790628857082794,-1.1153969865185804,Real Madrid,12.8,Todas,Facundo Campazzo
+34992,59,5.0,34.66671142578125,-5.617697029731891,Bitci Baskonia,9.0,Todas,Timothe Luwawu-Cabarrot
+35028,116,10.0,41.839209365844724,-0.5117752004684469,Coviran Granada,16.0,Todas,Matt Thomas
+35096,63,2.0,38.77540397644043,1.0957757784762379,Bitci Baskonia,9.6,Todas,Rodions Kurucs
+35222,206,16.0,42.88988959789276,0.5860699498662201,Casademont Zaragoza,13.5,Todas,Devin Robinson
+35326,71,5.0,38.576306915283205,-5.224873713099322,Malaga,9.4,Todas,James Webb
+35376,89,7.0,49.32004383632115,6.856461508723219,Bilbao Basket,12.2,Todas,Darrun Hilliard
+35402,147,7.0,44.588061468941824,-2.841440251352793,Dreamland Gran Canaria,11.4,Todas,Nico Brussino
+35475,15,3.0,30.22762934366862,-7.082263141674204,Valencia BC,2.2,Todas,Isaac Nogues
+35581,97,12.0,46.11079589525858,0.4441297699382414,BC MoraBanc Andorra,12.1,Todas,Aaron Best
+35726,13,2.0,49.725775718688965,10.205950057950506,Real Madrid,2.0,Todas,David Kramer
+35806,90,7.0,31.81227397918701,-2.4439201593843407,BAXI Manresa,11.7,Todas,Retin Obasohan
+35821,85,5.0,34.53883361816406,0.9683575974106275,Bilbao Basket,11.7,Todas,Luke Petrasek
+35852,61,4.0,40.236313343048096,-3.8388855065663865,Casademont Zaragoza,4.0,Todas,DJ Stephens
+36019,74,7.0,46.57495880126953,-1.2983161624769244,Real Madrid,11.5,Todas,Walter Tavares
+58359,23,1.0,98.9728012084961,32.055118090408286,Malaga,3.0,Todas,Justin Cobbs
+58361,86,7.0,55.66743905203683,10.465151653546798,Casademont Zaragoza,5.6,Todas,Gabriel Olaseni
+58436,74,8.0,35.282796144485474,-7.02662122130335,Basquet Girona,9.4,Todas,Derek Ryan Needham
+58474,138,13.0,44.46556223355807,-1.712048589810744,Leche Rio Breogan,9.2,Todas,DeWayne Russell
+58771,161,12.0,51.67528740564982,7.187746400700626,Leche Rio Breogan,10.8,Todas,Mihajlo Andric
+59036,84,7.0,40.26125798906599,1.3958259623217404,CB UCAM Murcia,10.8,Todas,Howard Sant-Roos
+59075,12,3.0,35.8344669342041,-5.155920227626699,San Pablo Burgos,1.7,Todas,Augusto Lima
+59089,63,2.0,35.952096939086914,10.912854627483574,CB UCAM Murcia,8.1,Todas,Moussa Diagne
+59090,112,16.0,45.79405093193054,-0.3973816108868262,CB UCAM Murcia,14.4,Todas,Emanuel Ion Cate
+59091,69,7.0,34.53814533778599,-4.007838494469189,CB UCAM Murcia,8.9,Todas,Sander Raieste
+59092,108,2.0,38.69557762145996,-8.047953910659075,CB UCAM Murcia,13.9,Todas,Toni Nakic
+59093,15,0.0,,,CB UCAM Murcia,1.9,Todas,Wilhelm Falk
+59094,1,1.0,11.338025093078613,-6.827144064212597,CB UCAM Murcia,0.1,Todas,De La Torre Ruben Lopez
+59095,107,10.0,46.009396934509276,3.125932372758509,CB UCAM Murcia,13.8,Todas,Dylan Ennis
+59096,93,10.0,55.15204010009766,4.799321790281756,Club Joventut Badalona,13.9,Todas,Ante Tomic
+59097,50,2.0,48.26371192932129,8.31844598425624,Club Joventut Badalona,7.5,Todas,Adam Hanga
+59098,17,3.0,40.20387967427572,1.6341099105323096,Club Joventut Badalona,2.5,Todas,Guillem Vives
+59099,74,9.0,36.14885796440972,-3.6892092185711394,Club Joventut Badalona,11.0,Todas,Ludvig Hakanson
+59100,92,6.0,44.213488737742104,-1.3836513266185253,Club Joventut Badalona,13.7,Todas,Yannick Kraag
+59101,77,4.0,39.890204429626465,0.9528598237622434,Club Joventut Badalona,11.5,Todas,Miguel Allen Montesdeoca
+59102,46,2.0,45.68560218811035,18.301811724582315,Club Joventut Badalona,6.9,Todas,Michael Ruzic
+59103,121,8.0,47.78977131843567,-5.432181446059296,Leche Rio Breogan,8.1,Todas,Dragan Apic
+59104,144,11.0,38.80640636790883,-0.9674069186170494,Leche Rio Breogan,9.6,Todas,Dominik Mavra
+59105,145,12.0,37.39946246147156,-4.702905204764245,Leche Rio Breogan,9.7,Todas,Arturs Kurucs
+59106,82,5.0,41.103153228759766,1.361259308960983,Leche Rio Breogan,5.5,Todas,Jordan Sakho
+59107,181,16.0,43.37140953540802,4.1185524227688095,Leche Rio Breogan,12.1,Todas,Aleksandar Aranitovic
+59108,126,9.0,44.60735723707411,5.264890498384833,Leche Rio Breogan,8.4,Todas,Bakary Dibba
+59110,125,11.0,45.966562271118164,-1.9726277341754261,Leche Rio Breogan,8.4,Todas,Danko Brankovic
+59112,38,6.0,42.39905389149984,-2.008435203483765,Lenovo Tenerife,5.2,Todas,Joan Sastre
+59113,81,8.0,41.33126378059387,1.0191610579836556,Lenovo Tenerife,11.2,Todas,Aaron Doornekamp
+59114,69,6.0,49.640566190083824,2.600609389296986,Lenovo Tenerife,9.5,Todas,Tim Abromaitis
+59115,51,1.0,40.251983642578125,11.623379892135109,Lenovo Tenerife,7.0,Todas,Thomas Scrubb
+59116,65,4.0,32.843262672424316,-8.978253213798729,Lenovo Tenerife,9.0,Todas,Jaime Fernandez Bernabe
+59117,51,6.0,53.58901596069336,3.7880642577913446,Lenovo Tenerife,7.0,Todas,Rokas Giedraitis
+59118,90,8.0,65.60309743881226,12.202179398619872,Lenovo Tenerife,12.4,Todas,Giorgi Shermadini
+59119,45,4.0,42.28133964538574,-2.76413703387051,Lenovo Tenerife,6.2,Todas,Francisco Guerra
+59120,59,7.0,28.937990188598633,-17.384628238449523,Lenovo Tenerife,8.1,Todas,Bruno Fitipaldo
+59121,10,2.0,41.60620880126953,5.962331947703291,Lenovo Tenerife,1.4,Todas,Hector Alderete Diaz
+59122,91,8.0,39.66346263885498,-13.932825680856102,Lenovo Tenerife,12.6,Todas,Marcelinho Huertas
+59123,96,11.0,37.12379065426913,-1.3313413532667482,Malaga,12.7,Todas,Alberto Diaz
+59124,52,6.0,54.08425680796305,6.657052530762608,Malaga,6.9,Todas,Augustine Rubit
+59125,68,0.0,,,Malaga,9.0,Todas,Jonathan Barreiro
+59126,44,1.0,38.35404968261719,-4.689849963873144,Malaga,5.8,Todas,Emir Sulejmanovic
+59127,74,8.0,42.55428910255432,-1.2603266293813364,Malaga,9.8,Todas,Aleksander Balcerowski
+59131,51,2.0,39.053260803222656,-5.0046940236231805,San Pablo Burgos,7.1,Todas,Pablo Almazan Sierra
+59132,62,4.0,43.42439126968384,1.5972628451530735,San Pablo Burgos,8.6,Todas,Luke Fischer
+59133,63,8.0,35.056787967681885,-2.2453374889120283,San Pablo Burgos,8.8,Todas,Leonardo Simoes Meindl
+59134,65,7.0,41.448399135044646,1.4119020685891424,San Pablo Burgos,9.1,Todas,Gonzalo Corbalan
+59135,86,4.0,55.027639389038086,5.488921444795178,Bitci Baskonia,13.1,Todas,Matteo Spagnolo
+59136,55,4.0,34.95476317405701,-8.286443727579018,Bitci Baskonia,8.4,Todas,Gytis Radzevicius
+59137,60,5.0,42.341012954711914,0.2585555632950502,Bitci Baskonia,9.1,Todas,Clement Frisch
+59138,59,9.0,50.12024476793077,1.1882124765657278,Bitci Baskonia,9.0,Todas,Khalifa Diop
+59139,47,2.0,31.398393630981445,4.783166300695356,Bitci Baskonia,7.1,Todas,Rafael Villar Cornago
+59140,53,4.0,42.36672925949097,2.664819177297465,Valencia BC,7.9,Todas,Josep Puerto
+59141,78,7.0,41.462333406720845,2.9429390342515767,Valencia BC,11.6,Todas,Jaime Pradilla
+59142,70,11.0,31.292556415904652,1.0447029790812754,Valencia BC,10.4,Todas,Brancou Badio
+59143,58,4.0,56.196533203125,10.811537348985263,Valencia BC,8.6,Todas,Neal Sako
+59144,81,7.0,38.88316535949707,-0.24550480886302495,Valencia BC,12.1,Todas,Jean Claudio Montero
+59146,86,8.0,43.41368269920349,-4.450243573562481,Bilbao Basket,11.8,Todas,Margiris Normantas
+59147,95,10.0,38.530954933166505,-4.068193742182747,Bilbao Basket,13.0,Todas,Tryggvi Hlinason
+59148,39,4.0,35.71389102935791,6.3125383232070424,Bilbao Basket,5.3,Todas,Stefan Lazarevic
+59149,14,0.0,,,Bilbao Basket,1.9,Todas,Aleix Font
+59150,7,0.0,,,Bilbao Basket,1.0,Todas,Amar Sylla
+59151,109,9.0,34.779307471381294,-1.3301291786506952,Bilbao Basket,15.0,Todas,Melwin Jan Pantzar
+59152,45,7.0,52.15959576198033,4.934642899894369,Bilbao Basket,6.2,Todas,Bassala Bagayoko
+59153,36,1.0,28.356399536132812,0.07570159302512991,Dreamland Gran Canaria,2.8,Todas,Louis Labeyrie
+59154,58,6.0,36.47094249725342,-2.6890841915697834,Dreamland Gran Canaria,4.5,Todas,Andrew Albicy
+59155,36,2.0,42.324140548706055,-13.48894943023435,Dreamland Gran Canaria,2.8,Todas,Miquel Salvo
+59156,119,15.0,43.33403714497884,0.12207551421348199,Dreamland Gran Canaria,9.3,Todas,Pierre Pelos
+59157,96,15.0,46.92232297261556,0.639007827739746,Dreamland Gran Canaria,7.5,Todas,Mike Tobey
+59158,75,9.0,44.08959452311198,9.84497464125574,Dreamland Gran Canaria,5.8,Todas,Ziga Samar
+59159,3,0.0,,,Dreamland Gran Canaria,0.2,Todas,Loucas Nzambi Maniema
+59160,79,7.0,37.99931689671108,-2.562736183298248,BC Barcelona,11.8,Todas,Tornike Shengelia
+59161,54,3.0,32.834940592447914,3.416492918280286,BC Barcelona,8.0,Todas,Juan Ignacio Marcos
+59162,52,3.0,31.40718142191569,-6.42263650987352,BC Barcelona,7.7,Todas,Dario Brizuela
+59163,63,5.0,29.904254531860353,-6.746604430358279,BC Barcelona,9.4,Todas,Kevin Punter
+59164,61,8.0,41.78791856765747,-0.8211061371214967,BC Barcelona,9.1,Todas,Joel Parra Lopez
+59165,65,4.0,51.373167991638184,10.464623527146566,BC Barcelona,9.7,Todas,Youssoupha Fall
+59167,84,7.0,34.5011100769043,-5.453991338642432,BC MoraBanc Andorra,10.5,Todas,Jose Francisco Ortega Soriano
+59170,101,5.0,49.64346427917481,-5.801215197868484,BC MoraBanc Andorra,12.6,Todas,Artem Pustovyi
+59174,52,5.0,26.66046142578125,-14.19118826943945,Real Madrid,8.1,Todas,Sergio Llull
+59175,41,3.0,56.77937316894531,18.45701584817214,Real Madrid,6.4,Todas,Gabriele Procida
+59179,61,11.0,43.10758616707542,-1.628227019551301,BAXI Manresa,7.9,Todas,Louis Olinde
+59180,80,4.0,55.48176980018616,0.863008989457061,BAXI Manresa,10.4,Todas,Alex Reyes
+59181,90,6.0,40.85203202565511,-4.04413767196231,BAXI Manresa,11.7,Todas,Marcis Steinbergs
+59183,83,8.0,29.318281412124634,-7.034862836517062,BAXI Manresa,10.8,Todas,Hugo Benitez
+59184,70,4.0,43.823997497558594,3.465784770395122,BAXI Manresa,9.1,Todas,Agustin Ubal
+59186,22,2.0,34.48757362365723,2.6757664245836317,BAXI Manresa,2.9,Todas,Max Gaspa
+59187,49,4.0,33.87769365310669,-3.97612110107844,Basquet Girona,6.2,Todas,Jose Ignacio Vildoza
+59188,102,5.0,32.09885444641113,-4.925373094941267,Basquet Girona,12.9,Todas,Sergi Martinez Costa
+59189,92,8.0,42.48581671714783,0.6479486793645544,Basquet Girona,11.7,Todas,Josep Busquets
+59190,80,8.0,38.40187478065491,-1.9224697753391182,Basquet Girona,10.1,Todas,Mindaugas Susinskas
+59191,15,3.0,43.13473383585612,-5.86486099202443,Basquet Girona,1.9,Todas,Guillem Ferrando Porro
+59192,75,10.0,55.200442504882815,9.611543345158697,Basquet Girona,9.5,Todas,Juan Fernandez
+59201,25,5.0,69.76653289794922,11.440780049037427,San Pablo Burgos,3.5,Todas,Juan Rubio
+59204,119,6.0,48.44189866383871,-1.5381948658582836,Casademont Zaragoza,7.8,Todas,Bojan Dubljevic
+59205,213,15.0,44.080741755167644,3.6455167216872013,Casademont Zaragoza,13.9,Todas,Santiago Yusta
+59206,148,7.0,40.71050589425223,6.722303779877386,Casademont Zaragoza,9.7,Todas,Miguel Gonzalez
+59207,154,10.0,44.37876243591309,-1.0316502589540122,Casademont Zaragoza,10.1,Todas,Marco Spissu
+59208,72,4.0,45.517011642456055,-2.8713037559839325,Casademont Zaragoza,4.7,Todas,Joaquin Nazar Rodriguez Olivera
+59211,49,1.0,34.69469451904297,1.5091820742670308,BC MoraBanc Andorra,6.1,Todas,Konstantin Iroslavov Kostadinov
+59213,68,5.0,52.15890197753906,11.251041876091776,Malaga,9.0,Todas,Kendrick Perry
+59214,61,8.0,43.212268590927124,2.4127561168300122,BAXI Manresa,7.9,Todas,Daniel Perez
+59215,52,5.0,44.678097534179685,6.93556818218628,Real Madrid,8.1,Todas,Alberto Abalde
+59217,97,12.0,45.088250954945885,0.7350966240828445,Coviran Granada,13.4,Todas,Luka Bozic
+59219,52,6.0,28.92082341512044,-13.397646207921019,Coviran Granada,7.2,Todas,Beka Burjanadze
+59220,84,4.0,55.75053024291992,0.1291732835611601,Coviran Granada,11.6,Todas,Jonathan Rousselle
+59221,62,4.0,52.122385025024414,-4.287822888715851,Coviran Granada,8.5,Todas,Jovan Kljajic
+59227,17,4.0,45.08774375915527,-3.7963092659846946,BAXI Manresa,2.2,Todas,Archange Izaw Bolavie
+59229,23,2.0,32.369943618774414,-17.421583255448844,BC Barcelona,3.4,Todas,Sayon Keita
+59232,5,0.0,,,Coviran Granada,0.7,Todas,Eduardo Duran
+59233,62,2.0,37.445420265197754,-12.248320546260722,Coviran Granada,8.5,Todas,Micah Speight
+59234,2,0.0,,,BC MoraBanc Andorra,0.2,Todas,Aaron Ganal
+59237,65,6.0,37.03925657272339,-4.880524300733175,Malaga,8.6,Todas,Nihad Dedovic
+59246,19,0.0,,,BC Barcelona,2.8,Todas,Daniel Gonzalez
+59290,76,5.0,34.927785873413086,-7.707581521886493,BC Barcelona,11.3,Todas,Juan Nunez Garcia
+59295,80,4.0,52.247700691223145,6.146241532008341,Dreamland Gran Canaria,6.2,Todas,Carlos Alocen
+59301,41,2.0,63.69039726257324,11.384903038710611,Coviran Granada,5.6,Todas,Babatunde Olumuyiwa
+59374,56,7.0,56.326598576136995,11.582310022510853,BC MoraBanc Andorra,7.0,Todas,Kyle Kuric
+59386,14,0.0,,,Leche Rio Breogan,0.9,Todas,Ivan Cruz Uceda
+59475,31,2.0,67.47134971618652,21.62272899084774,BC MoraBanc Andorra,3.9,Todas,Stan Okoye
+59527,59,5.0,59.113433837890625,6.140868967669054,Casademont Zaragoza,3.9,Todas,Jaime Fernandez Manzanares
+61550,65,4.0,28.20076274871826,-9.871084762686896,Dreamland Gran Canaria,5.1,Todas,Brandon Jefferson
+63998,35,3.0,47.53906758626302,4.945145497945283,Leche Rio Breogan,2.3,Todas,Jordan Walker
+94471,22,2.0,49.71491813659668,2.040946255321387,Dreamland Gran Canaria,1.7,Todas,Mervedi Kasekelayi Miteo
+446,22,5.0,45.60560913085938,2.9198294375955256,Valencia BC,7.7,Agresiva (show),Kameron Taylor
+11845,29,3.0,38.81717046101888,8.176675869043647,BC MoraBanc Andorra,13.9,Agresiva (show),Justin McKoy
+15347,37,4.0,30.282848834991455,-1.1260697502646746,Dreamland Gran Canaria,12.3,Agresiva (show),Isaiah Wong
+15362,16,4.0,39.557963371276855,-3.606558553088563,CB UCAM Murcia,8.8,Agresiva (show),Michael Forrest
+15369,25,1.0,40.855533599853516,-2.227839760884997,BC MoraBanc Andorra,12.0,Agresiva (show),Sir'Jabari Rice
+15394,24,3.0,47.53817494710287,4.9967064928946625,CB UCAM Murcia,13.2,Agresiva (show),David Dejulius
+15452,23,1.0,32.42355728149414,7.353064301800863,Malaga,7.5,Agresiva (show),Chase Audige
+15487,24,2.0,36.80680179595947,11.28980633173386,Valencia BC,8.5,Agresiva (show),Omari Moore
+15630,15,0.0,,,BAXI Manresa,8.1,Agresiva (show),Kaodirichi Akobundu-Ehiogu
+15680,18,3.0,37.691365559895836,-4.869018355812351,BC Barcelona,9.1,Agresiva (show),Miles Norris
+15780,19,4.0,40.46382689476013,-5.667350220475903,Casademont Zaragoza,5.2,Agresiva (show),Erik Stevenson
+18363,34,1.0,32.16447830200195,0.7918459274573024,San Pablo Burgos,17.0,Agresiva (show),Jermaine Samuels
+18503,20,1.0,45.15026092529297,2.7280322795776684,BAXI Manresa,10.8,Agresiva (show),Grant Golden
+18522,14,0.0,,,BC Barcelona,7.1,Agresiva (show),Myles Cale
+18534,11,2.0,25.140524864196777,-11.993555015771914,BAXI Manresa,5.9,Agresiva (show),Alfonso Plummer
+19069,30,2.0,50.04339027404785,-1.6779927898809923,Basquet Girona,9.2,Agresiva (show),Nikola Maric
+19426,29,1.0,72.72661590576172,27.984287493128555,Dreamland Gran Canaria,9.6,Agresiva (show),Kur Kuath
+22724,11,0.0,,,Bitci Baskonia,7.5,Agresiva (show),Eugene Omoruyi
+22729,35,5.0,36.80446319580078,1.7586110685238723,Malaga,11.4,Agresiva (show),Chris Duarte
+22740,22,3.0,43.17907842000326,0.1255119211970097,Valencia BC,7.7,Agresiva (show),Nathan Reuvers
+22847,25,3.0,33.379478454589844,-7.771727381522777,BC MoraBanc Andorra,12.0,Agresiva (show),Yves Pons
+22895,23,2.0,67.40231513977051,11.257998107302235,San Pablo Burgos,11.5,Agresiva (show),Jhivvan Jameel Jackson Melendez
+23056,22,4.0,43.11458349227905,0.8745286411761999,Bilbao Basket,15.0,Agresiva (show),Justin Jaworski
+23482,15,2.0,52.89542007446289,13.130458058251335,Casademont Zaragoza,4.1,Agresiva (show),Joel Soriano
+24056,25,2.0,49.36617851257324,9.221568991815538,Malaga,8.1,Agresiva (show),Killian Tillie
+24268,15,4.0,34.31104373931885,-10.16269931507772,Bitci Baskonia,10.2,Agresiva (show),Trent Forrest
+24280,19,1.0,42.08004379272461,0.5609107410593381,Leche Rio Breogan,3.8,Agresiva (show),Keandre Cook
+24504,9,1.0,51.99736785888672,7.119009435033192,CB UCAM Murcia,4.9,Agresiva (show),Jonah Radebaugh
+24597,13,0.0,,,Bitci Baskonia,8.8,Agresiva (show),Mamadi Diakite
+24598,22,1.0,31.605743408203125,10.173551261493252,Valencia BC,7.7,Agresiva (show),Braxton Key
+24684,37,1.0,37.216983795166016,8.236055843502129,San Pablo Burgos,18.5,Agresiva (show),Jon Axel Gudmundsson
+24949,15,2.0,29.85218334197998,-4.384213452216109,Bitci Baskonia,10.2,Agresiva (show),Markus Howard
+25182,22,1.0,56.438358306884766,7.664229066788096,Dreamland Gran Canaria,7.3,Agresiva (show),Eric Vila
+25271,17,1.0,45.759586334228516,-17.136287698453444,Coviran Granada,10.3,Agresiva (show),Elias Valtonen
+25326,9,0.0,,,Coviran Granada,5.5,Agresiva (show),Ivan Aurrecoechea
+25431,20,0.0,,,Real Madrid,13.8,Agresiva (show),Andres Feliz Sarita
+28010,10,1.0,51.62519836425781,6.277881798597797,Real Madrid,6.9,Agresiva (show),Chuma Okeke
+28032,21,1.0,34.16651916503906,-5.124963673537692,San Pablo Burgos,10.5,Agresiva (show),Ethan Happ
+28155,17,0.0,,,Bilbao Basket,11.6,Agresiva (show),Martin Krampelj
+28247,17,1.0,42.31787109375,-18.699026367711717,Coviran Granada,10.3,Agresiva (show),Zach Hankins
+28336,33,4.0,38.57023525238037,0.42039310622478254,Basquet Girona,10.1,Agresiva (show),Otis Livingston II
+28390,32,1.0,41.37152099609375,6.120264882214229,Basquet Girona,9.8,Agresiva (show),Mark Hughes
+28410,55,2.0,30.688173294067383,7.222492820076386,Leche Rio Breogan,11.1,Agresiva (show),Francisco Alonso
+28591,3,0.0,,,BC MoraBanc Andorra,1.4,Agresiva (show),Ruben Guerrero
+28648,5,2.0,35.11688232421875,3.8454700955861476,Coviran Granada,3.0,Agresiva (show),Travis Munnings
+28857,11,2.0,39.90446662902832,0.9693009006264859,Casademont Zaragoza,3.0,Agresiva (show),Justin Wright-Foreman
+30735,11,0.0,,,Club Joventut Badalona,9.2,Agresiva (show),Cameron Hunt
+31457,15,5.0,31.651958084106447,-8.862135767001645,BC MoraBanc Andorra,7.2,Agresiva (show),Shannon Evans
+31539,9,0.0,,,Dreamland Gran Canaria,3.0,Agresiva (show),Chimezie Metu
+31587,26,3.0,35.68421427408854,6.206961796873974,Valencia BC,9.2,Agresiva (show),Darius Thompson
+31700,29,3.0,45.96173922220866,-0.2992222913671109,Basquet Girona,8.9,Agresiva (show),Martinas Geben
+31739,47,8.0,37.490607500076294,1.4821883878780362,Casademont Zaragoza,12.8,Agresiva (show),Trae Bell-Haynes
+31918,8,0.0,,,Valencia BC,2.8,Agresiva (show),Yankuba Sima
+32336,31,3.0,36.378780364990234,-5.096403453317412,Dreamland Gran Canaria,10.3,Agresiva (show),Kassius Robertson
+34832,5,1.0,40.8862190246582,4.243863363718027,Real Madrid,3.4,Agresiva (show),Alex Len
+34838,18,1.0,39.196590423583984,-4.84580556610004,Real Madrid,12.4,Agresiva (show),Trey Lyles
+34854,9,1.0,36.640586853027344,5.3978086688356015,Lenovo Tenerife,5.7,Agresiva (show),Patty Mills
+34896,7,1.0,22.553096771240234,-38.79288935444546,Real Madrid,4.8,Agresiva (show),Usman Garuba Alari
+34905,10,1.0,37.95710372924805,6.5257014442507995,Club Joventut Badalona,8.4,Agresiva (show),Henri Drell
+34919,18,3.0,23.428462346394856,5.426319278077972,Real Madrid,12.4,Agresiva (show),Theo Maledon
+34943,16,4.0,38.274455547332764,0.17291149698539954,Club Joventut Badalona,13.4,Agresiva (show),Ricky Rubio
+34945,16,3.0,51.95447031656901,18.39439425008111,San Pablo Burgos,8.0,Agresiva (show),Raul Neto
+34962,13,2.0,52.45412731170654,3.8979769655338856,BC Barcelona,6.6,Agresiva (show),Willy Hernangomez
+34982,22,3.0,31.758426666259766,-5.0552575882237845,Real Madrid,15.2,Agresiva (show),Facundo Campazzo
+34992,13,2.0,37.400919914245605,7.621237917194774,Bitci Baskonia,8.8,Agresiva (show),Timothe Luwawu-Cabarrot
+35028,31,4.0,49.76271104812622,4.030276448790623,Coviran Granada,18.8,Agresiva (show),Matt Thomas
+35096,15,1.0,33.436946868896484,5.693655623743268,Bitci Baskonia,10.2,Agresiva (show),Rodions Kurucs
+35222,51,4.0,34.438013553619385,5.847324808922091,Casademont Zaragoza,13.9,Agresiva (show),Devin Robinson
+35326,27,2.0,41.78926086425781,1.0474615676198802,Malaga,8.8,Agresiva (show),James Webb
+35376,25,3.0,53.141456604003906,12.937425667218386,Bilbao Basket,17.0,Agresiva (show),Darrun Hilliard
+35402,40,2.0,61.24355697631836,16.23816094070933,Dreamland Gran Canaria,13.2,Agresiva (show),Nico Brussino
+35475,7,1.0,27.771121978759766,-5.7634069505737315,Valencia BC,2.5,Agresiva (show),Isaac Nogues
+35581,24,7.0,47.151619229997905,1.6421539090243067,BC MoraBanc Andorra,11.5,Agresiva (show),Aaron Best
+35726,3,2.0,49.725775718688965,10.205950057950506,Real Madrid,2.1,Agresiva (show),David Kramer
+35806,21,4.0,30.49900221824646,-3.16453316347382,BAXI Manresa,11.3,Agresiva (show),Retin Obasohan
+35821,12,2.0,27.0734920501709,-8.788024615776372,Bilbao Basket,8.2,Agresiva (show),Luke Petrasek
+35852,15,0.0,,,Casademont Zaragoza,4.1,Agresiva (show),DJ Stephens
+36019,17,3.0,39.58074824015299,-13.5894715691687,Real Madrid,11.7,Agresiva (show),Walter Tavares
+58359,7,0.0,,,Malaga,2.3,Agresiva (show),Justin Cobbs
+58361,23,2.0,67.5581226348877,16.995010318626434,Casademont Zaragoza,6.3,Agresiva (show),Gabriel Olaseni
+58436,37,5.0,32.81985206604004,-11.050295770549429,Basquet Girona,11.3,Agresiva (show),Derek Ryan Needham
+58474,48,4.0,52.19360637664795,2.0597146082273863,Leche Rio Breogan,9.7,Agresiva (show),DeWayne Russell
+58771,64,3.0,42.45339902242025,7.9486430096195875,Leche Rio Breogan,12.9,Agresiva (show),Mihajlo Andric
+59036,25,1.0,24.68828773498535,-6.237427891750684,CB UCAM Murcia,13.7,Agresiva (show),Howard Sant-Roos
+59075,4,3.0,35.8344669342041,-5.155920227626699,San Pablo Burgos,2.0,Agresiva (show),Augusto Lima
+59089,22,0.0,,,CB UCAM Murcia,12.1,Agresiva (show),Moussa Diagne
+59090,16,3.0,51.75446065266927,6.925548916267966,CB UCAM Murcia,8.8,Agresiva (show),Emanuel Ion Cate
+59091,16,0.0,,,CB UCAM Murcia,8.8,Agresiva (show),Sander Raieste
+59092,27,0.0,,,CB UCAM Murcia,14.8,Agresiva (show),Toni Nakic
+59093,2,0.0,,,CB UCAM Murcia,1.1,Agresiva (show),Wilhelm Falk
+59095,25,3.0,40.80585734049479,2.580187370580911,CB UCAM Murcia,13.7,Agresiva (show),Dylan Ennis
+59096,13,2.0,54.17584228515625,-1.4454440513053228,Club Joventut Badalona,10.9,Agresiva (show),Ante Tomic
+59097,13,1.0,61.72244644165039,20.97481661420187,Club Joventut Badalona,10.9,Agresiva (show),Adam Hanga
+59098,4,1.0,48.330875396728516,2.2669157507101048,Club Joventut Badalona,3.4,Agresiva (show),Guillem Vives
+59099,18,1.0,36.83197784423828,5.997246163801371,Club Joventut Badalona,15.1,Agresiva (show),Ludvig Hakanson
+59100,12,1.0,33.151878356933594,-3.675799803493973,Club Joventut Badalona,10.1,Agresiva (show),Yannick Kraag
+59101,8,2.0,41.442378997802734,1.6946342492663238,Club Joventut Badalona,6.7,Agresiva (show),Miguel Allen Montesdeoca
+59102,14,0.0,,,Club Joventut Badalona,11.8,Agresiva (show),Michael Ruzic
+59103,50,4.0,54.219282150268555,-7.675549824153345,Leche Rio Breogan,10.1,Agresiva (show),Dragan Apic
+59104,44,3.0,33.347691218058266,-0.991969609513788,Leche Rio Breogan,8.9,Agresiva (show),Dominik Mavra
+59105,45,10.0,39.70739822387695,-2.2449334672272285,Leche Rio Breogan,9.1,Agresiva (show),Arturs Kurucs
+59106,26,4.0,38.16361713409424,0.11726778786305836,Leche Rio Breogan,5.3,Agresiva (show),Jordan Sakho
+59107,60,3.0,31.88335355122884,0.15070899545960023,Leche Rio Breogan,12.1,Agresiva (show),Aleksandar Aranitovic
+59108,35,3.0,33.30793062845866,5.17463385210712,Leche Rio Breogan,7.1,Agresiva (show),Bakary Dibba
+59110,31,4.0,45.25180959701538,-6.866574363853278,Leche Rio Breogan,6.3,Agresiva (show),Danko Brankovic
+59112,5,1.0,26.876140594482422,-16.157982577358396,Lenovo Tenerife,3.1,Agresiva (show),Joan Sastre
+59113,24,0.0,,,Lenovo Tenerife,15.1,Agresiva (show),Aaron Doornekamp
+59114,6,2.0,66.41018676757812,18.062545327248227,Lenovo Tenerife,3.8,Agresiva (show),Tim Abromaitis
+59115,15,0.0,,,Lenovo Tenerife,9.4,Agresiva (show),Thomas Scrubb
+59116,19,0.0,,,Lenovo Tenerife,11.9,Agresiva (show),Jaime Fernandez Bernabe
+59117,9,1.0,32.53152847290039,-9.279052896443375,Lenovo Tenerife,5.7,Agresiva (show),Rokas Giedraitis
+59118,27,6.0,59.10280164082845,9.91720111847856,Lenovo Tenerife,17.0,Agresiva (show),Giorgi Shermadini
+59119,5,1.0,45.80622863769531,12.815504997213708,Lenovo Tenerife,3.1,Agresiva (show),Francisco Guerra
+59120,12,2.0,28.35041618347168,-16.13020800223506,Lenovo Tenerife,7.5,Agresiva (show),Bruno Fitipaldo
+59121,2,1.0,35.3227424621582,5.979425832256567,Lenovo Tenerife,1.3,Agresiva (show),Hector Alderete Diaz
+59122,26,0.0,,,Lenovo Tenerife,16.4,Agresiva (show),Marcelinho Huertas
+59123,37,4.0,38.05467367172241,4.876938951788739,Malaga,12.0,Agresiva (show),Alberto Diaz
+59124,19,3.0,67.72243118286133,8.224555632695804,Malaga,6.2,Agresiva (show),Augustine Rubit
+59125,32,0.0,,,Malaga,10.4,Agresiva (show),Jonathan Barreiro
+59126,23,0.0,,,Malaga,7.5,Agresiva (show),Emir Sulejmanovic
+59127,33,6.0,37.332688331604004,-3.175544109786022,Malaga,10.7,Agresiva (show),Aleksander Balcerowski
+59131,12,1.0,34.89734649658203,-1.6438068632276241,San Pablo Burgos,6.0,Agresiva (show),Pablo Almazan Sierra
+59132,18,2.0,33.01916790008545,2.438263519995143,San Pablo Burgos,9.0,Agresiva (show),Luke Fischer
+59133,19,2.0,32.86063480377197,-9.370574849351058,San Pablo Burgos,9.5,Agresiva (show),Leonardo Simoes Meindl
+59134,12,2.0,39.59930419921875,14.170391562960445,San Pablo Burgos,6.0,Agresiva (show),Gonzalo Corbalan
+59135,17,0.0,,,Bitci Baskonia,11.6,Agresiva (show),Matteo Spagnolo
+59136,11,0.0,,,Bitci Baskonia,7.5,Agresiva (show),Gytis Radzevicius
+59137,14,1.0,42.202369689941406,3.4856244361085444,Bitci Baskonia,9.5,Agresiva (show),Clement Frisch
+59138,12,4.0,43.920390129089355,-2.112802665491035,Bitci Baskonia,8.2,Agresiva (show),Khalifa Diop
+59139,11,0.0,,,Bitci Baskonia,7.5,Agresiva (show),Rafael Villar Cornago
+59140,25,1.0,28.90785026550293,12.565656731331622,Valencia BC,8.8,Agresiva (show),Josep Puerto
+59141,34,4.0,35.83402490615845,7.477321478333615,Valencia BC,12.0,Agresiva (show),Jaime Pradilla
+59142,29,4.0,31.46949815750122,4.935761229507705,Valencia BC,10.2,Agresiva (show),Brancou Badio
+59143,30,2.0,64.93790054321289,12.700778126450231,Valencia BC,10.6,Agresiva (show),Neal Sako
+59144,35,3.0,42.24215571085612,-0.023993386922126565,Valencia BC,12.3,Agresiva (show),Jean Claudio Montero
+59146,10,1.0,33.58676528930664,-13.865412126786936,Bilbao Basket,6.8,Agresiva (show),Margiris Normantas
+59147,21,1.0,31.518301010131836,-7.132330549585156,Bilbao Basket,14.3,Agresiva (show),Tryggvi Hlinason
+59148,8,1.0,33.486671447753906,9.237895926063608,Bilbao Basket,5.4,Agresiva (show),Stefan Lazarevic
+59149,1,0.0,,,Bilbao Basket,0.7,Agresiva (show),Aleix Font
+59150,3,0.0,,,Bilbao Basket,2.0,Agresiva (show),Amar Sylla
+59151,25,1.0,35.2150993347168,-8.189758019865977,Bilbao Basket,17.0,Agresiva (show),Melwin Jan Pantzar
+59152,3,0.0,,,Bilbao Basket,2.0,Agresiva (show),Bassala Bagayoko
+59153,8,0.0,,,Dreamland Gran Canaria,2.6,Agresiva (show),Louis Labeyrie
+59154,17,4.0,33.88251829147339,0.12847009375800056,Dreamland Gran Canaria,5.6,Agresiva (show),Andrew Albicy
+59155,6,0.0,,,Dreamland Gran Canaria,2.0,Agresiva (show),Miquel Salvo
+59156,28,5.0,38.773599243164064,1.9091885339728407,Dreamland Gran Canaria,9.3,Agresiva (show),Pierre Pelos
+59157,16,3.0,30.205414454142254,-11.732758744369933,Dreamland Gran Canaria,5.3,Agresiva (show),Mike Tobey
+59158,24,1.0,33.388275146484375,7.699871142305902,Dreamland Gran Canaria,7.9,Agresiva (show),Ziga Samar
+59159,1,0.0,,,Dreamland Gran Canaria,0.3,Agresiva (show),Loucas Nzambi Maniema
+59160,23,1.0,35.34287643432617,-0.6530279462982449,BC Barcelona,11.7,Agresiva (show),Tornike Shengelia
+59161,17,1.0,27.97000503540039,4.859796540442012,BC Barcelona,8.6,Agresiva (show),Juan Ignacio Marcos
+59162,20,0.0,,,BC Barcelona,10.2,Agresiva (show),Dario Brizuela
+59163,17,4.0,28.348421573638916,-8.236547850153695,BC Barcelona,8.6,Agresiva (show),Kevin Punter
+59164,18,2.0,28.55508041381836,2.021721595438308,BC Barcelona,9.1,Agresiva (show),Joel Parra Lopez
+59165,24,1.0,66.88117218017578,20.12562703686119,BC Barcelona,12.2,Agresiva (show),Youssoupha Fall
+59167,16,2.0,35.270108222961426,3.3765365298766667,BC MoraBanc Andorra,7.7,Agresiva (show),Jose Francisco Ortega Soriano
+59170,26,0.0,,,BC MoraBanc Andorra,12.4,Agresiva (show),Artem Pustovyi
+59174,9,1.0,33.91654586791992,-11.83843247647603,Real Madrid,6.2,Agresiva (show),Sergio Llull
+59175,7,0.0,,,Real Madrid,4.8,Agresiva (show),Gabriele Procida
+59179,16,2.0,27.23119592666626,-16.000232905081344,BAXI Manresa,8.6,Agresiva (show),Louis Olinde
+59180,15,0.0,,,BAXI Manresa,8.1,Agresiva (show),Alex Reyes
+59181,20,2.0,55.39057731628418,6.934863842255524,BAXI Manresa,10.8,Agresiva (show),Marcis Steinbergs
+59183,19,5.0,27.23816375732422,-10.800908042002893,BAXI Manresa,10.2,Agresiva (show),Hugo Benitez
+59184,21,1.0,27.52435874938965,-6.906387329535846,BAXI Manresa,11.3,Agresiva (show),Agustin Ubal
+59186,8,1.0,31.610950469970703,-15.264926671613303,BAXI Manresa,4.3,Agresiva (show),Max Gaspa
+59187,19,1.0,34.837486267089844,6.597962463390463,Basquet Girona,5.8,Agresiva (show),Jose Ignacio Vildoza
+59188,40,2.0,36.4216833114624,-4.147535695367843,Basquet Girona,12.3,Agresiva (show),Sergi Martinez Costa
+59189,31,2.0,34.277448654174805,-2.5269368058569235,Basquet Girona,9.5,Agresiva (show),Josep Busquets
+59190,37,2.0,39.44592094421387,2.3867608780183645,Basquet Girona,11.3,Agresiva (show),Mindaugas Susinskas
+59191,7,3.0,43.13473383585612,-5.86486099202443,Basquet Girona,2.1,Agresiva (show),Guillem Ferrando Porro
+59192,31,3.0,40.736456553141274,3.405950213415624,Basquet Girona,9.5,Agresiva (show),Juan Fernandez
+59201,4,0.0,,,San Pablo Burgos,2.0,Agresiva (show),Juan Rubio
+59204,36,2.0,62.969364166259766,-0.906635187729826,Casademont Zaragoza,9.8,Agresiva (show),Bojan Dubljevic
+59205,58,2.0,33.60885047912598,-3.785605503228929,Casademont Zaragoza,15.8,Agresiva (show),Santiago Yusta
+59206,29,2.0,41.50540542602539,1.452413037975667,Casademont Zaragoza,7.9,Agresiva (show),Miguel Gonzalez
+59207,40,3.0,58.84981155395508,7.452704254162555,Casademont Zaragoza,10.9,Agresiva (show),Marco Spissu
+59208,14,1.0,42.328548431396484,-14.504027949783527,Casademont Zaragoza,3.8,Agresiva (show),Joaquin Nazar Rodriguez Olivera
+59211,19,0.0,,,BC MoraBanc Andorra,9.1,Agresiva (show),Konstantin Iroslavov Kostadinov
+59213,26,1.0,74.88616943359375,30.227240493324643,Malaga,8.4,Agresiva (show),Kendrick Perry
+59214,14,2.0,33.734134674072266,-5.750036407583234,BAXI Manresa,7.5,Agresiva (show),Daniel Perez
+59215,9,0.0,,,Real Madrid,6.2,Agresiva (show),Alberto Abalde
+59217,30,5.0,46.88529739379883,3.3919767646759995,Coviran Granada,18.2,Agresiva (show),Luka Bozic
+59219,4,2.0,32.992292404174805,0.30457657027065466,Coviran Granada,2.4,Agresiva (show),Beka Burjanadze
+59220,16,1.0,38.68634796142578,-9.712471500972299,Coviran Granada,9.7,Agresiva (show),Jonathan Rousselle
+59221,13,0.0,,,Coviran Granada,7.9,Agresiva (show),Jovan Kljajic
+59227,6,2.0,44.292354583740234,-0.5880688883637823,BAXI Manresa,3.2,Agresiva (show),Archange Izaw Bolavie
+59229,6,1.0,38.381526947021484,-13.173865668688492,BC Barcelona,3.0,Agresiva (show),Sayon Keita
+59232,2,0.0,,,Coviran Granada,1.2,Agresiva (show),Eduardo Duran
+59233,16,0.0,,,Coviran Granada,9.7,Agresiva (show),Micah Speight
+59234,1,0.0,,,BC MoraBanc Andorra,0.5,Agresiva (show),Aaron Ganal
+59237,21,3.0,27.303205172220867,-6.845339510665743,Malaga,6.8,Agresiva (show),Nihad Dedovic
+59246,4,0.0,,,BC Barcelona,2.0,Agresiva (show),Daniel Gonzalez
+59290,23,2.0,33.847147941589355,-10.800894787645312,BC Barcelona,11.7,Agresiva (show),Juan Nunez Garcia
+59295,17,2.0,47.97859191894531,7.193670335090747,Dreamland Gran Canaria,5.6,Agresiva (show),Carlos Alocen
+59301,5,0.0,,,Coviran Granada,3.0,Agresiva (show),Babatunde Olumuyiwa
+59374,15,0.0,,,BC MoraBanc Andorra,7.2,Agresiva (show),Kyle Kuric
+59475,11,1.0,39.679927825927734,11.443181631219868,BC MoraBanc Andorra,5.3,Agresiva (show),Stan Okoye
+59527,9,1.0,48.85222244262695,-4.458334959624537,Casademont Zaragoza,2.5,Agresiva (show),Jaime Fernandez Manzanares
+61550,13,1.0,25.112173080444336,-9.774090173836505,Dreamland Gran Canaria,4.3,Agresiva (show),Brandon Jefferson
+63998,18,1.0,34.36761474609375,3.580305151639422,Leche Rio Breogan,3.6,Agresiva (show),Jordan Walker
+94471,4,0.0,,,Dreamland Gran Canaria,1.3,Agresiva (show),Mervedi Kasekelayi Miteo
+446,45,3.0,58.14682388305664,6.333054787649151,Valencia BC,11.6,No agresiva,Kameron Taylor
+8673,18,1.0,26.911619186401367,-12.352395488074059,CB UCAM Murcia,3.0,No agresiva,Zach Hicks
+11845,82,5.0,32.427771759033206,4.38275357599858,BC MoraBanc Andorra,13.9,No agresiva,Justin McKoy
+15347,119,9.0,30.607982847425674,-3.7414976560868953,Dreamland Gran Canaria,12.1,No agresiva,Isaiah Wong
+15362,30,1.0,36.59906005859375,-14.642983461324448,CB UCAM Murcia,5.0,No agresiva,Michael Forrest
+15369,78,10.0,44.15675067901611,3.415423469555555,BC MoraBanc Andorra,13.2,No agresiva,Sir'Jabari Rice
+15394,83,9.0,31.09355714586046,-12.600096563690329,CB UCAM Murcia,13.9,No agresiva,David Dejulius
+15452,36,7.0,51.27650247301374,1.7059053368574517,Malaga,8.0,No agresiva,Chase Audige
+15487,29,4.0,41.342819690704346,-2.9504645812797294,Valencia BC,7.5,No agresiva,Omari Moore
+15630,48,8.0,46.79330897331238,-1.1462917592281654,BAXI Manresa,8.2,No agresiva,Kaodirichi Akobundu-Ehiogu
+15680,52,5.0,35.82612228393555,-9.638463774618607,BC Barcelona,10.9,No agresiva,Miles Norris
+15780,43,8.0,51.79501557350159,7.899186421944615,Casademont Zaragoza,3.7,No agresiva,Erik Stevenson
+18363,69,3.0,60.588934580485024,8.70806538922379,San Pablo Burgos,13.3,No agresiva,Jermaine Samuels
+18503,62,4.0,40.883214473724365,6.765878817168451,BAXI Manresa,10.6,No agresiva,Grant Golden
+18522,47,4.0,30.82162716984749,-4.644204481055894,BC Barcelona,9.9,No agresiva,Myles Cale
+18534,41,3.0,34.506687800089516,-7.2590458215463585,BAXI Manresa,7.0,No agresiva,Alfonso Plummer
+19069,28,0.0,,,Basquet Girona,6.0,No agresiva,Nikola Maric
+19426,80,5.0,57.948446655273436,3.833420739110056,Dreamland Gran Canaria,8.1,No agresiva,Kur Kuath
+22724,39,3.0,30.075439929962158,-19.982180646770356,Bitci Baskonia,7.6,No agresiva,Eugene Omoruyi
+22729,41,1.0,58.32877731323242,1.0564236994434282,Malaga,9.1,No agresiva,Chris Duarte
+22740,39,2.0,66.59695053100586,5.752896959495267,Valencia BC,10.1,No agresiva,Nathan Reuvers
+22847,73,5.0,42.577702331542966,0.35229316261699495,BC MoraBanc Andorra,12.4,No agresiva,Yves Pons
+22895,49,5.0,42.61759605407715,-0.22212187390995125,San Pablo Burgos,9.5,No agresiva,Jhivvan Jameel Jackson Melendez
+23056,81,14.0,40.61496230534145,-2.612199131020261,Bilbao Basket,13.9,No agresiva,Justin Jaworski
+23482,74,7.0,39.259364536830354,-4.603569573793427,Casademont Zaragoza,6.4,No agresiva,Joel Soriano
+24056,37,9.0,58.736082288953995,7.617843835085068,Malaga,8.2,No agresiva,Killian Tillie
+24268,56,3.0,48.91095479329427,1.0523195375738865,Bitci Baskonia,11.0,No agresiva,Trent Forrest
+24280,40,3.0,29.799142201741535,-5.458246080506359,Leche Rio Breogan,4.0,No agresiva,Keandre Cook
+24504,39,2.0,32.86042404174805,2.1562219786332903,CB UCAM Murcia,6.5,No agresiva,Jonah Radebaugh
+24597,35,7.0,49.11529050554548,1.9205386358883463,Bitci Baskonia,6.8,No agresiva,Mamadi Diakite
+24598,34,3.0,45.326446533203125,-1.3059565932805672,Valencia BC,8.8,No agresiva,Braxton Key
+24684,65,3.0,49.340920766194664,1.7959415346309342,San Pablo Burgos,12.5,No agresiva,Jon Axel Gudmundsson
+24949,45,5.0,38.61453132629394,4.349900800648129,Bitci Baskonia,8.8,No agresiva,Markus Howard
+25182,44,2.0,52.88987731933594,8.514812912466322,Dreamland Gran Canaria,4.5,No agresiva,Eric Vila
+25271,42,6.0,33.58759260177612,1.1680341868090949,Coviran Granada,7.5,No agresiva,Elias Valtonen
+25326,16,0.0,,,Coviran Granada,2.9,No agresiva,Ivan Aurrecoechea
+25431,47,6.0,44.75588925679525,2.314077636083487,Real Madrid,9.5,No agresiva,Andres Feliz Sarita
+28010,48,4.0,40.14817428588867,-2.2901157294276135,Real Madrid,9.7,No agresiva,Chuma Okeke
+28032,64,6.0,48.94021542867025,7.083962530236608,San Pablo Burgos,12.4,No agresiva,Ethan Happ
+28155,40,5.0,34.2547061920166,-0.49121957579058917,Bilbao Basket,6.9,No agresiva,Martin Krampelj
+28247,61,9.0,49.72372394137912,-0.9516715482419882,Coviran Granada,10.9,No agresiva,Zach Hankins
+28336,49,5.0,45.49388542175293,-5.6123224808540115,Basquet Girona,10.6,No agresiva,Otis Livingston II
+28390,46,2.0,47.59095811843872,1.3083130342576332,Basquet Girona,9.9,No agresiva,Mark Hughes
+28410,108,6.0,42.31256898244222,-0.32333481223455723,Leche Rio Breogan,10.8,No agresiva,Francisco Alonso
+28591,15,0.0,,,BC MoraBanc Andorra,2.5,No agresiva,Ruben Guerrero
+28648,40,2.0,39.36382865905762,3.4551053275005117,Coviran Granada,7.1,No agresiva,Travis Munnings
+28857,55,3.0,37.593390146891274,-6.850599191682254,Casademont Zaragoza,4.7,No agresiva,Justin Wright-Foreman
+30735,76,8.0,44.569636821746826,2.755774801709822,Club Joventut Badalona,13.8,No agresiva,Cameron Hunt
+31457,35,3.0,41.16689936319987,-3.9516938950690013,BC MoraBanc Andorra,5.9,No agresiva,Shannon Evans
+31539,62,8.0,40.98204684257507,2.59165991984323,Dreamland Gran Canaria,6.3,No agresiva,Chimezie Metu
+31587,28,3.0,31.71097755432129,-4.974101300745574,Valencia BC,7.2,No agresiva,Darius Thompson
+31700,55,2.0,38.8621826171875,-9.291510520739028,Basquet Girona,11.9,No agresiva,Martinas Geben
+31739,148,10.0,47.93010711669922,5.770148706653924,Casademont Zaragoza,12.7,No agresiva,Trae Bell-Haynes
+31918,17,1.0,19.336013793945312,8.072604833119264,Valencia BC,4.4,No agresiva,Yankuba Sima
+32336,116,17.0,44.69165285895853,0.2791329060469189,Dreamland Gran Canaria,11.8,No agresiva,Kassius Robertson
+34832,20,2.0,38.29667949676514,-8.292310329381909,Real Madrid,4.0,No agresiva,Alex Len
+34838,47,5.0,59.53606758117676,9.058835382297755,Real Madrid,9.5,No agresiva,Trey Lyles
+34854,66,7.0,41.83645275660923,-7.932269903921942,Lenovo Tenerife,11.7,No agresiva,Patty Mills
+34896,30,4.0,47.92049980163574,1.0547881955012244,Real Madrid,6.0,No agresiva,Usman Garuba Alari
+34905,34,3.0,44.69189961751302,6.984304013491671,Club Joventut Badalona,6.2,No agresiva,Henri Drell
+34919,57,4.0,42.22407341003418,0.8789195009066386,Real Madrid,11.5,No agresiva,Theo Maledon
+34943,74,7.0,42.96088736397879,3.963634335940527,Club Joventut Badalona,13.4,No agresiva,Ricky Rubio
+34945,62,9.0,43.10613589816623,7.523276868147592,San Pablo Burgos,12.0,No agresiva,Raul Neto
+34962,36,4.0,37.010061740875244,-12.003876687873548,BC Barcelona,7.6,No agresiva,Willy Hernangomez
+34982,60,6.0,33.3067299524943,0.8545333143340214,Real Madrid,12.1,No agresiva,Facundo Campazzo
+34992,46,3.0,32.843905766805015,-14.443653661016334,Bitci Baskonia,9.0,No agresiva,Timothe Luwawu-Cabarrot
+35028,85,6.0,36.556874910990395,-3.539809633307827,Coviran Granada,15.2,No agresiva,Matt Thomas
+35096,48,1.0,44.113861083984375,-3.5021040667907926,Bitci Baskonia,9.4,No agresiva,Rodions Kurucs
+35222,155,12.0,45.70718161265055,-1.1676816698190702,Casademont Zaragoza,13.3,No agresiva,Devin Robinson
+35326,44,3.0,36.4343376159668,-9.406430566912123,Malaga,9.8,No agresiva,James Webb
+35376,64,4.0,46.45398426055908,2.2957383898518415,Bilbao Basket,11.0,No agresiva,Darrun Hilliard
+35402,107,5.0,37.92586326599121,-10.473280728177643,Dreamland Gran Canaria,10.9,No agresiva,Nico Brussino
+35475,8,2.0,31.455883026123047,-7.74169123722444,Valencia BC,2.1,No agresiva,Isaac Nogues
+35581,73,5.0,44.65364322662354,-1.23310402478225,BC MoraBanc Andorra,12.4,No agresiva,Aaron Best
+35726,10,0.0,,,Real Madrid,2.0,No agresiva,David Kramer
+35806,69,3.0,33.563302993774414,-1.4831028205983685,BAXI Manresa,11.8,No agresiva,Retin Obasohan
+35821,73,3.0,39.51572799682617,7.472612406201961,Bilbao Basket,12.5,No agresiva,Luke Petrasek
+35852,46,4.0,40.236313343048096,-3.8388855065663865,Casademont Zaragoza,4.0,No agresiva,DJ Stephens
+36019,57,4.0,51.820616722106934,7.920050392541906,Real Madrid,11.5,No agresiva,Walter Tavares
+58359,16,1.0,98.9728012084961,32.055118090408286,Malaga,3.6,No agresiva,Justin Cobbs
+58361,63,5.0,50.91116561889648,7.853208187514943,Casademont Zaragoza,5.4,No agresiva,Gabriel Olaseni
+58436,37,3.0,39.38770294189453,-0.3204969725598848,Basquet Girona,8.0,No agresiva,Derek Ryan Needham
+58474,90,9.0,41.03087594774034,-3.388387788938802,Leche Rio Breogan,9.0,No agresiva,DeWayne Russell
+58771,97,9.0,54.74925020005968,6.93411419772764,Leche Rio Breogan,9.7,No agresiva,Mihajlo Andric
+59036,59,6.0,42.85675303141276,2.6680349380004778,CB UCAM Murcia,9.9,No agresiva,Howard Sant-Roos
+59075,8,0.0,,,San Pablo Burgos,1.5,No agresiva,Augusto Lima
+59089,41,2.0,35.952096939086914,10.912854627483574,CB UCAM Murcia,6.9,No agresiva,Moussa Diagne
+59090,96,13.0,44.41857176560622,-2.0872886556148553,CB UCAM Murcia,16.1,No agresiva,Emanuel Ion Cate
+59091,53,7.0,34.53814533778599,-4.007838494469189,CB UCAM Murcia,8.9,No agresiva,Sander Raieste
+59092,81,2.0,38.69557762145996,-8.047953910659075,CB UCAM Murcia,13.6,No agresiva,Toni Nakic
+59093,13,0.0,,,CB UCAM Murcia,2.2,No agresiva,Wilhelm Falk
+59094,1,1.0,11.338025093078613,-6.827144064212597,CB UCAM Murcia,0.2,No agresiva,De La Torre Ruben Lopez
+59095,82,7.0,48.23948533194406,3.3598230879774795,CB UCAM Murcia,13.8,No agresiva,Dylan Ennis
+59096,80,8.0,55.39608955383301,6.360513250678526,Club Joventut Badalona,14.5,No agresiva,Ante Tomic
+59097,37,1.0,34.80497741699219,-4.337924645689391,Club Joventut Badalona,6.7,No agresiva,Adam Hanga
+59098,13,2.0,36.140381813049316,1.317706990443412,Club Joventut Badalona,2.4,No agresiva,Guillem Vives
+59099,56,8.0,36.06346797943115,-4.900016141367703,Club Joventut Badalona,10.2,No agresiva,Ludvig Hakanson
+59100,80,5.0,46.42581081390381,-0.9252216312434356,Club Joventut Badalona,14.5,No agresiva,Yannick Kraag
+59101,69,2.0,38.338029861450195,0.21108539825816308,Club Joventut Badalona,12.5,No agresiva,Miguel Allen Montesdeoca
+59102,32,2.0,45.68560218811035,18.301811724582315,Club Joventut Badalona,5.8,No agresiva,Michael Ruzic
+59103,71,4.0,41.36026048660278,-3.1888130679652473,Leche Rio Breogan,7.1,No agresiva,Dragan Apic
+59104,100,8.0,40.85342454910278,-0.9581959095307724,Leche Rio Breogan,10.0,No agresiva,Dominik Mavra
+59105,100,2.0,25.85978364944458,-16.992763892449325,Leche Rio Breogan,10.0,No agresiva,Arturs Kurucs
+59106,56,1.0,52.861297607421875,6.337225393352682,Leche Rio Breogan,5.6,No agresiva,Jordan Sakho
+59107,121,13.0,46.022499377910904,5.034208598301704,Leche Rio Breogan,12.1,No agresiva,Aleksandar Aranitovic
+59108,91,6.0,50.257070541381836,5.3100188215236885,Leche Rio Breogan,9.1,No agresiva,Bakary Dibba
+59110,94,7.0,46.37499237060547,0.8239131970690607,Leche Rio Breogan,9.4,No agresiva,Danko Brankovic
+59112,33,5.0,45.50363655090332,0.8214742712911616,Lenovo Tenerife,5.8,No agresiva,Joan Sastre
+59113,57,8.0,41.33126378059387,1.0191610579836556,Lenovo Tenerife,10.1,No agresiva,Aaron Doornekamp
+59114,63,4.0,41.25575590133667,-5.130358579678634,Lenovo Tenerife,11.1,No agresiva,Tim Abromaitis
+59115,36,1.0,40.251983642578125,11.623379892135109,Lenovo Tenerife,6.4,No agresiva,Thomas Scrubb
+59116,46,4.0,32.843262672424316,-8.978253213798729,Lenovo Tenerife,8.1,No agresiva,Jaime Fernandez Bernabe
+59117,42,5.0,57.800513458251956,6.401487688638289,Lenovo Tenerife,7.4,No agresiva,Rokas Giedraitis
+59118,63,2.0,85.10398483276367,19.057114239043806,Lenovo Tenerife,11.1,No agresiva,Giorgi Shermadini
+59119,40,3.0,41.10637664794922,-7.957351044231916,Lenovo Tenerife,7.1,No agresiva,Francisco Guerra
+59120,47,5.0,29.173019790649413,-17.886396332935306,Lenovo Tenerife,8.3,No agresiva,Bruno Fitipaldo
+59121,8,1.0,47.88967514038086,5.945238063150015,Lenovo Tenerife,1.4,No agresiva,Hector Alderete Diaz
+59122,65,8.0,39.66346263885498,-13.932825680856102,Lenovo Tenerife,11.5,No agresiva,Marcelinho Huertas
+59123,59,7.0,36.59185750143869,-4.878930099012741,Malaga,13.1,No agresiva,Alberto Diaz
+59124,33,3.0,40.44608243306478,5.089549428829411,Malaga,7.3,No agresiva,Augustine Rubit
+59125,36,0.0,,,Malaga,8.0,No agresiva,Jonathan Barreiro
+59126,21,1.0,38.35404968261719,-4.689849963873144,Malaga,4.7,No agresiva,Emir Sulejmanovic
+59127,41,2.0,58.21909141540527,4.48532581183272,Malaga,9.1,No agresiva,Aleksander Balcerowski
+59131,39,1.0,43.20917510986328,-8.365581184018737,San Pablo Burgos,7.5,No agresiva,Pablo Almazan Sierra
+59132,44,2.0,53.82961463928223,0.756262170311004,San Pablo Burgos,8.5,No agresiva,Luke Fischer
+59133,44,6.0,35.78883902231852,0.129741631234315,San Pablo Burgos,8.5,No agresiva,Leonardo Simoes Meindl
+59134,53,5.0,42.188037109375,-3.6914937291593786,San Pablo Burgos,10.2,No agresiva,Gonzalo Corbalan
+59135,69,4.0,55.027639389038086,5.488921444795178,Bitci Baskonia,13.5,No agresiva,Matteo Spagnolo
+59136,44,4.0,34.95476317405701,-8.286443727579018,Bitci Baskonia,8.6,No agresiva,Gytis Radzevicius
+59137,46,4.0,42.37567377090454,-0.5482116549083234,Bitci Baskonia,9.0,No agresiva,Clement Frisch
+59138,47,5.0,55.0801284790039,3.829024590211138,Bitci Baskonia,9.2,No agresiva,Khalifa Diop
+59139,36,2.0,31.398393630981445,4.783166300695356,Bitci Baskonia,7.0,No agresiva,Rafael Villar Cornago
+59140,28,3.0,46.85302225748698,-0.6354600073805869,Valencia BC,7.2,No agresiva,Josep Puerto
+59141,44,3.0,48.96674474080404,-3.1029042245244747,Valencia BC,11.4,No agresiva,Jaime Pradilla
+59142,41,7.0,31.19144684927804,-1.1787588783052558,Valencia BC,10.6,No agresiva,Brancou Badio
+59143,28,2.0,47.45516586303711,8.922296571520295,Valencia BC,7.2,No agresiva,Neal Sako
+59144,46,4.0,36.36392259597778,-0.41163837531869873,Valencia BC,11.9,No agresiva,Jean Claudio Montero
+59146,76,7.0,44.81752804347447,-3.1052194945304157,Bilbao Basket,13.1,No agresiva,Margiris Normantas
+59147,74,9.0,39.31013870239258,-3.7277340969158126,Bilbao Basket,12.7,No agresiva,Tryggvi Hlinason
+59148,31,3.0,36.45629755655924,5.337419122254854,Bilbao Basket,5.3,No agresiva,Stefan Lazarevic
+59149,13,0.0,,,Bilbao Basket,2.2,No agresiva,Aleix Font
+59150,4,0.0,,,Bilbao Basket,0.7,No agresiva,Amar Sylla
+59151,84,8.0,34.724833488464355,-0.4726755734987851,Bilbao Basket,14.4,No agresiva,Melwin Jan Pantzar
+59152,42,7.0,52.15959576198033,4.934642899894369,Bilbao Basket,7.2,No agresiva,Bassala Bagayoko
+59153,28,1.0,28.356399536132812,0.07570159302512991,Dreamland Gran Canaria,2.8,No agresiva,Louis Labeyrie
+59154,41,2.0,41.64779090881348,-8.324192762225351,Dreamland Gran Canaria,4.2,No agresiva,Andrew Albicy
+59155,30,2.0,42.324140548706055,-13.48894943023435,Dreamland Gran Canaria,3.0,No agresiva,Miquel Salvo
+59156,91,10.0,45.61425609588623,-0.7714809956661973,Dreamland Gran Canaria,9.2,No agresiva,Pierre Pelos
+59157,80,12.0,51.10155010223389,3.731949470767166,Dreamland Gran Canaria,8.1,No agresiva,Mike Tobey
+59158,51,8.0,45.42725944519043,10.11311257862447,Dreamland Gran Canaria,5.2,No agresiva,Ziga Samar
+59159,2,0.0,,,Dreamland Gran Canaria,0.2,No agresiva,Loucas Nzambi Maniema
+59160,56,6.0,38.44205697377523,-2.881020889464915,BC Barcelona,11.8,No agresiva,Tornike Shengelia
+59161,37,2.0,35.26740837097168,2.694841107199423,BC Barcelona,7.8,No agresiva,Juan Ignacio Marcos
+59162,32,3.0,31.40718142191569,-6.42263650987352,BC Barcelona,6.7,No agresiva,Dario Brizuela
+59163,46,1.0,36.127586364746094,-0.7868307511766162,BC Barcelona,9.7,No agresiva,Kevin Punter
+59164,43,6.0,46.19886461893717,-1.7687153813080982,BC Barcelona,9.1,No agresiva,Joel Parra Lopez
+59165,41,3.0,46.20383326212565,7.244289023908358,BC Barcelona,8.6,No agresiva,Youssoupha Fall
+59167,68,5.0,34.19351081848144,-8.986202486050072,BC MoraBanc Andorra,11.5,No agresiva,Jose Francisco Ortega Soriano
+59170,75,5.0,49.64346427917481,-5.801215197868484,BC MoraBanc Andorra,12.7,No agresiva,Artem Pustovyi
+59174,43,4.0,24.846440315246582,-14.779377217680306,Real Madrid,8.7,No agresiva,Sergio Llull
+59175,34,3.0,56.77937316894531,18.45701584817214,Real Madrid,6.9,No agresiva,Gabriele Procida
+59179,45,9.0,46.63567288716634,1.565552066122042,BAXI Manresa,7.7,No agresiva,Louis Olinde
+59180,65,4.0,55.48176980018616,0.863008989457061,BAXI Manresa,11.1,No agresiva,Alex Reyes
+59181,70,4.0,33.582759380340576,-9.533638429071226,BAXI Manresa,12.0,No agresiva,Marcis Steinbergs
+59183,64,3.0,32.78514417012533,-0.7581208273740098,BAXI Manresa,10.9,No agresiva,Hugo Benitez
+59184,49,3.0,49.25721041361491,6.923175470372112,BAXI Manresa,8.4,No agresiva,Agustin Ubal
+59186,14,1.0,37.36419677734375,20.616459520780566,BAXI Manresa,2.4,No agresiva,Max Gaspa
+59187,30,3.0,33.55776278177897,-7.500815622568074,Basquet Girona,6.5,No agresiva,Jose Ignacio Vildoza
+59188,62,3.0,29.216968536376953,-5.44393136132355,Basquet Girona,13.4,No agresiva,Sergi Martinez Costa
+59189,61,6.0,45.221939404805504,1.706243841105047,Basquet Girona,13.2,No agresiva,Josep Busquets
+59190,43,6.0,38.05385939280192,-3.358879993124946,Basquet Girona,9.3,No agresiva,Mindaugas Susinskas
+59191,8,0.0,,,Basquet Girona,1.7,No agresiva,Guillem Ferrando Porro
+59192,44,7.0,61.39929362705776,12.271083258762872,Basquet Girona,9.5,No agresiva,Juan Fernandez
+59201,21,5.0,69.76653289794922,11.440780049037427,San Pablo Burgos,4.1,No agresiva,Juan Rubio
+59204,83,4.0,41.178165912628174,-1.8539747049225124,Casademont Zaragoza,7.1,No agresiva,Bojan Dubljevic
+59205,155,13.0,45.69180195148174,4.7887662947512215,Casademont Zaragoza,13.3,No agresiva,Santiago Yusta
+59206,119,5.0,40.39254608154297,8.830260076638073,Casademont Zaragoza,10.2,No agresiva,Miguel Gonzalez
+59207,114,7.0,38.17688424246652,-4.6678021931468265,Casademont Zaragoza,9.8,No agresiva,Marco Spissu
+59208,58,3.0,46.57983271280924,1.0062709752825991,Casademont Zaragoza,5.0,No agresiva,Joaquin Nazar Rodriguez Olivera
+59211,30,1.0,34.69469451904297,1.5091820742670308,BC MoraBanc Andorra,5.1,No agresiva,Konstantin Iroslavov Kostadinov
+59213,42,4.0,46.47708511352539,6.506992221783559,Malaga,9.3,No agresiva,Kendrick Perry
+59214,47,6.0,46.371646563212074,5.1336869583010944,BAXI Manresa,8.0,No agresiva,Daniel Perez
+59215,43,5.0,44.678097534179685,6.93556818218628,Real Madrid,8.7,No agresiva,Alberto Abalde
+59217,67,7.0,43.80464635576521,-1.1626749049122662,Coviran Granada,11.9,No agresiva,Luka Bozic
+59219,48,4.0,26.88508892059326,-20.248757597016855,Coviran Granada,8.6,No agresiva,Beka Burjanadze
+59220,68,3.0,61.43859100341797,3.4097215450723133,Coviran Granada,12.1,No agresiva,Jonathan Rousselle
+59221,49,4.0,52.122385025024414,-4.287822888715851,Coviran Granada,8.7,No agresiva,Jovan Kljajic
+59227,11,2.0,45.88313293457031,-7.004549643605607,BAXI Manresa,1.9,No agresiva,Archange Izaw Bolavie
+59229,17,1.0,26.358360290527344,-21.669300842209196,BC Barcelona,3.6,No agresiva,Sayon Keita
+59232,3,0.0,,,Coviran Granada,0.5,No agresiva,Eduardo Duran
+59233,46,2.0,37.445420265197754,-12.248320546260722,Coviran Granada,8.2,No agresiva,Micah Speight
+59234,1,0.0,,,BC MoraBanc Andorra,0.2,No agresiva,Aaron Ganal
+59237,44,3.0,46.775307973225914,-2.9157090908006063,Malaga,9.8,No agresiva,Nihad Dedovic
+59246,15,0.0,,,BC Barcelona,3.2,No agresiva,Daniel Gonzalez
+59290,53,3.0,35.64821116129557,-5.645372678047281,BC Barcelona,11.2,No agresiva,Juan Nunez Garcia
+59295,63,2.0,56.51680946350098,5.098812728925935,Dreamland Gran Canaria,6.4,No agresiva,Carlos Alocen
+59301,36,2.0,63.69039726257324,11.384903038710611,Coviran Granada,6.4,No agresiva,Babatunde Olumuyiwa
+59374,41,7.0,56.326598576136995,11.582310022510853,BC MoraBanc Andorra,6.9,No agresiva,Kyle Kuric
+59386,14,0.0,,,Leche Rio Breogan,1.4,No agresiva,Ivan Cruz Uceda
+59475,20,1.0,95.26277160644531,31.802276350475616,BC MoraBanc Andorra,3.4,No agresiva,Stan Okoye
+59527,50,4.0,61.67873668670654,8.790669949492452,Casademont Zaragoza,4.3,No agresiva,Jaime Fernandez Manzanares
+61550,52,3.0,29.230292638142902,-9.903416292303694,Dreamland Gran Canaria,5.3,No agresiva,Brandon Jefferson
+63998,17,2.0,54.124794006347656,5.627565671098214,Leche Rio Breogan,1.7,No agresiva,Jordan Walker
+94471,18,2.0,49.71491813659668,2.040946255321387,Dreamland Gran Canaria,1.8,No agresiva,Mervedi Kasekelayi Miteo

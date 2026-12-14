@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap");
+:root{--bg:#000000;--card:#0F0F0F;--line:#262626;--text:#FFFFFF;--sub:#B3B3B3;--accent:#fd6a0f;--mint:#C5E8D2}
+body{font-family:"DM Sans",system-ui,sans-serif;font-optical-sizing:none;margin:0;padding:16px;background:var(--bg);color:var(--text);line-height:1.45;font-size:16px}
+h1{font-size:28px;font-weight:700;margin:0 0 6px;letter-spacing:-.01em;color:var(--text)}
+h2{font-size:17px;font-weight:700;margin:26px 0 10px;color:var(--accent)}
+p{margin:0}
+.sub{font-size:15px;color:var(--sub);margin:0 0 14px}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.brand-txt{font-size:15px;font-weight:700;color:var(--text)}
+.brand-pill{background:#fff;border-radius:6px;padding:6px 10px;display:inline-flex;align-items:center}
+.brand-pill img{height:26px;width:auto;display:block}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.filters label{font-size:14px;color:var(--sub);display:flex;flex-direction:column;gap:4px}
+select{font-family:inherit;font-size:16px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);min-width:200px}
+select:focus{outline:2px solid var(--accent)}
+option{background:var(--card);color:var(--text)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;background:transparent;color:var(--text)}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap;background:transparent}
+th{font-size:13px;font-weight:700;color:var(--sub)}
+td{color:var(--text)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.nota{display:inline-block;min-width:24px;text-align:center;font-weight:700;font-size:16px;border-radius:4px;padding:2px 7px;background:var(--mint);color:#000}
+.nv{font-size:14px;color:var(--sub);border:1px solid var(--line);border-radius:4px;padding:2px 7px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:10px}
+.card .name{font-size:24px;font-weight:700;color:var(--text)}
+.card .meta{font-size:15px;color:var(--sub);margin:2px 0 12px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0 6px}
+.mc{background:#000;border:1px solid var(--line);border-radius:8px;padding:10px 11px}
+.mc .k{font-size:13px;color:var(--sub)}
+.mc .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px;color:var(--text)}
+.mc .c{font-size:13px;color:var(--sub);margin-top:3px}
+.mc .c.better{color:var(--mint)}
+.mc .c.worse{color:var(--accent)}
+.res{font-size:16px;margin:10px 0 0;padding:10px 12px;background:#000;border:1px solid var(--line);border-radius:8px;color:var(--text)}
+.res strong{color:var(--accent);font-weight:700}
+.note{font-size:14px;color:var(--sub);margin:6px 0 0}
+.empty{font-size:15px;color:var(--sub);padding:8px 0}
+.warn{font-size:14px;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:7px 9px;margin-bottom:10px}
+.clickable:hover td{background:#141414}
+.foot{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="top">
+  <span class="brand-txt">SkillCorner</span>
+  <span class="brand-pill"><img src="/_blob/f3e8cc6ca26217ad2aa6b41a283ff744" alt="PySport open source"></span>
+</div>
+<h1>Defensive role detection</h1>
+<p class="sub">10 ACB 2025-26 games, SkillCorner competition data. Ratings 1 to 5 need 5 cases or more in the role (quintiles of the average weighted by cases, K = 20). Pts vs expected: negative = better than expected for the defense.</p>
+
+<div id="posWarn" class="warn" style="display:none">Court positions pending: the position filter will activate once they are filled in.</div>
+
+<div class="filters">
+  <label>Position
+    <select id="selPos"></select>
+  </label>
+  <label>Role
+    <select id="selRol"></select>
+  </label>
+  <label>Defense style
+    <select id="selEsq"></select>
+  </label>
+</div>
+
+<h2>Best in this role</h2>
+<div class="filters">
+  <label>Team
+    <select id="selTeam"></select>
+  </label>
+  <label>Sort by
+    <select id="selSort"></select>
+  </label>
+</div>
+<div id="ranking" class="scroll"></div>
+
+<h2>Player profile</h2>
+<div class="filters">
+  <label>Player
+    <select id="selJug"></select>
+  </label>
+</div>
+<div id="ficha"></div>
+
+<div class="foot">
+  <span>Data: SkillCorner</span>
+  <span>Analysis: PySport</span>
+</div>
+
+<script>
+var POS = [['','All'],['Guard','Guard'],['Forward','Forward'],['Center','Center']];
+var ROLES = [
+  ['Defensor de base','Ball defender (residual)'],
+  ['Defensor del bloqueador','Screener defender (residual)'],
+  ['Helper','Helper: help defense + last (residual)']
+];
+var ROLE_EN = {};
+ROLES.forEach(function (r) { ROLE_EN[r[0]] = r[1]; });
+var ESQ = [['Todas','All defense'],['Agresiva (show)','Aggressive (show)'],['No agresiva','Not aggressive']];
+var COVERAGE = ['over', 'under', 'show', 'soft', 'switch', 'ice', 'blitz', 'none'];
+var state = { pos: '', rol: ROLES[0][0], jug: '', esq: 'Todas', team: '', sort: 'rating' };
+var SORTS = [['rating', 'Rating (best first)'], ['value', 'Metric value (best first)'], ['cases', 'Cases (most first)'], ['name', 'Name (A–Z)']];
+var built = false;
+
+function rows(id) {
+  var d = dash.data(id);
+  return (d && d.status === 'ok' && Array.isArray(d.data)) ? d.data : null;
+}
+function num(x) { var v = Number(x); return (x === '' || x === null || x === undefined || !isFinite(v)) ? null : v; }
+function fmt(x, dec) { var v = num(x); return v === null ? '—' : v.toFixed(dec); }
+function esc(t) { return String(t == null ? '' : t); }
+function mean(list) { return list.length ? list.reduce(function (a, b) { return a + b; }, 0) / list.length : null; }
+function opt(sel, value, label) {
+  var o = document.createElement('option');
+  o.value = value; o.textContent = label; sel.appendChild(o);
+}
+function buildSelectors() {
+  if (built) return;
+  built = true;
+  var sp = document.getElementById('selPos');
+  POS.forEach(function (p) { opt(sp, p[0], p[1]); });
+  sp.addEventListener('change', function () { state.pos = sp.value; state.jug = ''; render(); });
+  var sr = document.getElementById('selRol');
+  ROLES.forEach(function (r) { opt(sr, r[0], r[1]); });
+  sr.value = state.rol;
+  sr.addEventListener('change', function () { state.rol = sr.value; render(); });
+  var se = document.getElementById('selEsq');
+  ESQ.forEach(function (e) { opt(se, e[0], e[1]); });
+  se.value = state.esq;
+  se.addEventListener('change', function () { state.esq = se.value; render(); });
+  document.getElementById('selJug').addEventListener('change', function (e) { state.jug = e.target.value; render(); });
+  var stm = document.getElementById('selTeam');
+  stm.addEventListener('change', function () { state.team = stm.value; render(); });
+  var ss = document.getElementById('selSort');
+  SORTS.forEach(function (s) { opt(ss, s[0], s[1]); });
+  ss.value = state.sort;
+  ss.addEventListener('change', function () { state.sort = ss.value; render(); });
+}
+function makeClickable(tr, pid) {
+  tr.className = 'clickable';
+  tr.title = 'Open defensive profile';
+  tr.addEventListener('click', function () {
+    state.jug = String(pid);
+    render();
+    var el = document.getElementById('ficha');
+    if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+}
+function cellText(tr, text, cls) {
+  var td = document.createElement('td');
+  if (cls) td.className = cls;
+  td.textContent = text;
+  tr.appendChild(td);
+  return td;
+}
+function header(t, labels, numCols) {
+  var tr = document.createElement('tr');
+  labels.forEach(function (l, i) {
+    var th = document.createElement('th');
+    th.textContent = l;
+    if (numCols.indexOf(i) >= 0) th.className = 'num';
+    tr.appendChild(th);
+  });
+  t.appendChild(tr);
+}
+function isRebound(rol) { return esc(rol).indexOf('Rebote') === 0; }
+function valueText(rol, v, dec) { return isRebound(rol) ? fmt(v, 0) + ' %' : fmt(v, dec); }
+
+function render() {
+  buildSelectors();
+  var ficha = rows('ficha-jugadores');
+  var roles = rows('roles-por-jugador');
+  var rec = rows('recursos-bloqueo');
+  var mets = rows('metricas-esquema');
+  var rank = document.getElementById('ranking');
+  var fichaEl = document.getElementById('ficha');
+  if (!ficha || !roles) {
+    rank.textContent = ''; var p = document.createElement('div'); p.className = 'empty'; p.textContent = 'Loading…';
+    rank.appendChild(p); return;
+  }
+  // Ratings and role data for the selected defense style only
+  roles = roles.filter(function (r) { return r.esquema === state.esq; });
+  var fmap = {};
+  ficha.forEach(function (f) { fmap[String(f.playerId)] = f; });
+  var anyPos = ficha.some(function (f) { return esc(f.posicion_cancha) !== ''; });
+  document.getElementById('posWarn').style.display = anyPos ? 'none' : 'block';
+
+  function inPos(pid) {
+    if (!state.pos) return true;
+    var f = fmap[String(pid)];
+    return !!f && esc(f.posicion_cancha).split('/').indexOf(state.pos) >= 0;
+  }
+
+  // ---- Ranking (overall ratings for the selected role)
+  // Team filter options
+  var sTeam = document.getElementById('selTeam');
+  if (sTeam && sTeam.options.length === 0) {
+    opt(sTeam, '', 'All teams');
+    ficha.map(function (f) { return esc(f.equipo); })
+      .filter(function (v, i, a) { return v && a.indexOf(v) === i; })
+      .sort()
+      .forEach(function (tm) { opt(sTeam, tm, tm); });
+  }
+  if (sTeam) sTeam.value = state.team;
+  function teamOk(pid) {
+    if (!state.team) return true;
+    var f = fmap[String(pid)];
+    return !!f && esc(f.equipo) === state.team;
+  }
+  var nameOf = function (pid) { var f = fmap[String(pid)]; return f ? esc(f.nombre) : ''; };
+
+  var lista = roles.filter(function (r) {
+    return r.rol === state.rol && num(r.nota) !== null && inPos(r.playerId) && teamOk(r.playerId);
+  });
+  lista.sort(function (a, b) {
+    if (state.sort === 'value') return isRebound(state.rol) ? num(b.media) - num(a.media) : num(a.media) - num(b.media);
+    if (state.sort === 'cases') return num(b.n) - num(a.n);
+    if (state.sort === 'name') return nameOf(a.playerId) < nameOf(b.playerId) ? -1 : 1;
+    var d = num(b.nota) - num(a.nota);
+    return d !== 0 ? d : num(b.ajustado) - num(a.ajustado);
+  });
+  var isAy = state.rol === 'Helper';
+  rank.textContent = '';
+  var rawList = roles.filter(function (r) {
+    return r.rol === state.rol && num(r.n) >= 1 && inPos(r.playerId) && teamOk(r.playerId);
+  }).sort(function (a, b) {
+    if (state.sort === 'value') return isRebound(state.rol) ? num(b.media) - num(a.media) : num(a.media) - num(b.media);
+    if (state.sort === 'name') return nameOf(a.playerId) < nameOf(b.playerId) ? -1 : 1;
+    return num(b.n) - num(a.n);
+  });
+  if (!lista.length && !rawList.length) {
+    var conCasos = roles.filter(function (r) { return r.rol === state.rol && num(r.n) >= 5 && inPos(r.playerId); }).length;
+    var e = document.createElement('div'); e.className = 'empty';
+    e.textContent = conCasos
+      ? 'Only ' + conCasos + ' player(s) with 5 cases or more in this role' + (state.pos ? ' and this position' : '') + ': not enough to rate them (minimum 5 rated players per role).'
+      : 'No player with 5 cases or more in this role' + (state.pos ? ' and this position' : '') + '.';
+    rank.appendChild(e);
+  } else if (!lista.length) {
+    var tr0 = document.createElement('table');
+    header(tr0, ['Player', 'Team', 'Position', 'Cases', 'Pts vs expected'].concat(isAy ? ['% good help'] : []), [3, 4, 5]);
+    rawList.slice(0, 25).forEach(function (r) {
+      var f = fmap[String(r.playerId)] || {};
+      var row = document.createElement('tr');
+      makeClickable(row, r.playerId);
+      cellText(row, esc(f.nombre) || String(r.playerId), '');
+      cellText(row, esc(f.equipo), '');
+      cellText(row, esc(f.posicion_cancha) || '—', '');
+      cellText(row, String(num(r.n)), 'num');
+      cellText(row, fmt(r.media, 1), 'num');
+      if (isAy) cellText(row, num(r.pct_buena) === null ? '—' : Math.round(num(r.pct_buena) * 100) + ' %', 'num');
+      tr0.appendChild(row);
+    });
+    rank.appendChild(tr0);
+    var nr = document.createElement('div'); nr.className = 'note';
+    nr.textContent = 'Not rated: fewer than 5 players with 5 or more cases in this role. Shown for reference only, sorted by cases.';
+    rank.appendChild(nr);
+  } else {
+    var t = document.createElement('table');
+    var labels = ['#', 'Player', 'Team', 'Position', 'Cases', isRebound(state.rol) ? 'Rebound %' : 'Pts vs expected'];
+    if (isAy) labels.push('% good help');
+    labels.push('Rating');
+    header(t, labels, labels.map(function (l, i) { return i; }).filter(function (i) { return i >= 4; }));
+    // Click a column header to sort the table by that column (best first)
+    var ths = t.querySelectorAll('th');
+    var colSort = { 1: 'name', 4: 'cases', 5: 'value' };
+    colSort[ths.length - 1] = 'rating';
+    Object.keys(colSort).forEach(function (k) {
+      var th = ths[Number(k)];
+      if (!th) return;
+      th.style.cursor = 'pointer';
+      th.title = 'Click to sort by this column';
+      th.addEventListener('click', function () {
+        state.sort = colSort[k];
+        var ssel = document.getElementById('selSort');
+        if (ssel) ssel.value = state.sort;
+        render();
+      });
+    });
+    lista.slice(0, 40).forEach(function (r, i) {
+      var f = fmap[String(r.playerId)] || {};
+      var tr = document.createElement('tr');
+      makeClickable(tr, r.playerId);
+      cellText(tr, String(i + 1), 'num');
+      cellText(tr, esc(f.nombre) || String(r.playerId), '');
+      cellText(tr, esc(f.equipo), '');
+      cellText(tr, esc(f.posicion_cancha) || '—', '');
+      cellText(tr, String(num(r.n)), 'num');
+      cellText(tr, valueText(state.rol, r.media, 1), 'num');
+      if (isAy) cellText(tr, num(r.pct_buena) === null ? '—' : Math.round(num(r.pct_buena) * 100) + ' %', 'num');
+      var td = document.createElement('td'); td.className = 'num';
+      var s = document.createElement('span'); s.className = 'nota'; s.textContent = String(num(r.nota));
+      td.appendChild(s); tr.appendChild(td);
+      t.appendChild(tr);
+    });
+    rank.appendChild(t);
+    var nt = document.createElement('div'); nt.className = 'note';
+    nt.textContent = 'Click any player to open their profile. Ratings for: ' +(state.esq === 'Todas' ? 'all defense' : state.esq === 'Agresiva (show)' ? 'aggressive defense (show)' : 'not aggressive defense') + '. Order: rating, then difference from the average within each rating (weighted by cases).';
+    rank.appendChild(nt);
+  }
+
+  // ---- Player selector (by position)
+  var sj = document.getElementById('selJug');
+  var jugadores = ficha.filter(function (f) { return inPos(f.playerId); })
+    .sort(function (a, b) { return esc(a.nombre) < esc(b.nombre) ? -1 : 1; });
+  var actual = state.jug;
+  sj.textContent = '';
+  opt(sj, '', 'Choose a player (' + jugadores.length + ')');
+  jugadores.forEach(function (f) { opt(sj, String(f.playerId), esc(f.nombre)); });
+  if (actual && jugadores.some(function (f) { return String(f.playerId) === actual; })) sj.value = actual;
+  else { sj.value = ''; state.jug = ''; }
+  document.getElementById('selEsq').value = state.esq;
+
+  // ---- Profile
+  fichaEl.textContent = '';
+  if (!state.jug) {
+    var h = document.createElement('div'); h.className = 'empty';
+    h.textContent = 'Choose a player to see their defensive quality in each role.';
+    fichaEl.appendChild(h); return;
+  }
+  var f = fmap[state.jug] || {};
+  var card = document.createElement('div'); card.className = 'card';
+  var nm = document.createElement('div'); nm.className = 'name'; nm.textContent = esc(f.nombre);
+  var mt = document.createElement('div'); mt.className = 'meta';
+  mt.textContent = esc(f.equipo) + ' · ' + (esc(f.posicion_cancha) || 'position pending') + ' · ' + (state.esq === 'Todas' ? 'all defense' : state.esq === 'Agresiva (show)' ? 'aggressive defense (show)' : 'not aggressive');
+  card.appendChild(nm); card.appendChild(mt);
+
+  // Metrics for the selected defense style, compared with the average of all players
+  var mrows = (mets || []).filter(function (m) { return m.esquema === state.esq; });
+  var me = mrows.filter(function (m) { return String(m.playerId) === state.jug; })[0];
+  var withDef = mrows.filter(function (m) { return num(m.defensas) > 0; });
+  var withTiros = mrows.filter(function (m) { return num(m.tiros_def) > 0; });
+  var avgDef = mean(withDef.map(function (m) { return num(m.defensas); }));
+  var avgVol = mean(withDef.map(function (m) { return num(m.volumen_pct); }));
+  var avgTiros = mean(withTiros.map(function (m) { return num(m.tiros_def); }));
+  var avgPts = mean(withTiros.map(function (m) { return num(m.pts_vs_esperado); }));
+  var avgCal = mean(withTiros.map(function (m) { return num(m.calidad_permitida); }));
+  var withReb = mrows.filter(function (m) { return num(m.rebote_casos) > 0; });
+  var avgReb = mean(withReb.map(function (m) { return num(m.rebote_pct); }));
+  var perPlayer = {};
+  roles.forEach(function (r) {
+    if (num(r.nota) === null) return;
+    (perPlayer[String(r.playerId)] = perPlayer[String(r.playerId)] || []).push(num(r.nota));
+  });
+  var scores = Object.keys(perPlayer).map(function (k) { return mean(perPlayer[k]); });
+  var avgScore = mean(scores);
+  var myScore = perPlayer[state.jug] ? mean(perPlayer[state.jug]) : null;
+
+  function cmp(v, avg, lowerIsBetter, dec) {
+    if (v === null || avg === null) return { txt: 'avg —', cls: '' };
+    var d = v - avg;
+    var sign = d > 0 ? '+' : '';
+    var txt = 'avg ' + avg.toFixed(dec) + ' · ' + sign + d.toFixed(dec) + ' vs avg';
+    var cls = '';
+    if (lowerIsBetter !== null) cls = ((lowerIsBetter && d < 0) || (!lowerIsBetter && d > 0)) ? 'better' : (d === 0 ? '' : 'worse');
+    return { txt: txt, cls: cls };
+  }
+  var defs = [
+    ['Total defenses', me ? num(me.defensas) : null, avgDef, null, 0, 0],
+    ['Volume (% of team)', me ? num(me.volumen_pct) : null, avgVol, null, 1, 1],
+    ['Shots defended', me ? num(me.tiros_def) : null, avgTiros, null, 0, 0],
+    ['Pts vs expected', me && num(me.tiros_def) > 0 ? num(me.pts_vs_esperado) : null, avgPts, true, 1, 1],
+    ['Avg shot quality allowed', me && num(me.tiros_def) > 0 ? num(me.calidad_permitida) : null, avgCal, true, 1, 1],
+    ['Rebound near rim, extra defender (%)', me && num(me.rebote_casos) > 0 ? num(me.rebote_pct) : null, avgReb, false, 1, 1],
+    ['Scoring (1–5)', myScore, avgScore, false, 1, 1]
+  ];
+  var mg = document.createElement('div'); mg.className = 'metrics';
+  defs.forEach(function (d) {
+    var c = document.createElement('div'); c.className = 'mc';
+    var k = document.createElement('div'); k.className = 'k'; k.textContent = d[0];
+    var v = document.createElement('div'); v.className = 'v';
+    v.textContent = d[1] === null ? '—' : d[1].toFixed(d[4]) + (d[0].indexOf('(%)') >= 0 ? ' %' : '');
+    var cm = cmp(d[1], d[2], d[3], d[5]);
+    var cc = document.createElement('div'); cc.className = 'c ' + cm.cls; cc.textContent = cm.txt;
+    c.appendChild(k); c.appendChild(v); c.appendChild(cc); mg.appendChild(c);
+  });
+  card.appendChild(mg);
+  // Share of his defenses in aggressive (show) vs not aggressive possessions
+  var mixRows = (mets || []).filter(function (m) { return String(m.playerId) === state.jug; });
+  var rowAgr = mixRows.filter(function (m) { return m.esquema === 'Agresiva (show)'; })[0];
+  var rowNo = mixRows.filter(function (m) { return m.esquema === 'No agresiva'; })[0];
+  var dA = rowAgr ? (num(rowAgr.defensas) || 0) : 0;
+  var dN = rowNo ? (num(rowNo.defensas) || 0) : 0;
+  var dT = dA + dN;
+  var mix = document.createElement('div'); mix.className = 'res';
+  if (dT > 0) {
+    var pA = Math.round(100 * dA / dT);
+    mix.appendChild(document.createTextNode('Defense style: '));
+    var sA = document.createElement('strong'); sA.textContent = pA + ' % aggressive (show)';
+    mix.appendChild(sA);
+    mix.appendChild(document.createTextNode(' · ' + (100 - pA) + ' % not aggressive · ' + dT + ' defenses'));
+  } else {
+    mix.textContent = 'Defense style: no defenses recorded.';
+  }
+  card.appendChild(mix);
+  var mn = document.createElement('div'); mn.className = 'note';
+  mn.textContent = 'Total defenses: defensive assignments in the 10 games. Shots defended: shots where he was the assigned defender. Pts vs expected: shot quality minus expected, averaged over shots defended (green = better). Avg shot quality allowed: average shot quality (0–100) of the shots he defended; not points or possessions, lower = better. Scoring: average of his 1–5 ratings (green = above average). Defense style: aggressive = a show was used in the possession. Rebound: % of defensive rebounds when he was within 10 ft of the rim in shots with an extra defender (defenders minus attackers ≥ +1). It is a complement, not a rated role; higher = better.';
+  card.appendChild(mn);
+
+  // Roles: value compared with the role average (players with 5+ cases)
+  var mine = roles.filter(function (r) { return String(r.playerId) === state.jug; });
+  var t2 = document.createElement('table'); t2.style.marginTop = '12px';
+  header(t2, ['Role', 'Cases', 'Value', 'Role average', 'Rating'], [1, 2, 3, 4]);
+  if (!mine.length) {
+    var n0 = document.createElement('div'); n0.className = 'empty';
+    n0.textContent = 'Not enough cases in any role.';
+    card.appendChild(n0);
+  } else {
+    mine.sort(function (a, b) { return esc(a.rol) < esc(b.rol) ? -1 : 1; });
+    mine.forEach(function (r) {
+      var sameRole = roles.filter(function (x) { return x.rol === r.rol && num(x.n) >= 5 && num(x.media) !== null; });
+      var avgRole = mean(sameRole.map(function (x) { return num(x.media); }));
+      var tr = document.createElement('tr');
+      cellText(tr, ROLE_EN[r.rol] || esc(r.rol), '');
+      cellText(tr, String(num(r.n)), 'num');
+      cellText(tr, valueText(r.rol, r.media, 1), 'num');
+      cellText(tr, avgRole === null ? '—' : valueText(r.rol, avgRole, 1), 'num');
+      var td = document.createElement('td'); td.className = 'num';
+      if (num(r.nota) !== null) {
+        var s = document.createElement('span'); s.className = 'nota'; s.textContent = String(num(r.nota));
+        td.appendChild(s);
+      } else {
+        var v = document.createElement('span'); v.className = 'nv'; v.textContent = 'under 5 cases';
+        td.appendChild(v);
+      }
+      tr.appendChild(td);
+      t2.appendChild(tr);
+    });
+    card.appendChild(t2);
+    var rn = document.createElement('div'); rn.className = 'note';
+    rn.textContent = 'Role average: average of all players with 5 or more cases in that role and defense style.';
+    card.appendChild(rn);
+  }
+
+  // Coverage used in screens
+  var mineRec = (rec || []).filter(function (r) { return String(r.playerId) === state.jug; });
+  mineRec.forEach(function (r) {
+    var box = document.createElement('div'); box.className = 'res';
+    var pct = num(r.pct_principal);
+    box.appendChild(document.createTextNode(
+      (esc(r.posicion_bloqueo).indexOf('base') >= 0 ? 'When defending the base in the screen' : 'When defending the screener') + ': most-used coverage is '
+    ));
+    var strong = document.createElement('strong'); strong.textContent = esc(r.recurso_principal);
+    box.appendChild(strong);
+    box.appendChild(document.createTextNode(' (' + (pct === null ? '—' : Math.round(pct)) + ' % of ' + esc(r.n_bloqueos) + ' screens).'));
+    var tb = document.createElement('table'); tb.style.marginTop = '8px';
+    header(tb, ['Coverage', '% of ' + esc(r.n_bloqueos) + ' screens'], [1]);
+    COVERAGE.forEach(function (ty) {
+      var v = num(r['pct_' + ty]);
+      if (!v) return;
+      var tr = document.createElement('tr');
+      cellText(tr, ty, '');
+      cellText(tr, Math.round(v) + ' %', 'num');
+      tb.appendChild(tr);
+    });
+    box.appendChild(tb);
+    card.appendChild(box);
+  });
+  fichaEl.appendChild(card);
+}
+dash.onData(render);
+</script>
+</body>
+</html>

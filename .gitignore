@@ -1,0 +1,7 @@
+__pycache__/
+*.pkl
+.DS_Store
+scratch_read/
+# Tracking a 25 fps (~550 MB): no subido por límite de red del entorno.
+# Descargar desde SkillCorner Open Data y dejar en datos/skillcorner_open_data/tracking/
+datos/skillcorner_open_data/tracking/

@@ -1,0 +1,1608 @@
+game,shot,playerId,rol,buena,residuo,def_reb,nombre
+191313,shot-191313-1-0,59107,Ayuda fuerte,0.0,-5.259880377514733,,Aleksandar Aranitovic
+191313,shot-191313-1-0,59103,Ayuda fuerte,1.0,-5.259880377514733,,Dragan Apic
+191313,shot-191313-1-0,59107,Rebote (cerca del aro),,-5.259880377514733,,Aleksandar Aranitovic
+191313,shot-191313-1-0,58474,Rebote (cerca del aro),,-5.259880377514733,,DeWayne Russell
+191313,shot-191313-1-0,59103,Rebote (cerca del aro),,-5.259880377514733,,Dragan Apic
+191313,shot-191313-1-4,58771,Rebote (cerca del aro),,11.272674519772252,0.0,Mihajlo Andric
+191313,shot-191313-1-6,58361,Rebote (cerca del aro),,7.426939100190893,,Gabriel Olaseni
+191313,shot-191313-1-7,58771,Ayuda debil,0.0,6.107355644918918,,Mihajlo Andric
+191313,shot-191313-1-7,59107,Last,,6.107355644918918,,Aleksandar Aranitovic
+191313,shot-191313-1-7,59107,Rebote (cerca del aro),,6.107355644918918,,Aleksandar Aranitovic
+191313,shot-191313-1-7,59103,Rebote (cerca del aro),,6.107355644918918,,Dragan Apic
+191313,shot-191313-1-9,59105,Rebote (cerca del aro),,10.169942074035902,0.0,Arturs Kurucs
+191313,shot-191313-1-14,59107,Ayuda debil,0.0,4.413176516660826,,Aleksandar Aranitovic
+191313,shot-191313-1-14,59107,Last,,4.413176516660826,,Aleksandar Aranitovic
+191313,shot-191313-1-14,59107,Rebote (cerca del aro),,4.413176516660826,,Aleksandar Aranitovic
+191313,shot-191313-1-14,59104,Rebote (cerca del aro),,4.413176516660826,,Dominik Mavra
+191313,shot-191313-1-15,59208,Rebote (cerca del aro),,-8.912811697079889,1.0,Joaquin Nazar Rodriguez Olivera
+191313,shot-191313-1-17,58361,Rebote (cerca del aro),,-1.2805941713144975,,Gabriel Olaseni
+191313,shot-191313-1-17,59208,Rebote (cerca del aro),,-1.2805941713144975,,Joaquin Nazar Rodriguez Olivera
+191313,shot-191313-1-21,35222,Ayuda debil,0.0,19.306861691061087,,Devin Robinson
+191313,shot-191313-1-21,28857,Ayuda fuerte,0.0,19.306861691061087,,Justin Wright-Foreman
+191313,shot-191313-1-21,35222,Rebote (cerca del aro),,19.306861691061087,,Devin Robinson
+191313,shot-191313-1-21,28857,Rebote (cerca del aro),,19.306861691061087,,Justin Wright-Foreman
+191313,shot-191313-1-24,59108,Ayuda fuerte,0.0,2.8346515078520724,,Bakary Dibba
+191313,shot-191313-1-24,59107,Ayuda fuerte,1.0,2.8346515078520724,,Aleksandar Aranitovic
+191313,shot-191313-1-24,59110,Ayuda debil,0.0,2.8346515078520724,,Danko Brankovic
+191313,shot-191313-1-24,59110,Last,,2.8346515078520724,,Danko Brankovic
+191313,shot-191313-1-24,28410,Rebote (cerca del aro),,2.8346515078520724,,Francisco Alonso
+191313,shot-191313-1-24,59107,Rebote (cerca del aro),,2.8346515078520724,,Aleksandar Aranitovic
+191313,shot-191313-1-24,59110,Rebote (cerca del aro),,2.8346515078520724,,Danko Brankovic
+191313,shot-191313-1-28,59110,Rebote (cerca del aro),,10.771486806010685,,Danko Brankovic
+191313,shot-191313-1-29,63998,Ayuda fuerte,0.0,-2.7728605984238754,0.0,Jordan Walker
+191313,shot-191313-1-29,59110,Ayuda debil,0.0,-2.7728605984238754,0.0,Danko Brankovic
+191313,shot-191313-1-29,59110,Last,,-2.7728605984238754,0.0,Danko Brankovic
+191313,shot-191313-1-29,59108,Rebote (cerca del aro),,-2.7728605984238754,0.0,Bakary Dibba
+191313,shot-191313-1-29,28410,Rebote (cerca del aro),,-2.7728605984238754,0.0,Francisco Alonso
+191313,shot-191313-1-29,59110,Rebote (cerca del aro),,-2.7728605984238754,0.0,Danko Brankovic
+191313,shot-191313-1-31,59108,Ayuda debil,0.0,-7.910220473511373,,Bakary Dibba
+191313,shot-191313-1-31,28410,Ayuda fuerte,0.0,-7.910220473511373,,Francisco Alonso
+191313,shot-191313-1-31,59108,Rebote (cerca del aro),,-7.910220473511373,,Bakary Dibba
+191313,shot-191313-1-31,28410,Rebote (cerca del aro),,-7.910220473511373,,Francisco Alonso
+191313,shot-191313-1-34,59104,Ayuda debil,0.0,10.936562630152906,1.0,Dominik Mavra
+191313,shot-191313-1-34,63998,Ayuda fuerte,0.0,10.936562630152906,1.0,Jordan Walker
+191313,shot-191313-1-34,28410,Rebote (cerca del aro),,10.936562630152906,1.0,Francisco Alonso
+191313,shot-191313-1-35,59527,Ayuda debil,0.0,-7.909165888506664,1.0,Jaime Fernandez Manzanares
+191313,shot-191313-1-35,59204,Rebote (cerca del aro),,-7.909165888506664,1.0,Bojan Dubljevic
+191313,shot-191313-1-35,28857,Rebote (cerca del aro),,-7.909165888506664,1.0,Justin Wright-Foreman
+191313,shot-191313-2-39,59108,Rebote (cerca del aro),,14.499161020960234,,Bakary Dibba
+191313,shot-191313-2-40,35222,Rebote (cerca del aro),,-3.474280122817241,,Devin Robinson
+191313,shot-191313-2-40,58361,Rebote (cerca del aro),,-3.474280122817241,,Gabriel Olaseni
+191313,shot-191313-2-40,31739,Rebote (cerca del aro),,-3.474280122817241,,Trae Bell-Haynes
+191313,shot-191313-2-42,31739,Ayuda debil,0.0,9.866356203696668,,Trae Bell-Haynes
+191313,shot-191313-2-42,58361,Last,,9.866356203696668,,Gabriel Olaseni
+191313,shot-191313-2-42,35222,Rebote (cerca del aro),,9.866356203696668,,Devin Robinson
+191313,shot-191313-2-42,58361,Rebote (cerca del aro),,9.866356203696668,,Gabriel Olaseni
+191313,shot-191313-2-42,59205,Rebote (cerca del aro),,9.866356203696668,,Santiago Yusta
+191313,shot-191313-2-43,58361,Rebote (cerca del aro),,7.820160285008043,,Gabriel Olaseni
+191313,shot-191313-2-47,58361,Rebote (cerca del aro),,16.94973298107555,0.0,Gabriel Olaseni
+191313,shot-191313-2-49,58474,Ayuda fuerte,0.0,6.15735592965148,0.0,DeWayne Russell
+191313,shot-191313-2-49,59103,Rebote (cerca del aro),,6.15735592965148,0.0,Dragan Apic
+191313,shot-191313-2-51,58361,Ayuda debil,0.0,6.097375841842947,0.0,Gabriel Olaseni
+191313,shot-191313-2-51,35222,Rebote (cerca del aro),,6.097375841842947,0.0,Devin Robinson
+191313,shot-191313-2-52,59108,Ayuda fuerte,0.0,12.087738896577875,,Bakary Dibba
+191313,shot-191313-2-52,59107,Ayuda fuerte,0.0,12.087738896577875,,Aleksandar Aranitovic
+191313,shot-191313-2-52,59110,Rebote (cerca del aro),,12.087738896577875,,Danko Brankovic
+191313,shot-191313-2-52,58474,Rebote (cerca del aro),,12.087738896577875,,DeWayne Russell
+191313,shot-191313-2-61,28410,Ayuda fuerte,0.0,-9.809872680222313,1.0,Francisco Alonso
+191313,shot-191313-2-61,59108,Rebote (cerca del aro),,-9.809872680222313,1.0,Bakary Dibba
+191313,shot-191313-2-61,59107,Rebote (cerca del aro),,-9.809872680222313,1.0,Aleksandar Aranitovic
+191313,shot-191313-2-67,59206,Rebote (cerca del aro),,0.44265749700212353,1.0,Miguel Gonzalez
+191313,shot-191313-2-68,59108,Ayuda debil,1.0,4.327554438530527,0.0,Bakary Dibba
+191313,shot-191313-2-68,28410,Ayuda debil,0.0,4.327554438530527,0.0,Francisco Alonso
+191313,shot-191313-2-68,59108,Last,,4.327554438530527,0.0,Bakary Dibba
+191313,shot-191313-2-68,59108,Rebote (cerca del aro),,4.327554438530527,0.0,Bakary Dibba
+191313,shot-191313-2-68,59386,Rebote (cerca del aro),,4.327554438530527,0.0,Ivan Cruz Uceda
+191313,shot-191313-2-68,59105,Rebote (cerca del aro),,4.327554438530527,0.0,Arturs Kurucs
+191313,shot-191313-3-71,59105,Rebote (cerca del aro),,-7.52401549836717,0.0,Arturs Kurucs
+191313,shot-191313-3-71,59103,Rebote (cerca del aro),,-7.52401549836717,0.0,Dragan Apic
+191313,shot-191313-3-74,59107,Ayuda fuerte,0.0,-6.280400503434876,,Aleksandar Aranitovic
+191313,shot-191313-3-74,59103,Rebote (cerca del aro),,-6.280400503434876,,Dragan Apic
+191313,shot-191313-3-76,59107,Last,,8.714336935281587,1.0,Aleksandar Aranitovic
+191313,shot-191313-3-76,59107,Rebote (cerca del aro),,8.714336935281587,1.0,Aleksandar Aranitovic
+191313,shot-191313-3-76,59103,Rebote (cerca del aro),,8.714336935281587,1.0,Dragan Apic
+191313,shot-191313-3-77,35222,Rebote (cerca del aro),,-15.823544112129646,0.0,Devin Robinson
+191313,shot-191313-3-77,58361,Rebote (cerca del aro),,-15.823544112129646,0.0,Gabriel Olaseni
+191313,shot-191313-3-77,59205,Rebote (cerca del aro),,-15.823544112129646,0.0,Santiago Yusta
+191313,shot-191313-3-80,59107,Rebote (cerca del aro),,-12.231458400313315,,Aleksandar Aranitovic
+191313,shot-191313-3-80,59103,Rebote (cerca del aro),,-12.231458400313315,,Dragan Apic
+191313,shot-191313-3-84,59103,Ayuda fuerte,1.0,-9.537984726920364,1.0,Dragan Apic
+191313,shot-191313-3-84,58771,Rebote (cerca del aro),,-9.537984726920364,1.0,Mihajlo Andric
+191313,shot-191313-3-84,59103,Rebote (cerca del aro),,-9.537984726920364,1.0,Dragan Apic
+191313,shot-191313-3-90,31739,Ayuda debil,0.0,11.11094409836975,,Trae Bell-Haynes
+191313,shot-191313-3-90,58361,Last,,11.11094409836975,,Gabriel Olaseni
+191313,shot-191313-3-90,58361,Rebote (cerca del aro),,11.11094409836975,,Gabriel Olaseni
+191313,shot-191313-3-91,28410,Ayuda fuerte,0.0,0.25815422153700496,1.0,Francisco Alonso
+191313,shot-191313-3-91,28410,Rebote (cerca del aro),,0.25815422153700496,1.0,Francisco Alonso
+191313,shot-191313-3-91,58771,Rebote (cerca del aro),,0.25815422153700496,1.0,Mihajlo Andric
+191313,shot-191313-3-91,59103,Rebote (cerca del aro),,0.25815422153700496,1.0,Dragan Apic
+191313,shot-191313-3-93,58771,Ayuda fuerte,0.0,-0.4050057108370879,0.0,Mihajlo Andric
+191313,shot-191313-3-93,59110,Last,,-0.4050057108370879,0.0,Danko Brankovic
+191313,shot-191313-3-95,35222,Rebote (cerca del aro),,-8.639903060207828,0.0,Devin Robinson
+191313,shot-191313-3-95,59204,Rebote (cerca del aro),,-8.639903060207828,0.0,Bojan Dubljevic
+191313,shot-191313-3-96,28410,Ayuda fuerte,0.0,21.055832723569196,,Francisco Alonso
+191313,shot-191313-3-96,63998,Last,,21.055832723569196,,Jordan Walker
+191313,shot-191313-3-96,59108,Rebote (cerca del aro),,21.055832723569196,,Bakary Dibba
+191313,shot-191313-3-96,28410,Rebote (cerca del aro),,21.055832723569196,,Francisco Alonso
+191313,shot-191313-3-96,59104,Rebote (cerca del aro),,21.055832723569196,,Dominik Mavra
+191313,shot-191313-3-96,63998,Rebote (cerca del aro),,21.055832723569196,,Jordan Walker
+191313,shot-191313-3-96,59110,Rebote (cerca del aro),,21.055832723569196,,Danko Brankovic
+191313,shot-191313-3-97,59204,Rebote (cerca del aro),,8.96426257851779,,Bojan Dubljevic
+191313,shot-191313-3-97,59205,Rebote (cerca del aro),,8.96426257851779,,Santiago Yusta
+191313,shot-191313-3-98,59104,Ayuda fuerte,1.0,10.196967437503034,,Dominik Mavra
+191313,shot-191313-3-98,28410,Rebote (cerca del aro),,10.196967437503034,,Francisco Alonso
+191313,shot-191313-3-98,59104,Rebote (cerca del aro),,10.196967437503034,,Dominik Mavra
+191313,shot-191313-3-98,59110,Rebote (cerca del aro),,10.196967437503034,,Danko Brankovic
+191313,shot-191313-3-101,59207,Ayuda fuerte,0.0,-6.990313446601903,,Marco Spissu
+191313,shot-191313-3-101,59206,Ayuda fuerte,0.0,-6.990313446601903,,Miguel Gonzalez
+191313,shot-191313-3-101,59204,Rebote (cerca del aro),,-6.990313446601903,,Bojan Dubljevic
+191313,shot-191313-3-105,59110,Ayuda fuerte,1.0,-25.57424115163532,,Danko Brankovic
+191313,shot-191313-3-105,59108,Last,,-25.57424115163532,,Bakary Dibba
+191313,shot-191313-3-105,59108,Rebote (cerca del aro),,-25.57424115163532,,Bakary Dibba
+191313,shot-191313-3-105,59110,Rebote (cerca del aro),,-25.57424115163532,,Danko Brankovic
+191313,shot-191313-3-107,59204,Rebote (cerca del aro),,9.89513952255291,,Bojan Dubljevic
+191313,shot-191313-3-107,59206,Rebote (cerca del aro),,9.89513952255291,,Miguel Gonzalez
+191313,shot-191313-3-108,28410,Ayuda debil,0.0,5.339317355806713,,Francisco Alonso
+191313,shot-191313-3-108,63998,Ayuda debil,0.0,5.339317355806713,,Jordan Walker
+191313,shot-191313-3-108,63998,Last,,5.339317355806713,,Jordan Walker
+191313,shot-191313-3-108,63998,Rebote (cerca del aro),,5.339317355806713,,Jordan Walker
+191313,shot-191313-3-108,59103,Rebote (cerca del aro),,5.339317355806713,,Dragan Apic
+191313,shot-191313-4-110,59206,Rebote (cerca del aro),,-5.051750900253104,0.0,Miguel Gonzalez
+191313,shot-191313-4-112,28410,Ayuda fuerte,0.0,3.5803051516392976,,Francisco Alonso
+191313,shot-191313-4-112,59104,Ayuda fuerte,0.0,3.5803051516392976,,Dominik Mavra
+191313,shot-191313-4-112,58771,Ayuda debil,0.0,3.5803051516392976,,Mihajlo Andric
+191313,shot-191313-4-112,58771,Rebote (cerca del aro),,3.5803051516392976,,Mihajlo Andric
+191313,shot-191313-4-112,59103,Rebote (cerca del aro),,3.5803051516392976,,Dragan Apic
+191313,shot-191313-4-113,28857,Ayuda debil,0.0,-32.655648902648366,,Justin Wright-Foreman
+191313,shot-191313-4-113,35222,Rebote (cerca del aro),,-32.655648902648366,,Devin Robinson
+191313,shot-191313-4-113,58361,Rebote (cerca del aro),,-32.655648902648366,,Gabriel Olaseni
+191313,shot-191313-4-113,28857,Rebote (cerca del aro),,-32.655648902648366,,Justin Wright-Foreman
+191313,shot-191313-4-114,59104,Ayuda fuerte,0.0,-47.51466162308922,,Dominik Mavra
+191313,shot-191313-4-114,63998,Rebote (cerca del aro),,-47.51466162308922,,Jordan Walker
+191313,shot-191313-4-114,58771,Rebote (cerca del aro),,-47.51466162308922,,Mihajlo Andric
+191313,shot-191313-4-115,35222,Rebote (cerca del aro),,-28.154854486724716,1.0,Devin Robinson
+191313,shot-191313-4-115,58361,Rebote (cerca del aro),,-28.154854486724716,1.0,Gabriel Olaseni
+191313,shot-191313-4-116,59107,Ayuda debil,0.0,8.834016970256812,,Aleksandar Aranitovic
+191313,shot-191313-4-116,59104,Ayuda fuerte,0.0,8.834016970256812,,Dominik Mavra
+191313,shot-191313-4-116,58771,Ayuda debil,0.0,8.834016970256812,,Mihajlo Andric
+191313,shot-191313-4-116,59107,Rebote (cerca del aro),,8.834016970256812,,Aleksandar Aranitovic
+191313,shot-191313-4-116,59103,Rebote (cerca del aro),,8.834016970256812,,Dragan Apic
+191313,shot-191313-4-118,35222,Ayuda fuerte,0.0,31.668659426178465,,Devin Robinson
+191313,shot-191313-4-118,35222,Rebote (cerca del aro),,31.668659426178465,,Devin Robinson
+191313,shot-191313-4-118,58361,Rebote (cerca del aro),,31.668659426178465,,Gabriel Olaseni
+191313,shot-191313-4-118,28857,Rebote (cerca del aro),,31.668659426178465,,Justin Wright-Foreman
+191313,shot-191313-4-119,59107,Rebote (cerca del aro),,-7.2492997559357235,1.0,Aleksandar Aranitovic
+191313,shot-191313-4-119,59110,Rebote (cerca del aro),,-7.2492997559357235,1.0,Danko Brankovic
+191313,shot-191313-4-123,59107,Rebote (cerca del aro),,2.164499568522473,,Aleksandar Aranitovic
+191313,shot-191313-4-124,31739,Ayuda fuerte,0.0,-4.400950401712109,,Trae Bell-Haynes
+191313,shot-191313-4-124,35222,Rebote (cerca del aro),,-4.400950401712109,,Devin Robinson
+191313,shot-191313-4-130,28410,Ayuda fuerte,0.0,11.133825986071166,,Francisco Alonso
+191313,shot-191313-4-130,59107,Ayuda debil,0.0,11.133825986071166,,Aleksandar Aranitovic
+191313,shot-191313-4-130,59107,Last,,11.133825986071166,,Aleksandar Aranitovic
+191313,shot-191313-4-130,28410,Rebote (cerca del aro),,11.133825986071166,,Francisco Alonso
+191313,shot-191313-4-130,59107,Rebote (cerca del aro),,11.133825986071166,,Aleksandar Aranitovic
+191313,shot-191313-4-130,58474,Rebote (cerca del aro),,11.133825986071166,,DeWayne Russell
+191313,shot-191313-4-130,59103,Rebote (cerca del aro),,11.133825986071166,,Dragan Apic
+191313,shot-191313-4-131,59107,Last,,-7.578465103057951,,Aleksandar Aranitovic
+191313,shot-191313-4-131,59107,Rebote (cerca del aro),,-7.578465103057951,,Aleksandar Aranitovic
+191313,shot-191313-4-131,59103,Rebote (cerca del aro),,-7.578465103057951,,Dragan Apic
+191313,shot-191313-4-132,31739,Ayuda fuerte,0.0,2.3213612110741906,,Trae Bell-Haynes
+191313,shot-191313-4-132,35222,Rebote (cerca del aro),,2.3213612110741906,,Devin Robinson
+191313,shot-191313-4-133,28410,Ayuda debil,0.0,-13.53144120150096,,Francisco Alonso
+191313,shot-191313-4-133,59107,Rebote (cerca del aro),,-13.53144120150096,,Aleksandar Aranitovic
+191313,shot-191313-4-133,59103,Rebote (cerca del aro),,-13.53144120150096,,Dragan Apic
+191313,shot-191313-4-134,35222,Ayuda debil,0.0,4.672718937827142,1.0,Devin Robinson
+191313,shot-191313-4-134,59207,Rebote (cerca del aro),,4.672718937827142,1.0,Marco Spissu
+191313,shot-191313-4-134,35222,Rebote (cerca del aro),,4.672718937827142,1.0,Devin Robinson
+191313,shot-191313-4-134,58361,Rebote (cerca del aro),,4.672718937827142,1.0,Gabriel Olaseni
+191313,shot-191313-4-135,28410,Rebote (cerca del aro),,4.631884863609258,,Francisco Alonso
+114086,shot-114086-1-2,59138,Ayuda fuerte,0.0,9.901927034003783,1.0,Khalifa Diop
+114086,shot-114086-1-3,59157,Rebote (cerca del aro),,-14.07428881139586,1.0,Mike Tobey
+114086,shot-114086-1-3,35402,Rebote (cerca del aro),,-14.07428881139586,1.0,Nico Brussino
+114086,shot-114086-1-4,24949,Ayuda fuerte,0.0,-21.445660638288274,1.0,Markus Howard
+114086,shot-114086-1-4,24268,Rebote (cerca del aro),,-21.445660638288274,1.0,Trent Forrest
+114086,shot-114086-1-4,59138,Rebote (cerca del aro),,-21.445660638288274,1.0,Khalifa Diop
+114086,shot-114086-1-5,59157,Rebote (cerca del aro),,-30.938309887624875,,Mike Tobey
+114086,shot-114086-1-5,59158,Rebote (cerca del aro),,-30.938309887624875,,Ziga Samar
+114086,shot-114086-1-5,35402,Rebote (cerca del aro),,-30.938309887624875,,Nico Brussino
+114086,shot-114086-1-9,59157,Rebote (cerca del aro),,1.7954278618356199,1.0,Mike Tobey
+114086,shot-114086-1-12,24949,Ayuda debil,0.0,16.360091569761742,,Markus Howard
+114086,shot-114086-1-12,24268,Ayuda fuerte,0.0,16.360091569761742,,Trent Forrest
+114086,shot-114086-1-12,24268,Rebote (cerca del aro),,16.360091569761742,,Trent Forrest
+114086,shot-114086-1-12,59138,Rebote (cerca del aro),,16.360091569761742,,Khalifa Diop
+114086,shot-114086-1-12,35096,Rebote (cerca del aro),,16.360091569761742,,Rodions Kurucs
+114086,shot-114086-1-16,25182,Ayuda debil,0.0,-11.3820701434123,,Eric Vila
+114086,shot-114086-1-16,15347,Rebote (cerca del aro),,-11.3820701434123,,Isaiah Wong
+114086,shot-114086-1-16,19426,Rebote (cerca del aro),,-11.3820701434123,,Kur Kuath
+114086,shot-114086-1-16,25182,Rebote (cerca del aro),,-11.3820701434123,,Eric Vila
+114086,shot-114086-1-18,59154,Ayuda debil,0.0,-16.944781276258695,1.0,Andrew Albicy
+114086,shot-114086-1-18,15347,Rebote (cerca del aro),,-16.944781276258695,1.0,Isaiah Wong
+114086,shot-114086-1-18,35402,Rebote (cerca del aro),,-16.944781276258695,1.0,Nico Brussino
+114086,shot-114086-1-20,59154,Ayuda fuerte,0.0,27.984287493128434,,Andrew Albicy
+114086,shot-114086-1-20,59156,Rebote (cerca del aro),,27.984287493128434,,Pierre Pelos
+114086,shot-114086-1-20,19426,Rebote (cerca del aro),,27.984287493128434,,Kur Kuath
+114086,shot-114086-1-20,35402,Rebote (cerca del aro),,27.984287493128434,,Nico Brussino
+114086,shot-114086-1-25,19426,Ayuda debil,0.0,-1.1227897978111514,,Kur Kuath
+114086,shot-114086-1-25,59156,Rebote (cerca del aro),,-1.1227897978111514,,Pierre Pelos
+114086,shot-114086-1-25,19426,Rebote (cerca del aro),,-1.1227897978111514,,Kur Kuath
+114086,shot-114086-1-26,59135,Rebote (cerca del aro),,10.596641911131705,1.0,Matteo Spagnolo
+114086,shot-114086-1-26,34992,Rebote (cerca del aro),,10.596641911131705,1.0,Timothe Luwawu-Cabarrot
+114086,shot-114086-1-27,59155,Ayuda fuerte,0.0,-4.264441512915909,,Miquel Salvo
+114086,shot-114086-1-27,19426,Rebote (cerca del aro),,-4.264441512915909,,Kur Kuath
+114086,shot-114086-1-29,59135,Ayuda fuerte,0.0,15.515578912406852,,Matteo Spagnolo
+114086,shot-114086-1-29,59139,Ayuda fuerte,0.0,15.515578912406852,,Rafael Villar Cornago
+114086,shot-114086-1-29,59139,Rebote (cerca del aro),,15.515578912406852,,Rafael Villar Cornago
+114086,shot-114086-1-29,22724,Rebote (cerca del aro),,15.515578912406852,,Eugene Omoruyi
+114086,shot-114086-1-30,59155,Rebote (cerca del aro),,29.333435806890748,,Miquel Salvo
+114086,shot-114086-1-30,59295,Rebote (cerca del aro),,29.333435806890748,,Carlos Alocen
+114086,shot-114086-1-30,59156,Rebote (cerca del aro),,29.333435806890748,,Pierre Pelos
+114086,shot-114086-1-31,59295,Ayuda fuerte,0.0,16.443627713751177,,Carlos Alocen
+114086,shot-114086-1-31,59153,Ayuda debil,0.0,16.443627713751177,,Louis Labeyrie
+114086,shot-114086-1-31,59153,Rebote (cerca del aro),,16.443627713751177,,Louis Labeyrie
+114086,shot-114086-2-36,19426,Ayuda debil,0.0,12.853125113339203,0.0,Kur Kuath
+114086,shot-114086-2-36,32336,Ayuda fuerte,0.0,12.853125113339203,0.0,Kassius Robertson
+114086,shot-114086-2-36,19426,Rebote (cerca del aro),,12.853125113339203,0.0,Kur Kuath
+114086,shot-114086-2-36,35402,Rebote (cerca del aro),,12.853125113339203,0.0,Nico Brussino
+114086,shot-114086-2-37,24268,Ayuda debil,0.0,19.1701631924158,,Trent Forrest
+114086,shot-114086-2-37,59136,Rebote (cerca del aro),,19.1701631924158,,Gytis Radzevicius
+114086,shot-114086-2-42,59153,Ayuda fuerte,0.0,-0.5995361861927364,1.0,Louis Labeyrie
+114086,shot-114086-2-42,59153,Rebote (cerca del aro),,-0.5995361861927364,1.0,Louis Labeyrie
+114086,shot-114086-2-42,19426,Rebote (cerca del aro),,-0.5995361861927364,1.0,Kur Kuath
+114086,shot-114086-2-48,24268,Ayuda fuerte,0.0,-11.115933065147864,1.0,Trent Forrest
+114086,shot-114086-2-48,34992,Last,,-11.115933065147864,1.0,Timothe Luwawu-Cabarrot
+114086,shot-114086-2-48,59138,Rebote (cerca del aro),,-11.115933065147864,1.0,Khalifa Diop
+114086,shot-114086-2-48,34992,Rebote (cerca del aro),,-11.115933065147864,1.0,Timothe Luwawu-Cabarrot
+114086,shot-114086-2-49,19426,Rebote (cerca del aro),,4.052791092126135,1.0,Kur Kuath
+114086,shot-114086-2-49,35402,Rebote (cerca del aro),,4.052791092126135,1.0,Nico Brussino
+114086,shot-114086-2-54,59156,Rebote (cerca del aro),,-22.038255775723016,,Pierre Pelos
+114086,shot-114086-2-54,59157,Rebote (cerca del aro),,-22.038255775723016,,Mike Tobey
+114086,shot-114086-2-57,24597,Ayuda fuerte,1.0,-9.454234339926565,1.0,Mamadi Diakite
+114086,shot-114086-2-57,59137,Ayuda debil,0.0,-9.454234339926565,1.0,Clement Frisch
+114086,shot-114086-2-57,24597,Rebote (cerca del aro),,-9.454234339926565,1.0,Mamadi Diakite
+114086,shot-114086-2-57,59135,Rebote (cerca del aro),,-9.454234339926565,1.0,Matteo Spagnolo
+114086,shot-114086-2-57,24268,Rebote (cerca del aro),,-9.454234339926565,1.0,Trent Forrest
+114086,shot-114086-2-58,24268,Ayuda debil,0.0,17.814286891017666,,Trent Forrest
+114086,shot-114086-2-58,24597,Rebote (cerca del aro),,17.814286891017666,,Mamadi Diakite
+114086,shot-114086-2-58,59137,Rebote (cerca del aro),,17.814286891017666,,Clement Frisch
+114086,shot-114086-2-59,19426,Ayuda debil,0.0,0.5851402852768679,0.0,Kur Kuath
+114086,shot-114086-2-59,32336,Rebote (cerca del aro),,0.5851402852768679,0.0,Kassius Robertson
+114086,shot-114086-2-60,59135,Ayuda debil,0.0,5.693655623743105,1.0,Matteo Spagnolo
+114086,shot-114086-2-60,24597,Rebote (cerca del aro),,5.693655623743105,1.0,Mamadi Diakite
+114086,shot-114086-3-65,15347,Ayuda debil,0.0,5.725911253399332,,Isaiah Wong
+114086,shot-114086-3-65,59156,Last,,5.725911253399332,,Pierre Pelos
+114086,shot-114086-3-65,59156,Rebote (cerca del aro),,5.725911253399332,,Pierre Pelos
+114086,shot-114086-3-65,19426,Rebote (cerca del aro),,5.725911253399332,,Kur Kuath
+114086,shot-114086-3-66,24268,Ayuda fuerte,0.0,-2.898437310601068,,Trent Forrest
+114086,shot-114086-3-66,35096,Ayuda debil,0.0,-2.898437310601068,,Rodions Kurucs
+114086,shot-114086-3-66,59138,Rebote (cerca del aro),,-2.898437310601068,,Khalifa Diop
+114086,shot-114086-3-66,35096,Rebote (cerca del aro),,-2.898437310601068,,Rodions Kurucs
+114086,shot-114086-3-71,19426,Ayuda fuerte,0.0,-17.3761033868077,,Kur Kuath
+114086,shot-114086-3-71,59156,Rebote (cerca del aro),,-17.3761033868077,,Pierre Pelos
+114086,shot-114086-3-71,19426,Rebote (cerca del aro),,-17.3761033868077,,Kur Kuath
+114086,shot-114086-3-72,59136,Ayuda fuerte,0.0,7.176849212238793,,Gytis Radzevicius
+114086,shot-114086-3-72,59138,Rebote (cerca del aro),,7.176849212238793,,Khalifa Diop
+114086,shot-114086-3-72,35096,Rebote (cerca del aro),,7.176849212238793,,Rodions Kurucs
+114086,shot-114086-3-81,15347,Ayuda fuerte,0.0,7.664229066787982,,Isaiah Wong
+114086,shot-114086-3-81,25182,Last,,7.664229066787982,,Eric Vila
+114086,shot-114086-3-81,19426,Rebote (cerca del aro),,7.664229066787982,,Kur Kuath
+114086,shot-114086-3-81,25182,Rebote (cerca del aro),,7.664229066787982,,Eric Vila
+114086,shot-114086-3-82,34992,Ayuda fuerte,0.0,-18.938570580964033,0.0,Timothe Luwawu-Cabarrot
+114086,shot-114086-3-82,24597,Rebote (cerca del aro),,-18.938570580964033,0.0,Mamadi Diakite
+114086,shot-114086-3-82,24268,Rebote (cerca del aro),,-18.938570580964033,0.0,Trent Forrest
+114086,shot-114086-3-82,34992,Rebote (cerca del aro),,-18.938570580964033,0.0,Timothe Luwawu-Cabarrot
+114086,shot-114086-3-84,32336,Ayuda fuerte,0.0,-0.9258010913759094,,Kassius Robertson
+114086,shot-114086-3-84,19426,Rebote (cerca del aro),,-0.9258010913759094,,Kur Kuath
+114086,shot-114086-3-84,25182,Rebote (cerca del aro),,-0.9258010913759094,,Eric Vila
+114086,shot-114086-3-85,24268,Ayuda debil,0.0,-7.251064003043368,1.0,Trent Forrest
+114086,shot-114086-3-85,24597,Rebote (cerca del aro),,-7.251064003043368,1.0,Mamadi Diakite
+114086,shot-114086-3-85,24268,Rebote (cerca del aro),,-7.251064003043368,1.0,Trent Forrest
+114086,shot-114086-3-85,59137,Rebote (cerca del aro),,-7.251064003043368,1.0,Clement Frisch
+114086,shot-114086-3-90,24597,Rebote (cerca del aro),,4.354446499983197,0.0,Mamadi Diakite
+114086,shot-114086-3-90,34992,Rebote (cerca del aro),,4.354446499983197,0.0,Timothe Luwawu-Cabarrot
+114086,shot-114086-3-92,59155,Rebote (cerca del aro),,1.3026138137725596,,Miquel Salvo
+114086,shot-114086-3-92,59157,Rebote (cerca del aro),,1.3026138137725596,,Mike Tobey
+114086,shot-114086-3-94,59135,Rebote (cerca del aro),,12.25470419005476,,Matteo Spagnolo
+114086,shot-114086-3-95,32336,Ayuda fuerte,1.0,-10.963748772923907,,Kassius Robertson
+114086,shot-114086-3-95,59158,Ayuda debil,0.0,-10.963748772923907,,Ziga Samar
+114086,shot-114086-3-95,59157,Rebote (cerca del aro),,-10.963748772923907,,Mike Tobey
+114086,shot-114086-3-95,32336,Rebote (cerca del aro),,-10.963748772923907,,Kassius Robertson
+114086,shot-114086-3-95,59158,Rebote (cerca del aro),,-10.963748772923907,,Ziga Samar
+114086,shot-114086-3-96,59139,Ayuda fuerte,0.0,-11.307550402027708,1.0,Rafael Villar Cornago
+114086,shot-114086-3-96,59136,Rebote (cerca del aro),,-11.307550402027708,1.0,Gytis Radzevicius
+114086,shot-114086-3-96,59137,Rebote (cerca del aro),,-11.307550402027708,1.0,Clement Frisch
+114086,shot-114086-4-105,22724,Ayuda fuerte,0.0,17.114273458739234,0.0,Eugene Omoruyi
+114086,shot-114086-4-105,59137,Rebote (cerca del aro),,17.114273458739234,0.0,Clement Frisch
+114086,shot-114086-4-105,22724,Rebote (cerca del aro),,17.114273458739234,0.0,Eugene Omoruyi
+114086,shot-114086-4-107,59158,Ayuda fuerte,0.0,-7.514077787075777,0.0,Ziga Samar
+114086,shot-114086-4-107,15347,Rebote (cerca del aro),,-7.514077787075777,0.0,Isaiah Wong
+114086,shot-114086-4-107,19426,Rebote (cerca del aro),,-7.514077787075777,0.0,Kur Kuath
+114086,shot-114086-4-107,59158,Rebote (cerca del aro),,-7.514077787075777,0.0,Ziga Samar
+114086,shot-114086-4-109,15347,Ayuda fuerte,0.0,1.8082116274447841,,Isaiah Wong
+114086,shot-114086-4-109,32336,Rebote (cerca del aro),,1.8082116274447841,,Kassius Robertson
+114086,shot-114086-4-111,59158,Ayuda fuerte,0.0,6.734220459816946,1.0,Ziga Samar
+114086,shot-114086-4-111,19426,Last,,6.734220459816946,1.0,Kur Kuath
+114086,shot-114086-4-111,19426,Rebote (cerca del aro),,6.734220459816946,1.0,Kur Kuath
+114086,shot-114086-4-116,59136,Rebote (cerca del aro),,-5.869989593831413,0.0,Gytis Radzevicius
+114086,shot-114086-4-116,22724,Rebote (cerca del aro),,-5.869989593831413,0.0,Eugene Omoruyi
+114086,shot-114086-4-117,59158,Ayuda debil,0.0,7.699871142305696,,Ziga Samar
+114086,shot-114086-4-117,35402,Last,,7.699871142305696,,Nico Brussino
+114086,shot-114086-4-117,35402,Rebote (cerca del aro),,7.699871142305696,,Nico Brussino
+114086,shot-114086-4-121,35402,Ayuda fuerte,0.0,-11.735889876090589,,Nico Brussino
+114086,shot-114086-4-121,59156,Rebote (cerca del aro),,-11.735889876090589,,Pierre Pelos
+114086,shot-114086-4-121,19426,Rebote (cerca del aro),,-11.735889876090589,,Kur Kuath
+114086,shot-114086-4-123,19426,Ayuda fuerte,0.0,-23.298340312331703,,Kur Kuath
+114086,shot-114086-4-123,35402,Ayuda debil,0.0,-23.298340312331703,,Nico Brussino
+114086,shot-114086-4-123,59156,Rebote (cerca del aro),,-23.298340312331703,,Pierre Pelos
+114086,shot-114086-4-123,19426,Rebote (cerca del aro),,-23.298340312331703,,Kur Kuath
+114086,shot-114086-4-123,35402,Rebote (cerca del aro),,-23.298340312331703,,Nico Brussino
+114086,shot-114086-4-124,59139,Ayuda debil,0.0,6.555833848978736,,Rafael Villar Cornago
+114086,shot-114086-4-124,34992,Ayuda debil,0.0,6.555833848978736,,Timothe Luwawu-Cabarrot
+114086,shot-114086-4-124,59138,Rebote (cerca del aro),,6.555833848978736,,Khalifa Diop
+114086,shot-114086-4-124,59139,Rebote (cerca del aro),,6.555833848978736,,Rafael Villar Cornago
+114086,shot-114086-4-124,34992,Rebote (cerca del aro),,6.555833848978736,,Timothe Luwawu-Cabarrot
+114086,shot-114086-4-126,59138,Rebote (cerca del aro),,4.542175607803692,,Khalifa Diop
+114086,shot-114086-4-127,15347,Ayuda fuerte,0.0,24.827221204815558,,Isaiah Wong
+114086,shot-114086-4-127,35402,Ayuda debil,0.0,24.827221204815558,,Nico Brussino
+114086,shot-114086-4-127,15347,Rebote (cerca del aro),,24.827221204815558,,Isaiah Wong
+114086,shot-114086-4-128,24268,Ayuda debil,0.0,-9.63281296587202,1.0,Trent Forrest
+114086,shot-114086-4-128,59138,Last,,-9.63281296587202,1.0,Khalifa Diop
+114086,shot-114086-4-128,59138,Rebote (cerca del aro),,-9.63281296587202,1.0,Khalifa Diop
+114086,shot-114086-4-130,15347,Ayuda fuerte,0.0,-9.89883178709853,1.0,Isaiah Wong
+114086,shot-114086-4-130,59154,Ayuda fuerte,0.0,-9.89883178709853,1.0,Andrew Albicy
+114086,shot-114086-4-130,19426,Rebote (cerca del aro),,-9.89883178709853,1.0,Kur Kuath
+114086,shot-114086-4-131,59139,Ayuda fuerte,0.0,-0.22793248492082796,1.0,Rafael Villar Cornago
+114086,shot-114086-4-131,59138,Rebote (cerca del aro),,-0.22793248492082796,1.0,Khalifa Diop
+114086,shot-114086-4-131,59137,Rebote (cerca del aro),,-0.22793248492082796,1.0,Clement Frisch
+114086,shot-114086-4-132,59153,Last,,-1.3545601952008468,,Louis Labeyrie
+114086,shot-114086-4-132,59153,Rebote (cerca del aro),,-1.3545601952008468,,Louis Labeyrie
+114086,shot-114086-4-132,19426,Rebote (cerca del aro),,-1.3545601952008468,,Kur Kuath
+114099,shot-114099-1-0,18363,Ayuda debil,0.0,3.3078791798604357,,Jermaine Samuels
+114099,shot-114099-1-0,24684,Ayuda fuerte,0.0,3.3078791798604357,,Jon Axel Gudmundsson
+114099,shot-114099-1-0,18363,Rebote (cerca del aro),,3.3078791798604357,,Jermaine Samuels
+114099,shot-114099-1-0,22895,Rebote (cerca del aro),,3.3078791798604357,,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-1-9,24684,Ayuda fuerte,0.0,-13.590075331424899,,Jon Axel Gudmundsson
+114099,shot-114099-1-9,59133,Rebote (cerca del aro),,-13.590075331424899,,Leonardo Simoes Meindl
+114099,shot-114099-1-9,28032,Rebote (cerca del aro),,-13.590075331424899,,Ethan Happ
+114099,shot-114099-1-13,28336,Rebote (cerca del aro),,9.660137794573338,,Otis Livingston II
+114099,shot-114099-1-13,19069,Rebote (cerca del aro),,9.660137794573338,,Nikola Maric
+114099,shot-114099-1-13,59190,Rebote (cerca del aro),,9.660137794573338,,Mindaugas Susinskas
+114099,shot-114099-1-15,59190,Rebote (cerca del aro),,5.6986129929612375,1.0,Mindaugas Susinskas
+114099,shot-114099-1-16,18363,Ayuda fuerte,0.0,19.20811703474382,,Jermaine Samuels
+114099,shot-114099-1-16,34945,Ayuda fuerte,0.0,19.20811703474382,,Raul Neto
+114099,shot-114099-1-16,22895,Ayuda fuerte,0.0,19.20811703474382,,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-1-16,18363,Rebote (cerca del aro),,19.20811703474382,,Jermaine Samuels
+114099,shot-114099-1-16,34945,Rebote (cerca del aro),,19.20811703474382,,Raul Neto
+114099,shot-114099-1-16,22895,Rebote (cerca del aro),,19.20811703474382,,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-1-20,19069,Ayuda debil,0.0,7.729349264317378,0.0,Nikola Maric
+114099,shot-114099-1-20,19069,Last,,7.729349264317378,0.0,Nikola Maric
+114099,shot-114099-1-20,19069,Rebote (cerca del aro),,7.729349264317378,0.0,Nikola Maric
+114099,shot-114099-1-23,19069,Rebote (cerca del aro),,-20.044475758813817,1.0,Nikola Maric
+114099,shot-114099-1-23,59190,Rebote (cerca del aro),,-20.044475758813817,1.0,Mindaugas Susinskas
+114099,shot-114099-1-24,59133,Rebote (cerca del aro),,-3.1286739459793864,,Leonardo Simoes Meindl
+114099,shot-114099-1-26,34945,Ayuda fuerte,0.0,10.796086724466047,1.0,Raul Neto
+114099,shot-114099-1-26,59132,Rebote (cerca del aro),,10.796086724466047,1.0,Luke Fischer
+114099,shot-114099-1-34,59134,Ayuda debil,0.0,-1.183989759216999,,Gonzalo Corbalan
+114099,shot-114099-1-34,28032,Ayuda fuerte,0.0,-1.183989759216999,,Ethan Happ
+114099,shot-114099-1-34,28032,Rebote (cerca del aro),,-1.183989759216999,,Ethan Happ
+114099,shot-114099-1-34,59132,Rebote (cerca del aro),,-1.183989759216999,,Luke Fischer
+114099,shot-114099-2-40,59132,Rebote (cerca del aro),,-5.1249636735378274,1.0,Luke Fischer
+114099,shot-114099-2-40,59131,Rebote (cerca del aro),,-5.1249636735378274,1.0,Pablo Almazan Sierra
+114099,shot-114099-2-41,28390,Ayuda fuerte,0.0,1.1533111454594547,1.0,Mark Hughes
+114099,shot-114099-2-41,59192,Last,,1.1533111454594547,1.0,Juan Fernandez
+114099,shot-114099-2-41,59192,Rebote (cerca del aro),,1.1533111454594547,1.0,Juan Fernandez
+114099,shot-114099-2-42,59131,Ayuda fuerte,1.0,-8.365581184018843,,Pablo Almazan Sierra
+114099,shot-114099-2-42,34945,Rebote (cerca del aro),,-8.365581184018843,,Raul Neto
+114099,shot-114099-2-42,28032,Rebote (cerca del aro),,-8.365581184018843,,Ethan Happ
+114099,shot-114099-2-42,59132,Rebote (cerca del aro),,-8.365581184018843,,Luke Fischer
+114099,shot-114099-2-42,59131,Rebote (cerca del aro),,-8.365581184018843,,Pablo Almazan Sierra
+114099,shot-114099-2-45,34945,Ayuda fuerte,0.0,-5.922908557074976,1.0,Raul Neto
+114099,shot-114099-2-45,59134,Rebote (cerca del aro),,-5.922908557074976,1.0,Gonzalo Corbalan
+114099,shot-114099-2-45,34945,Rebote (cerca del aro),,-5.922908557074976,1.0,Raul Neto
+114099,shot-114099-2-45,59131,Rebote (cerca del aro),,-5.922908557074976,1.0,Pablo Almazan Sierra
+114099,shot-114099-2-46,28336,Ayuda debil,0.0,-13.016123374335479,,Otis Livingston II
+114099,shot-114099-2-46,59192,Ayuda fuerte,0.0,-13.016123374335479,,Juan Fernandez
+114099,shot-114099-2-46,59188,Ayuda fuerte,0.0,-13.016123374335479,,Sergi Martinez Costa
+114099,shot-114099-2-46,58436,Ayuda debil,0.0,-13.016123374335479,,Derek Ryan Needham
+114099,shot-114099-2-46,28336,Rebote (cerca del aro),,-13.016123374335479,,Otis Livingston II
+114099,shot-114099-2-46,59192,Rebote (cerca del aro),,-13.016123374335479,,Juan Fernandez
+114099,shot-114099-2-46,59188,Rebote (cerca del aro),,-13.016123374335479,,Sergi Martinez Costa
+114099,shot-114099-2-46,19069,Rebote (cerca del aro),,-13.016123374335479,,Nikola Maric
+114099,shot-114099-2-47,18363,Ayuda fuerte,0.0,15.863429687180009,1.0,Jermaine Samuels
+114099,shot-114099-2-47,34945,Ayuda fuerte,0.0,15.863429687180009,1.0,Raul Neto
+114099,shot-114099-2-47,59132,Ayuda fuerte,0.0,15.863429687180009,1.0,Luke Fischer
+114099,shot-114099-2-47,18363,Rebote (cerca del aro),,15.863429687180009,1.0,Jermaine Samuels
+114099,shot-114099-2-47,59132,Rebote (cerca del aro),,15.863429687180009,1.0,Luke Fischer
+114099,shot-114099-2-47,59131,Rebote (cerca del aro),,15.863429687180009,1.0,Pablo Almazan Sierra
+114099,shot-114099-2-52,59134,Ayuda debil,0.0,22.410581767331692,,Gonzalo Corbalan
+114099,shot-114099-2-52,18363,Rebote (cerca del aro),,22.410581767331692,,Jermaine Samuels
+114099,shot-114099-2-52,59132,Rebote (cerca del aro),,22.410581767331692,,Luke Fischer
+114099,shot-114099-2-53,59188,Ayuda debil,0.0,1.5680486727812166,1.0,Sergi Martinez Costa
+114099,shot-114099-2-53,31700,Rebote (cerca del aro),,1.5680486727812166,1.0,Martinas Geben
+114099,shot-114099-2-54,24684,Rebote (cerca del aro),,-2.8326704719956695,1.0,Jon Axel Gudmundsson
+114099,shot-114099-2-55,28336,Rebote (cerca del aro),,-9.371771485655302,1.0,Otis Livingston II
+114099,shot-114099-2-55,31700,Rebote (cerca del aro),,-9.371771485655302,1.0,Martinas Geben
+114099,shot-114099-2-55,59188,Rebote (cerca del aro),,-9.371771485655302,1.0,Sergi Martinez Costa
+114099,shot-114099-2-57,31700,Rebote (cerca del aro),,11.740191901471078,1.0,Martinas Geben
+114099,shot-114099-2-57,58436,Rebote (cerca del aro),,11.740191901471078,1.0,Derek Ryan Needham
+114099,shot-114099-2-58,18363,Ayuda debil,1.0,-22.16606056159813,,Jermaine Samuels
+114099,shot-114099-2-58,22895,Ayuda debil,0.0,-22.16606056159813,,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-2-58,24684,Ayuda fuerte,0.0,-22.16606056159813,,Jon Axel Gudmundsson
+114099,shot-114099-2-58,18363,Rebote (cerca del aro),,-22.16606056159813,,Jermaine Samuels
+114099,shot-114099-2-58,59075,Rebote (cerca del aro),,-22.16606056159813,,Augusto Lima
+114099,shot-114099-2-58,22895,Rebote (cerca del aro),,-22.16606056159813,,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-2-59,28336,Ayuda fuerte,0.0,-3.690302693678248,1.0,Otis Livingston II
+114099,shot-114099-2-59,31700,Ayuda debil,0.0,-3.690302693678248,1.0,Martinas Geben
+114099,shot-114099-2-59,31700,Rebote (cerca del aro),,-3.690302693678248,1.0,Martinas Geben
+114099,shot-114099-2-59,59190,Rebote (cerca del aro),,-3.690302693678248,1.0,Mindaugas Susinskas
+114099,shot-114099-2-62,59075,Ayuda debil,1.0,2.655231254810431,1.0,Augusto Lima
+114099,shot-114099-2-62,24684,Ayuda fuerte,0.0,2.655231254810431,1.0,Jon Axel Gudmundsson
+114099,shot-114099-2-62,59075,Last,,2.655231254810431,1.0,Augusto Lima
+114099,shot-114099-2-62,18363,Rebote (cerca del aro),,2.655231254810431,1.0,Jermaine Samuels
+114099,shot-114099-2-62,59075,Rebote (cerca del aro),,2.655231254810431,1.0,Augusto Lima
+114099,shot-114099-2-62,24684,Rebote (cerca del aro),,2.655231254810431,1.0,Jon Axel Gudmundsson
+114099,shot-114099-2-63,59192,Rebote (cerca del aro),,6.597962463390253,0.0,Juan Fernandez
+114099,shot-114099-2-63,59190,Rebote (cerca del aro),,6.597962463390253,0.0,Mindaugas Susinskas
+114099,shot-114099-2-66,59192,Rebote (cerca del aro),,-2.508651092742305,1.0,Juan Fernandez
+114099,shot-114099-2-66,28390,Rebote (cerca del aro),,-2.508651092742305,1.0,Mark Hughes
+114099,shot-114099-2-69,22895,Rebote (cerca del aro),,4.043068623907235,1.0,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-2-71,22895,Ayuda fuerte,0.0,8.811347076557219,1.0,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-2-73,59188,Rebote (cerca del aro),,0.8635313247187355,,Sergi Martinez Costa
+114099,shot-114099-3-75,28032,Ayuda debil,0.0,-3.548046345639449,1.0,Ethan Happ
+114099,shot-114099-3-75,18363,Rebote (cerca del aro),,-3.548046345639449,1.0,Jermaine Samuels
+114099,shot-114099-3-75,28032,Rebote (cerca del aro),,-3.548046345639449,1.0,Ethan Happ
+114099,shot-114099-3-75,22895,Rebote (cerca del aro),,-3.548046345639449,1.0,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-3-76,58436,Ayuda debil,0.0,0.9692031605612073,,Derek Ryan Needham
+114099,shot-114099-3-77,34945,Ayuda fuerte,0.0,-5.1510743672775305,,Raul Neto
+114099,shot-114099-3-77,59133,Ayuda debil,0.0,-5.1510743672775305,,Leonardo Simoes Meindl
+114099,shot-114099-3-80,58436,Ayuda debil,0.0,-0.5399754368253369,1.0,Derek Ryan Needham
+114099,shot-114099-3-80,31700,Rebote (cerca del aro),,-0.5399754368253369,1.0,Martinas Geben
+114099,shot-114099-3-80,59188,Rebote (cerca del aro),,-0.5399754368253369,1.0,Sergi Martinez Costa
+114099,shot-114099-3-81,28032,Ayuda fuerte,1.0,-22.482100348973276,1.0,Ethan Happ
+114099,shot-114099-3-81,22895,Ayuda fuerte,0.0,-22.482100348973276,1.0,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-3-81,59133,Rebote (cerca del aro),,-22.482100348973276,1.0,Leonardo Simoes Meindl
+114099,shot-114099-3-81,28032,Rebote (cerca del aro),,-22.482100348973276,1.0,Ethan Happ
+114099,shot-114099-3-83,22895,Ayuda debil,0.0,15.67430741522115,,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-3-83,28032,Rebote (cerca del aro),,15.67430741522115,,Ethan Happ
+114099,shot-114099-3-84,59188,Ayuda fuerte,0.0,4.973761584621869,1.0,Sergi Martinez Costa
+114099,shot-114099-3-84,59190,Ayuda debil,0.0,4.973761584621869,1.0,Mindaugas Susinskas
+114099,shot-114099-3-84,28336,Last,,4.973761584621869,1.0,Otis Livingston II
+114099,shot-114099-3-84,28336,Rebote (cerca del aro),,4.973761584621869,1.0,Otis Livingston II
+114099,shot-114099-3-85,59133,Rebote (cerca del aro),,2.6211325838943935,1.0,Leonardo Simoes Meindl
+114099,shot-114099-3-96,59187,Ayuda debil,0.0,-1.3765265754348235,,Jose Ignacio Vildoza
+114099,shot-114099-3-96,59192,Ayuda fuerte,0.0,-1.3765265754348235,,Juan Fernandez
+114099,shot-114099-3-96,59187,Rebote (cerca del aro),,-1.3765265754348235,,Jose Ignacio Vildoza
+114099,shot-114099-3-96,59192,Rebote (cerca del aro),,-1.3765265754348235,,Juan Fernandez
+114099,shot-114099-3-96,28390,Rebote (cerca del aro),,-1.3765265754348235,,Mark Hughes
+114099,shot-114099-3-99,18363,Ayuda debil,0.0,0.41352996365349526,1.0,Jermaine Samuels
+114099,shot-114099-3-99,24684,Ayuda fuerte,1.0,0.41352996365349526,1.0,Jon Axel Gudmundsson
+114099,shot-114099-3-99,18363,Last,,0.41352996365349526,1.0,Jermaine Samuels
+114099,shot-114099-3-99,18363,Rebote (cerca del aro),,0.41352996365349526,1.0,Jermaine Samuels
+114099,shot-114099-3-99,28032,Rebote (cerca del aro),,0.41352996365349526,1.0,Ethan Happ
+114099,shot-114099-3-99,24684,Rebote (cerca del aro),,0.41352996365349526,1.0,Jon Axel Gudmundsson
+114099,shot-114099-3-101,19069,Rebote (cerca del aro),,5.404843111278922,0.0,Nikola Maric
+114099,shot-114099-3-102,18363,Ayuda debil,0.0,0.7918459274571532,1.0,Jermaine Samuels
+114099,shot-114099-3-102,59134,Rebote (cerca del aro),,0.7918459274571532,1.0,Gonzalo Corbalan
+114099,shot-114099-3-104,19069,Last,,2.2415160659332685,,Nikola Maric
+114099,shot-114099-3-104,19069,Rebote (cerca del aro),,2.2415160659332685,,Nikola Maric
+114099,shot-114099-3-111,31700,Rebote (cerca del aro),,-5.9174049364328525,0.0,Martinas Geben
+114099,shot-114099-3-111,59192,Rebote (cerca del aro),,-5.9174049364328525,0.0,Juan Fernandez
+114099,shot-114099-4-120,24684,Ayuda fuerte,1.0,10.880829653284962,,Jon Axel Gudmundsson
+114099,shot-114099-4-120,24684,Rebote (cerca del aro),,10.880829653284962,,Jon Axel Gudmundsson
+114099,shot-114099-4-120,59201,Rebote (cerca del aro),,10.880829653284962,,Juan Rubio
+114099,shot-114099-4-122,59134,Rebote (cerca del aro),,-1.6438068632277663,1.0,Gonzalo Corbalan
+114099,shot-114099-4-123,31700,Rebote (cerca del aro),,-3.371188781446264,1.0,Martinas Geben
+114099,shot-114099-4-123,59188,Rebote (cerca del aro),,-3.371188781446264,1.0,Sergi Martinez Costa
+114099,shot-114099-4-123,59190,Rebote (cerca del aro),,-3.371188781446264,1.0,Mindaugas Susinskas
+114099,shot-114099-4-126,31700,Ayuda debil,0.0,-1.9361585115107118,,Martinas Geben
+114099,shot-114099-4-126,59188,Ayuda fuerte,0.0,-1.9361585115107118,,Sergi Martinez Costa
+114099,shot-114099-4-126,31700,Rebote (cerca del aro),,-1.9361585115107118,,Martinas Geben
+114099,shot-114099-4-128,31700,Rebote (cerca del aro),,3.8043185954752587,,Martinas Geben
+114099,shot-114099-4-134,19069,Rebote (cerca del aro),,-14.28623114689627,,Nikola Maric
+114099,shot-114099-4-135,34945,Ayuda fuerte,0.0,10.031451487186743,1.0,Raul Neto
+114099,shot-114099-4-135,28032,Last,,10.031451487186743,1.0,Ethan Happ
+114099,shot-114099-4-135,34945,Rebote (cerca del aro),,10.031451487186743,1.0,Raul Neto
+114099,shot-114099-4-135,28032,Rebote (cerca del aro),,10.031451487186743,1.0,Ethan Happ
+114099,shot-114099-4-136,59190,Ayuda debil,0.0,10.131798332704697,0.0,Mindaugas Susinskas
+114099,shot-114099-4-136,19069,Rebote (cerca del aro),,10.131798332704697,0.0,Nikola Maric
+114099,shot-114099-4-140,28032,Ayuda debil,0.0,0.029885439028916494,1.0,Ethan Happ
+114099,shot-114099-4-140,22895,Rebote (cerca del aro),,0.029885439028916494,1.0,Jhivvan Jameel Jackson Melendez
+114099,shot-114099-4-140,24684,Rebote (cerca del aro),,0.029885439028916494,1.0,Jon Axel Gudmundsson
+114099,shot-114099-4-141,59187,Ayuda fuerte,0.0,6.120264882214087,,Jose Ignacio Vildoza
+114099,shot-114099-4-141,59188,Ayuda debil,0.0,6.120264882214087,,Sergi Martinez Costa
+114099,shot-114099-4-141,59187,Rebote (cerca del aro),,6.120264882214087,,Jose Ignacio Vildoza
+114099,shot-114099-4-141,31700,Rebote (cerca del aro),,6.120264882214087,,Martinas Geben
+114099,shot-114099-4-141,59188,Rebote (cerca del aro),,6.120264882214087,,Sergi Martinez Costa
+114099,shot-114099-4-142,34945,Ayuda fuerte,0.0,14.364669032579684,,Raul Neto
+114099,shot-114099-4-142,18363,Rebote (cerca del aro),,14.364669032579684,,Jermaine Samuels
+114099,shot-114099-4-142,28032,Rebote (cerca del aro),,14.364669032579684,,Ethan Happ
+114099,shot-114099-4-142,24684,Rebote (cerca del aro),,14.364669032579684,,Jon Axel Gudmundsson
+114099,shot-114099-4-143,31700,Ayuda fuerte,0.0,2.238861023440748,0.0,Martinas Geben
+114099,shot-114099-4-143,59188,Ayuda debil,0.0,2.238861023440748,0.0,Sergi Martinez Costa
+114099,shot-114099-4-143,28390,Ayuda fuerte,0.0,2.238861023440748,0.0,Mark Hughes
+114099,shot-114099-4-143,59188,Last,,2.238861023440748,0.0,Sergi Martinez Costa
+114099,shot-114099-4-146,31700,Rebote (cerca del aro),,-3.775733298675746,1.0,Martinas Geben
+114099,shot-114099-4-146,59188,Rebote (cerca del aro),,-3.775733298675746,1.0,Sergi Martinez Costa
+114099,shot-114099-4-146,28390,Rebote (cerca del aro),,-3.775733298675746,1.0,Mark Hughes
+114099,shot-114099-4-147,59188,Ayuda debil,1.0,-8.862125476896964,1.0,Sergi Martinez Costa
+114099,shot-114099-4-147,59189,Ayuda fuerte,0.0,-8.862125476896964,1.0,Josep Busquets
+114099,shot-114099-4-147,59188,Last,,-8.862125476896964,1.0,Sergi Martinez Costa
+114099,shot-114099-4-147,31700,Rebote (cerca del aro),,-8.862125476896964,1.0,Martinas Geben
+114099,shot-114099-4-147,59188,Rebote (cerca del aro),,-8.862125476896964,1.0,Sergi Martinez Costa
+114099,shot-114099-4-147,28390,Rebote (cerca del aro),,-8.862125476896964,1.0,Mark Hughes
+114169,shot-114169-1-4,59090,Rebote (cerca del aro),,-0.27422743344851597,,Emanuel Ion Cate
+114169,shot-114169-1-4,15394,Rebote (cerca del aro),,-0.27422743344851597,,David Dejulius
+114169,shot-114169-1-5,30735,Ayuda debil,0.0,-0.18960573416594784,,Cameron Hunt
+114169,shot-114169-1-5,59101,Rebote (cerca del aro),,-0.18960573416594784,,Miguel Allen Montesdeoca
+114169,shot-114169-1-11,34943,Ayuda fuerte,1.0,9.418899754451722,,Ricky Rubio
+114169,shot-114169-1-11,59101,Rebote (cerca del aro),,9.418899754451722,,Miguel Allen Montesdeoca
+114169,shot-114169-1-13,59101,Rebote (cerca del aro),,14.516758163942114,,Miguel Allen Montesdeoca
+114169,shot-114169-1-13,59096,Rebote (cerca del aro),,14.516758163942114,,Ante Tomic
+114169,shot-114169-1-14,59090,Rebote (cerca del aro),,12.776336547627416,,Emanuel Ion Cate
+114169,shot-114169-1-14,15394,Rebote (cerca del aro),,12.776336547627416,,David Dejulius
+114169,shot-114169-1-21,59089,Ayuda fuerte,0.0,-7.199944939348015,,Moussa Diagne
+114169,shot-114169-1-21,59095,Rebote (cerca del aro),,-7.199944939348015,,Dylan Ennis
+114169,shot-114169-1-21,59036,Rebote (cerca del aro),,-7.199944939348015,,Howard Sant-Roos
+114169,shot-114169-1-22,59099,Ayuda debil,0.0,5.99724616380124,1.0,Ludvig Hakanson
+114169,shot-114169-1-22,59102,Last,,5.99724616380124,1.0,Michael Ruzic
+114169,shot-114169-1-22,59102,Rebote (cerca del aro),,5.99724616380124,1.0,Michael Ruzic
+114169,shot-114169-1-23,15362,Rebote (cerca del aro),,8.301090908285012,1.0,Michael Forrest
+114169,shot-114169-1-25,59089,Ayuda fuerte,0.0,1.356846267301151,,Moussa Diagne
+114169,shot-114169-1-25,59092,Last,,1.356846267301151,,Toni Nakic
+114169,shot-114169-1-25,15362,Rebote (cerca del aro),,1.356846267301151,,Michael Forrest
+114169,shot-114169-1-25,59036,Rebote (cerca del aro),,1.356846267301151,,Howard Sant-Roos
+114169,shot-114169-1-25,59092,Rebote (cerca del aro),,1.356846267301151,,Toni Nakic
+114169,shot-114169-1-26,34905,Ayuda debil,0.0,2.266915750710041,1.0,Henri Drell
+114169,shot-114169-1-26,59102,Ayuda debil,0.0,2.266915750710041,1.0,Michael Ruzic
+114169,shot-114169-1-26,59102,Last,,2.266915750710041,1.0,Michael Ruzic
+114169,shot-114169-1-26,59098,Rebote (cerca del aro),,2.266915750710041,1.0,Guillem Vives
+114169,shot-114169-1-26,59102,Rebote (cerca del aro),,2.266915750710041,1.0,Michael Ruzic
+114169,shot-114169-1-27,24504,Last,,9.192958918967445,1.0,Jonah Radebaugh
+114169,shot-114169-1-27,24504,Rebote (cerca del aro),,9.192958918967445,1.0,Jonah Radebaugh
+114169,shot-114169-1-29,24504,Rebote (cerca del aro),,-12.352395488074201,1.0,Jonah Radebaugh
+114169,shot-114169-1-29,8673,Rebote (cerca del aro),,-12.352395488074201,1.0,Zach Hicks
+114169,shot-114169-1-33,59096,Rebote (cerca del aro),,8.358089711973648,0.0,Ante Tomic
+114169,shot-114169-1-35,59099,Ayuda debil,0.0,1.0246464704403877,1.0,Ludvig Hakanson
+114169,shot-114169-1-35,34943,Ayuda fuerte,0.0,1.0246464704403877,1.0,Ricky Rubio
+114169,shot-114169-1-35,34905,Rebote (cerca del aro),,1.0246464704403877,1.0,Henri Drell
+114169,shot-114169-2-41,59096,Ayuda fuerte,0.0,-39.20644286585599,1.0,Ante Tomic
+114169,shot-114169-2-41,59100,Rebote (cerca del aro),,-39.20644286585599,1.0,Yannick Kraag
+114169,shot-114169-2-41,59101,Rebote (cerca del aro),,-39.20644286585599,1.0,Miguel Allen Montesdeoca
+114169,shot-114169-2-41,59096,Rebote (cerca del aro),,-39.20644286585599,1.0,Ante Tomic
+114169,shot-114169-2-42,24504,Rebote (cerca del aro),,-10.879332382697228,1.0,Jonah Radebaugh
+114169,shot-114169-2-42,59090,Rebote (cerca del aro),,-10.879332382697228,1.0,Emanuel Ion Cate
+114169,shot-114169-2-42,15394,Rebote (cerca del aro),,-10.879332382697228,1.0,David Dejulius
+114169,shot-114169-2-42,59036,Rebote (cerca del aro),,-10.879332382697228,1.0,Howard Sant-Roos
+114169,shot-114169-2-45,59091,Rebote (cerca del aro),,-3.4134951395576323,0.0,Sander Raieste
+114169,shot-114169-2-46,59100,Last,,-6.216232957980878,1.0,Yannick Kraag
+114169,shot-114169-2-46,59100,Rebote (cerca del aro),,-6.216232957980878,1.0,Yannick Kraag
+114169,shot-114169-2-47,59089,Ayuda debil,0.0,-3.765243456988479,,Moussa Diagne
+114169,shot-114169-2-47,59089,Last,,-3.765243456988479,,Moussa Diagne
+114169,shot-114169-2-47,59091,Rebote (cerca del aro),,-3.765243456988479,,Sander Raieste
+114169,shot-114169-2-47,59089,Rebote (cerca del aro),,-3.765243456988479,,Moussa Diagne
+114169,shot-114169-2-47,59095,Rebote (cerca del aro),,-3.765243456988479,,Dylan Ennis
+114169,shot-114169-2-50,59102,Rebote (cerca del aro),,9.605501456513146,1.0,Michael Ruzic
+114169,shot-114169-2-52,59100,Rebote (cerca del aro),,18.126536815798516,0.0,Yannick Kraag
+114169,shot-114169-2-58,59090,Rebote (cerca del aro),,2.8142513908943343,1.0,Emanuel Ion Cate
+114169,shot-114169-2-61,59090,Ayuda debil,1.0,-11.563256761629376,,Emanuel Ion Cate
+114169,shot-114169-2-61,59091,Ayuda fuerte,0.0,-11.563256761629376,,Sander Raieste
+114169,shot-114169-2-61,15394,Ayuda fuerte,1.0,-11.563256761629376,,David Dejulius
+114169,shot-114169-2-61,59090,Rebote (cerca del aro),,-11.563256761629376,,Emanuel Ion Cate
+114169,shot-114169-2-61,15394,Rebote (cerca del aro),,-11.563256761629376,,David Dejulius
+114169,shot-114169-2-64,59090,Rebote (cerca del aro),,-1.447172730373481,1.0,Emanuel Ion Cate
+114169,shot-114169-2-64,59091,Rebote (cerca del aro),,-1.447172730373481,1.0,Sander Raieste
+114169,shot-114169-2-64,15394,Rebote (cerca del aro),,-1.447172730373481,1.0,David Dejulius
+114169,shot-114169-2-67,59099,Ayuda fuerte,0.0,6.525701444250657,1.0,Ludvig Hakanson
+114169,shot-114169-2-67,59096,Last,,6.525701444250657,1.0,Ante Tomic
+114169,shot-114169-2-71,34943,Rebote (cerca del aro),,9.474880056566725,,Ricky Rubio
+114169,shot-114169-2-73,59096,Ayuda fuerte,0.0,12.750513568123907,,Ante Tomic
+114169,shot-114169-2-73,59099,Rebote (cerca del aro),,12.750513568123907,,Ludvig Hakanson
+114169,shot-114169-3-87,59101,Ayuda debil,0.0,-14.719036034658728,,Miguel Allen Montesdeoca
+114169,shot-114169-3-87,34943,Ayuda debil,0.0,-14.719036034658728,,Ricky Rubio
+114169,shot-114169-3-87,59101,Last,,-14.719036034658728,,Miguel Allen Montesdeoca
+114169,shot-114169-3-87,59101,Rebote (cerca del aro),,-14.719036034658728,,Miguel Allen Montesdeoca
+114169,shot-114169-3-87,59096,Rebote (cerca del aro),,-14.719036034658728,,Ante Tomic
+114169,shot-114169-3-87,34943,Rebote (cerca del aro),,-14.719036034658728,,Ricky Rubio
+114169,shot-114169-3-89,30735,Ayuda debil,0.0,3.605887011643148,1.0,Cameron Hunt
+114169,shot-114169-3-89,59101,Rebote (cerca del aro),,3.605887011643148,1.0,Miguel Allen Montesdeoca
+114169,shot-114169-3-91,59101,Rebote (cerca del aro),,5.960660149771272,,Miguel Allen Montesdeoca
+114169,shot-114169-3-91,59096,Rebote (cerca del aro),,5.960660149771272,,Ante Tomic
+114169,shot-114169-3-91,34943,Rebote (cerca del aro),,5.960660149771272,,Ricky Rubio
+114169,shot-114169-3-92,59095,Ayuda debil,0.0,-6.306699311358145,,Dylan Ennis
+114169,shot-114169-3-92,59090,Rebote (cerca del aro),,-6.306699311358145,,Emanuel Ion Cate
+114169,shot-114169-3-92,59095,Rebote (cerca del aro),,-6.306699311358145,,Dylan Ennis
+114169,shot-114169-3-92,15394,Rebote (cerca del aro),,-6.306699311358145,,David Dejulius
+114169,shot-114169-3-93,59102,Rebote (cerca del aro),,15.692977129202127,,Michael Ruzic
+114169,shot-114169-3-93,30735,Rebote (cerca del aro),,15.692977129202127,,Cameron Hunt
+114169,shot-114169-3-94,59095,Ayuda debil,0.0,-9.699216682037537,,Dylan Ennis
+114169,shot-114169-3-94,15394,Rebote (cerca del aro),,-9.699216682037537,,David Dejulius
+114169,shot-114169-3-94,59036,Rebote (cerca del aro),,-9.699216682037537,,Howard Sant-Roos
+114169,shot-114169-3-103,59089,Ayuda fuerte,0.0,13.13662040717928,,Moussa Diagne
+114169,shot-114169-3-103,59089,Rebote (cerca del aro),,13.13662040717928,,Moussa Diagne
+114169,shot-114169-3-104,59099,Ayuda debil,0.0,18.477086633365815,,Ludvig Hakanson
+114169,shot-114169-3-104,30735,Ayuda fuerte,0.0,18.477086633365815,,Cameron Hunt
+114169,shot-114169-3-104,59102,Rebote (cerca del aro),,18.477086633365815,,Michael Ruzic
+114169,shot-114169-3-105,59099,Rebote (cerca del aro),,-9.537313485570792,1.0,Ludvig Hakanson
+114169,shot-114169-3-106,15362,Rebote (cerca del aro),,-2.743794630637602,,Michael Forrest
+114169,shot-114169-3-106,59091,Rebote (cerca del aro),,-2.743794630637602,,Sander Raieste
+114169,shot-114169-3-107,59097,Ayuda debil,1.0,-11.24897781458452,1.0,Adam Hanga
+114169,shot-114169-3-107,34943,Ayuda fuerte,0.0,-11.24897781458452,1.0,Ricky Rubio
+114169,shot-114169-3-107,59096,Rebote (cerca del aro),,-11.24897781458452,1.0,Ante Tomic
+114169,shot-114169-3-107,59097,Rebote (cerca del aro),,-11.24897781458452,1.0,Adam Hanga
+114169,shot-114169-3-107,34943,Rebote (cerca del aro),,-11.24897781458452,1.0,Ricky Rubio
+114169,shot-114169-4-110,30735,Rebote (cerca del aro),,3.3762769146015685,1.0,Cameron Hunt
+114169,shot-114169-4-110,59097,Rebote (cerca del aro),,3.3762769146015685,1.0,Adam Hanga
+114169,shot-114169-4-111,15362,Ayuda debil,0.0,-8.759203442290044,1.0,Michael Forrest
+114169,shot-114169-4-111,59089,Rebote (cerca del aro),,-8.759203442290044,1.0,Moussa Diagne
+114169,shot-114169-4-117,24504,Ayuda fuerte,0.0,-16.05985654660642,1.0,Jonah Radebaugh
+114169,shot-114169-4-117,59092,Ayuda debil,0.0,-16.05985654660642,1.0,Toni Nakic
+114169,shot-114169-4-117,15362,Rebote (cerca del aro),,-16.05985654660642,1.0,Michael Forrest
+114169,shot-114169-4-117,24504,Rebote (cerca del aro),,-16.05985654660642,1.0,Jonah Radebaugh
+114169,shot-114169-4-117,59092,Rebote (cerca del aro),,-16.05985654660642,1.0,Toni Nakic
+114169,shot-114169-4-118,59101,Ayuda debil,0.0,6.482778635465024,1.0,Miguel Allen Montesdeoca
+114169,shot-114169-4-118,59102,Last,,6.482778635465024,1.0,Michael Ruzic
+114169,shot-114169-4-118,59102,Rebote (cerca del aro),,6.482778635465024,1.0,Michael Ruzic
+114169,shot-114169-4-119,59092,Rebote (cerca del aro),,3.7162829132061077,,Toni Nakic
+114169,shot-114169-4-120,59100,Ayuda debil,0.0,-3.0934929706413143,0.0,Yannick Kraag
+114169,shot-114169-4-120,59102,Ayuda fuerte,0.0,-3.0934929706413143,0.0,Michael Ruzic
+114169,shot-114169-4-120,30735,Ayuda debil,1.0,-3.0934929706413143,0.0,Cameron Hunt
+114169,shot-114169-4-120,59100,Rebote (cerca del aro),,-3.0934929706413143,0.0,Yannick Kraag
+114169,shot-114169-4-120,59102,Rebote (cerca del aro),,-3.0934929706413143,0.0,Michael Ruzic
+114169,shot-114169-4-121,59095,Ayuda debil,0.0,-8.955610388475819,,Dylan Ennis
+114169,shot-114169-4-121,59095,Rebote (cerca del aro),,-8.955610388475819,,Dylan Ennis
+114169,shot-114169-4-124,59095,Ayuda debil,0.0,7.119009435033071,0.0,Dylan Ennis
+114169,shot-114169-4-124,15394,Ayuda debil,0.0,7.119009435033071,0.0,David Dejulius
+114169,shot-114169-4-124,24504,Rebote (cerca del aro),,7.119009435033071,0.0,Jonah Radebaugh
+114169,shot-114169-4-124,59095,Rebote (cerca del aro),,7.119009435033071,0.0,Dylan Ennis
+114169,shot-114169-4-124,15394,Rebote (cerca del aro),,7.119009435033071,0.0,David Dejulius
+114169,shot-114169-4-124,59092,Rebote (cerca del aro),,7.119009435033071,0.0,Toni Nakic
+114169,shot-114169-4-126,59095,Ayuda fuerte,0.0,-10.448937650636339,1.0,Dylan Ennis
+114169,shot-114169-4-126,15394,Ayuda debil,0.0,-10.448937650636339,1.0,David Dejulius
+114169,shot-114169-4-126,59090,Rebote (cerca del aro),,-10.448937650636339,1.0,Emanuel Ion Cate
+114169,shot-114169-4-126,59095,Rebote (cerca del aro),,-10.448937650636339,1.0,Dylan Ennis
+114169,shot-114169-4-126,59036,Rebote (cerca del aro),,-10.448937650636339,1.0,Howard Sant-Roos
+114169,shot-114169-4-126,59092,Rebote (cerca del aro),,-10.448937650636339,1.0,Toni Nakic
+114169,shot-114169-4-127,59100,Rebote (cerca del aro),,-4.952464947023024,,Yannick Kraag
+114169,shot-114169-4-127,59101,Rebote (cerca del aro),,-4.952464947023024,,Miguel Allen Montesdeoca
+114169,shot-114169-4-127,59096,Rebote (cerca del aro),,-4.952464947023024,,Ante Tomic
+114169,shot-114169-4-127,59097,Rebote (cerca del aro),,-4.952464947023024,,Adam Hanga
+114169,shot-114169-4-128,59036,Ayuda fuerte,0.0,6.730800830442881,0.0,Howard Sant-Roos
+114169,shot-114169-4-128,59090,Rebote (cerca del aro),,6.730800830442881,0.0,Emanuel Ion Cate
+114169,shot-114169-4-130,59100,Last,,6.10371616284111,1.0,Yannick Kraag
+114169,shot-114169-4-130,59100,Rebote (cerca del aro),,6.10371616284111,1.0,Yannick Kraag
+114169,shot-114169-4-130,59096,Rebote (cerca del aro),,6.10371616284111,1.0,Ante Tomic
+114169,shot-114169-4-130,59097,Rebote (cerca del aro),,6.10371616284111,1.0,Adam Hanga
+114169,shot-114169-4-130,34943,Rebote (cerca del aro),,6.10371616284111,1.0,Ricky Rubio
+114169,shot-114169-4-134,59096,Rebote (cerca del aro),,5.318387382923092,1.0,Ante Tomic
+114169,shot-114169-4-134,34943,Rebote (cerca del aro),,5.318387382923092,1.0,Ricky Rubio
+114169,shot-114169-4-136,59096,Rebote (cerca del aro),,-3.675799803494108,0.0,Ante Tomic
+114169,shot-114169-4-137,59036,Last,,10.849090666313444,,Howard Sant-Roos
+114169,shot-114169-4-137,59090,Rebote (cerca del aro),,10.849090666313444,,Emanuel Ion Cate
+114169,shot-114169-4-137,59036,Rebote (cerca del aro),,10.849090666313444,,Howard Sant-Roos
+114169,shot-114169-4-138,59090,Rebote (cerca del aro),,7.113304691595836,,Emanuel Ion Cate
+114169,shot-114169-4-139,59099,Ayuda debil,0.0,-2.709014517624368,1.0,Ludvig Hakanson
+114169,shot-114169-4-139,34943,Ayuda fuerte,0.0,-2.709014517624368,1.0,Ricky Rubio
+114169,shot-114169-4-139,59100,Rebote (cerca del aro),,-2.709014517624368,1.0,Yannick Kraag
+114169,shot-114169-4-139,59096,Rebote (cerca del aro),,-2.709014517624368,1.0,Ante Tomic
+114234,shot-114234-1-1,59106,Ayuda debil,0.0,2.657838739248632,1.0,Jordan Sakho
+114234,shot-114234-1-1,24280,Rebote (cerca del aro),,2.657838739248632,1.0,Keandre Cook
+114234,shot-114234-1-1,59105,Rebote (cerca del aro),,2.657838739248632,1.0,Arturs Kurucs
+114234,shot-114234-1-4,59204,Ayuda debil,0.0,-7.986096203510442,,Bojan Dubljevic
+114234,shot-114234-1-4,59204,Rebote (cerca del aro),,-7.986096203510442,,Bojan Dubljevic
+114234,shot-114234-1-4,31739,Rebote (cerca del aro),,-7.986096203510442,,Trae Bell-Haynes
+114234,shot-114234-1-8,35222,Ayuda debil,0.0,9.994906270913582,,Devin Robinson
+114234,shot-114234-1-8,59204,Ayuda debil,0.0,9.994906270913582,,Bojan Dubljevic
+114234,shot-114234-1-8,31739,Ayuda fuerte,0.0,9.994906270913582,,Trae Bell-Haynes
+114234,shot-114234-1-8,59204,Last,,9.994906270913582,,Bojan Dubljevic
+114234,shot-114234-1-8,59204,Rebote (cerca del aro),,9.994906270913582,,Bojan Dubljevic
+114234,shot-114234-1-8,59205,Rebote (cerca del aro),,9.994906270913582,,Santiago Yusta
+114234,shot-114234-1-19,59204,Last,,7.383357822424607,1.0,Bojan Dubljevic
+114234,shot-114234-1-19,59204,Rebote (cerca del aro),,7.383357822424607,1.0,Bojan Dubljevic
+114234,shot-114234-1-19,59205,Rebote (cerca del aro),,7.383357822424607,1.0,Santiago Yusta
+114234,shot-114234-1-23,59527,Ayuda debil,0.0,9.463166488793824,1.0,Jaime Fernandez Manzanares
+114234,shot-114234-1-23,23482,Ayuda fuerte,1.0,9.463166488793824,1.0,Joel Soriano
+114234,shot-114234-1-23,59206,Ayuda debil,0.0,9.463166488793824,1.0,Miguel Gonzalez
+114234,shot-114234-1-23,59527,Rebote (cerca del aro),,9.463166488793824,1.0,Jaime Fernandez Manzanares
+114234,shot-114234-1-23,23482,Rebote (cerca del aro),,9.463166488793824,1.0,Joel Soriano
+114234,shot-114234-1-23,15780,Rebote (cerca del aro),,9.463166488793824,1.0,Erik Stevenson
+114234,shot-114234-1-23,59206,Rebote (cerca del aro),,9.463166488793824,1.0,Miguel Gonzalez
+114234,shot-114234-1-30,59527,Rebote (cerca del aro),,2.191691723585947,1.0,Jaime Fernandez Manzanares
+114234,shot-114234-1-34,59206,Ayuda debil,0.0,1.591806814514861,,Miguel Gonzalez
+114234,shot-114234-1-34,23482,Rebote (cerca del aro),,1.591806814514861,,Joel Soriano
+114234,shot-114234-2-36,59108,Rebote (cerca del aro),,8.669783174104467,,Bakary Dibba
+114234,shot-114234-2-40,59107,Ayuda debil,0.0,17.21784623857637,,Aleksandar Aranitovic
+114234,shot-114234-2-40,59108,Rebote (cerca del aro),,17.21784623857637,,Bakary Dibba
+114234,shot-114234-2-43,59103,Rebote (cerca del aro),,5.313785013774734,1.0,Dragan Apic
+114234,shot-114234-2-44,59527,Rebote (cerca del aro),,-4.4583349596247075,1.0,Jaime Fernandez Manzanares
+114234,shot-114234-2-44,23482,Rebote (cerca del aro),,-4.4583349596247075,1.0,Joel Soriano
+114234,shot-114234-2-46,59206,Ayuda fuerte,0.0,11.572901734344683,0.0,Miguel Gonzalez
+114234,shot-114234-2-51,58474,Ayuda fuerte,0.0,-12.611423826075203,0.0,DeWayne Russell
+114234,shot-114234-2-51,59105,Ayuda debil,0.0,-12.611423826075203,0.0,Arturs Kurucs
+114234,shot-114234-2-51,59106,Rebote (cerca del aro),,-12.611423826075203,0.0,Jordan Sakho
+114234,shot-114234-2-51,59105,Rebote (cerca del aro),,-12.611423826075203,0.0,Arturs Kurucs
+114234,shot-114234-2-55,59106,Ayuda fuerte,0.0,-5.271747694935748,1.0,Jordan Sakho
+114234,shot-114234-2-55,58474,Ayuda debil,0.0,-5.271747694935748,1.0,DeWayne Russell
+114234,shot-114234-2-55,59107,Rebote (cerca del aro),,-5.271747694935748,1.0,Aleksandar Aranitovic
+114234,shot-114234-2-57,59107,Ayuda fuerte,0.0,-23.22471191884847,,Aleksandar Aranitovic
+114234,shot-114234-2-57,59107,Rebote (cerca del aro),,-23.22471191884847,,Aleksandar Aranitovic
+114234,shot-114234-2-57,59106,Rebote (cerca del aro),,-23.22471191884847,,Jordan Sakho
+114234,shot-114234-2-62,59107,Rebote (cerca del aro),,-6.998982059780843,,Aleksandar Aranitovic
+114234,shot-114234-2-62,59110,Rebote (cerca del aro),,-6.998982059780843,,Danko Brankovic
+114234,shot-114234-2-62,58771,Rebote (cerca del aro),,-6.998982059780843,,Mihajlo Andric
+114234,shot-114234-2-63,23482,Ayuda debil,0.0,30.967974145133226,,Joel Soriano
+114234,shot-114234-2-63,59208,Rebote (cerca del aro),,30.967974145133226,,Joaquin Nazar Rodriguez Olivera
+114234,shot-114234-2-63,59205,Rebote (cerca del aro),,30.967974145133226,,Santiago Yusta
+114234,shot-114234-2-64,59110,Rebote (cerca del aro),,-6.980813140575194,,Danko Brankovic
+114234,shot-114234-2-64,59105,Rebote (cerca del aro),,-6.980813140575194,,Arturs Kurucs
+114234,shot-114234-2-68,59208,Rebote (cerca del aro),,-5.066186079296628,0.0,Joaquin Nazar Rodriguez Olivera
+114234,shot-114234-2-69,23482,Rebote (cerca del aro),,-21.654921545837816,,Joel Soriano
+114234,shot-114234-2-69,59208,Rebote (cerca del aro),,-21.654921545837816,,Joaquin Nazar Rodriguez Olivera
+114234,shot-114234-3-76,58474,Ayuda fuerte,0.0,-5.963035604798968,0.0,DeWayne Russell
+114234,shot-114234-3-76,59105,Ayuda debil,0.0,-5.963035604798968,0.0,Arturs Kurucs
+114234,shot-114234-3-76,58771,Last,,-5.963035604798968,0.0,Mihajlo Andric
+114234,shot-114234-3-76,24280,Rebote (cerca del aro),,-5.963035604798968,0.0,Keandre Cook
+114234,shot-114234-3-76,59106,Rebote (cerca del aro),,-5.963035604798968,0.0,Jordan Sakho
+114234,shot-114234-3-76,58771,Rebote (cerca del aro),,-5.963035604798968,0.0,Mihajlo Andric
+114234,shot-114234-3-78,59106,Rebote (cerca del aro),,5.96825911737853,,Jordan Sakho
+114234,shot-114234-3-78,58771,Rebote (cerca del aro),,5.96825911737853,,Mihajlo Andric
+114234,shot-114234-3-79,59204,Rebote (cerca del aro),,-0.7421915863558439,0.0,Bojan Dubljevic
+114234,shot-114234-3-79,31739,Rebote (cerca del aro),,-0.7421915863558439,0.0,Trae Bell-Haynes
+114234,shot-114234-3-79,59205,Rebote (cerca del aro),,-0.7421915863558439,0.0,Santiago Yusta
+114234,shot-114234-3-81,24280,Ayuda fuerte,0.0,-15.090989471232447,,Keandre Cook
+114234,shot-114234-3-81,24280,Rebote (cerca del aro),,-15.090989471232447,,Keandre Cook
+114234,shot-114234-3-81,59106,Rebote (cerca del aro),,-15.090989471232447,,Jordan Sakho
+114234,shot-114234-3-81,58771,Rebote (cerca del aro),,-15.090989471232447,,Mihajlo Andric
+114234,shot-114234-3-83,59105,Rebote (cerca del aro),,-2.775583344923014,0.0,Arturs Kurucs
+114234,shot-114234-3-89,59110,Rebote (cerca del aro),,-3.404474045700674,0.0,Danko Brankovic
+114234,shot-114234-3-90,59103,Ayuda fuerte,0.0,-12.850094716501573,,Dragan Apic
+114234,shot-114234-3-90,58771,Last,,-12.850094716501573,,Mihajlo Andric
+114234,shot-114234-3-90,24280,Rebote (cerca del aro),,-12.850094716501573,,Keandre Cook
+114234,shot-114234-3-90,58771,Rebote (cerca del aro),,-12.850094716501573,,Mihajlo Andric
+114234,shot-114234-3-90,59105,Rebote (cerca del aro),,-12.850094716501573,,Arturs Kurucs
+114234,shot-114234-3-90,59103,Rebote (cerca del aro),,-12.850094716501573,,Dragan Apic
+114234,shot-114234-3-93,59103,Ayuda fuerte,1.0,9.752905892572983,,Dragan Apic
+114234,shot-114234-3-93,59105,Rebote (cerca del aro),,9.752905892572983,,Arturs Kurucs
+114234,shot-114234-3-93,59103,Rebote (cerca del aro),,9.752905892572983,,Dragan Apic
+114234,shot-114234-3-94,59207,Ayuda debil,0.0,-4.353250605852466,1.0,Marco Spissu
+114234,shot-114234-3-94,59204,Ayuda debil,0.0,-4.353250605852466,1.0,Bojan Dubljevic
+114234,shot-114234-3-95,59104,Ayuda fuerte,0.0,-2.3729536765212913,1.0,Dominik Mavra
+114234,shot-114234-3-95,59107,Rebote (cerca del aro),,-2.3729536765212913,1.0,Aleksandar Aranitovic
+114234,shot-114234-3-99,59207,Ayuda debil,0.0,32.366620225028186,,Marco Spissu
+114234,shot-114234-3-99,59207,Rebote (cerca del aro),,32.366620225028186,,Marco Spissu
+114234,shot-114234-3-99,23482,Rebote (cerca del aro),,32.366620225028186,,Joel Soriano
+114234,shot-114234-3-99,35852,Rebote (cerca del aro),,32.366620225028186,,DJ Stephens
+114234,shot-114234-3-101,59107,Rebote (cerca del aro),,-8.949571314570953,,Aleksandar Aranitovic
+114234,shot-114234-3-101,59103,Rebote (cerca del aro),,-8.949571314570953,,Dragan Apic
+114234,shot-114234-3-102,35852,Last,,3.0425375323056585,,DJ Stephens
+114234,shot-114234-3-102,59207,Rebote (cerca del aro),,3.0425375323056585,,Marco Spissu
+114234,shot-114234-3-102,23482,Rebote (cerca del aro),,3.0425375323056585,,Joel Soriano
+114234,shot-114234-3-102,35852,Rebote (cerca del aro),,3.0425375323056585,,DJ Stephens
+114234,shot-114234-3-103,59108,Ayuda debil,0.0,-0.3607658022841065,,Bakary Dibba
+114234,shot-114234-3-103,59103,Rebote (cerca del aro),,-0.3607658022841065,,Dragan Apic
+114234,shot-114234-3-104,35852,Ayuda debil,1.0,19.038983373359486,1.0,DJ Stephens
+114234,shot-114234-3-104,15780,Ayuda fuerte,0.0,19.038983373359486,1.0,Erik Stevenson
+114234,shot-114234-3-104,35852,Rebote (cerca del aro),,19.038983373359486,1.0,DJ Stephens
+114234,shot-114234-3-104,15780,Rebote (cerca del aro),,19.038983373359486,1.0,Erik Stevenson
+114234,shot-114234-3-104,59206,Rebote (cerca del aro),,19.038983373359486,1.0,Miguel Gonzalez
+114234,shot-114234-3-105,59108,Rebote (cerca del aro),,-0.9645427112696296,0.0,Bakary Dibba
+114234,shot-114234-3-105,28410,Rebote (cerca del aro),,-0.9645427112696296,0.0,Francisco Alonso
+114234,shot-114234-4-108,58474,Ayuda fuerte,0.0,0.46254827128042564,1.0,DeWayne Russell
+114234,shot-114234-4-108,59108,Rebote (cerca del aro),,0.46254827128042564,1.0,Bakary Dibba
+114234,shot-114234-4-112,59107,Ayuda debil,0.0,-6.939253708735862,0.0,Aleksandar Aranitovic
+114234,shot-114234-4-112,59108,Rebote (cerca del aro),,-6.939253708735862,0.0,Bakary Dibba
+114234,shot-114234-4-112,59107,Rebote (cerca del aro),,-6.939253708735862,0.0,Aleksandar Aranitovic
+114234,shot-114234-4-113,59108,Ayuda fuerte,0.0,-8.404954291015223,1.0,Bakary Dibba
+114234,shot-114234-4-113,58474,Ayuda fuerte,0.0,-8.404954291015223,1.0,DeWayne Russell
+114234,shot-114234-4-113,59108,Rebote (cerca del aro),,-8.404954291015223,1.0,Bakary Dibba
+114234,shot-114234-4-113,59106,Rebote (cerca del aro),,-8.404954291015223,1.0,Jordan Sakho
+114234,shot-114234-4-116,59204,Ayuda debil,0.0,-10.777532953977591,,Bojan Dubljevic
+114234,shot-114234-4-116,31739,Ayuda fuerte,0.0,-10.777532953977591,,Trae Bell-Haynes
+114234,shot-114234-4-116,35222,Rebote (cerca del aro),,-10.777532953977591,,Devin Robinson
+114234,shot-114234-4-116,59204,Rebote (cerca del aro),,-10.777532953977591,,Bojan Dubljevic
+114234,shot-114234-4-117,28410,Ayuda fuerte,0.0,-13.935910309986099,,Francisco Alonso
+114234,shot-114234-4-117,59106,Ayuda debil,0.0,-13.935910309986099,,Jordan Sakho
+114234,shot-114234-4-117,59108,Rebote (cerca del aro),,-13.935910309986099,,Bakary Dibba
+114234,shot-114234-4-117,28410,Rebote (cerca del aro),,-13.935910309986099,,Francisco Alonso
+114234,shot-114234-4-117,59107,Rebote (cerca del aro),,-13.935910309986099,,Aleksandar Aranitovic
+114234,shot-114234-4-117,59106,Rebote (cerca del aro),,-13.935910309986099,,Jordan Sakho
+114234,shot-114234-4-125,59204,Ayuda fuerte,1.0,-19.399377889190376,,Bojan Dubljevic
+114234,shot-114234-4-125,59204,Rebote (cerca del aro),,-19.399377889190376,,Bojan Dubljevic
+114234,shot-114234-4-125,15780,Rebote (cerca del aro),,-19.399377889190376,,Erik Stevenson
+114234,shot-114234-4-132,59110,Ayuda fuerte,0.0,-13.697174397300032,,Danko Brankovic
+114234,shot-114234-4-132,58474,Ayuda fuerte,0.0,-13.697174397300032,,DeWayne Russell
+114234,shot-114234-4-132,59108,Rebote (cerca del aro),,-13.697174397300032,,Bakary Dibba
+114234,shot-114234-4-132,59107,Rebote (cerca del aro),,-13.697174397300032,,Aleksandar Aranitovic
+114234,shot-114234-4-132,59110,Rebote (cerca del aro),,-13.697174397300032,,Danko Brankovic
+114234,shot-114234-4-133,31739,Ayuda fuerte,0.0,-20.857409310233642,0.0,Trae Bell-Haynes
+114234,shot-114234-4-133,23482,Rebote (cerca del aro),,-20.857409310233642,0.0,Joel Soriano
+114234,shot-114234-4-133,31739,Rebote (cerca del aro),,-20.857409310233642,0.0,Trae Bell-Haynes
+114234,shot-114234-4-138,59105,Ayuda debil,0.0,13.155440411954185,0.0,Arturs Kurucs
+114243,shot-114243-1-3,28247,Last,,5.791754187890405,,Zach Hankins
+114243,shot-114243-1-3,28247,Rebote (cerca del aro),,5.791754187890405,,Zach Hankins
+114243,shot-114243-1-6,35028,Ayuda debil,0.0,-6.199180230983075,1.0,Matt Thomas
+114243,shot-114243-1-6,59233,Ayuda debil,0.0,-6.199180230983075,1.0,Micah Speight
+114243,shot-114243-1-11,59233,Ayuda fuerte,0.0,-25.328423872953636,1.0,Micah Speight
+114243,shot-114243-1-11,35028,Rebote (cerca del aro),,-25.328423872953636,1.0,Matt Thomas
+114243,shot-114243-1-11,28247,Rebote (cerca del aro),,-25.328423872953636,1.0,Zach Hankins
+114243,shot-114243-1-12,59181,Rebote (cerca del aro),,-18.147149569771514,1.0,Marcis Steinbergs
+114243,shot-114243-1-12,18503,Rebote (cerca del aro),,-18.147149569771514,1.0,Grant Golden
+114243,shot-114243-1-12,59180,Rebote (cerca del aro),,-18.147149569771514,1.0,Alex Reyes
+114243,shot-114243-1-13,59233,Ayuda fuerte,0.0,2.9540716920566723,1.0,Micah Speight
+114243,shot-114243-1-13,59233,Rebote (cerca del aro),,2.9540716920566723,1.0,Micah Speight
+114243,shot-114243-1-13,28247,Rebote (cerca del aro),,2.9540716920566723,1.0,Zach Hankins
+114243,shot-114243-1-14,28247,Last,,5.802188354760979,,Zach Hankins
+114243,shot-114243-1-14,59233,Rebote (cerca del aro),,5.802188354760979,,Micah Speight
+114243,shot-114243-1-14,28247,Rebote (cerca del aro),,5.802188354760979,,Zach Hankins
+114243,shot-114243-1-15,18503,Last,,5.150807453595576,,Grant Golden
+114243,shot-114243-1-15,59179,Rebote (cerca del aro),,5.150807453595576,,Louis Olinde
+114243,shot-114243-1-15,18503,Rebote (cerca del aro),,5.150807453595576,,Grant Golden
+114243,shot-114243-1-17,59183,Ayuda fuerte,0.0,1.9126803662739036,,Hugo Benitez
+114243,shot-114243-1-18,59233,Ayuda fuerte,0.0,1.1794873132246693,1.0,Micah Speight
+114243,shot-114243-1-18,35028,Rebote (cerca del aro),,1.1794873132246693,1.0,Matt Thomas
+114243,shot-114243-1-19,59180,Ayuda debil,0.0,-9.330244006400648,,Alex Reyes
+114243,shot-114243-1-19,59179,Rebote (cerca del aro),,-9.330244006400648,,Louis Olinde
+114243,shot-114243-1-19,18503,Rebote (cerca del aro),,-9.330244006400648,,Grant Golden
+114243,shot-114243-1-24,59184,Rebote (cerca del aro),,18.05241322290589,1.0,Agustin Ubal
+114243,shot-114243-1-30,59232,Rebote (cerca del aro),,-0.32321261223174247,,Eduardo Duran
+114243,shot-114243-1-30,59301,Rebote (cerca del aro),,-0.32321261223174247,,Babatunde Olumuyiwa
+114243,shot-114243-1-31,59183,Rebote (cerca del aro),,7.359573727370744,0.0,Hugo Benitez
+114243,shot-114243-1-31,59227,Rebote (cerca del aro),,7.359573727370744,0.0,Archange Izaw Bolavie
+114243,shot-114243-1-32,59181,Ayuda fuerte,0.0,-12.591205695159509,,Marcis Steinbergs
+114243,shot-114243-1-32,59181,Rebote (cerca del aro),,-12.591205695159509,,Marcis Steinbergs
+114243,shot-114243-1-32,59227,Rebote (cerca del aro),,-12.591205695159509,,Archange Izaw Bolavie
+114243,shot-114243-1-34,59220,Ayuda fuerte,0.0,1.8905538475198185,1.0,Jonathan Rousselle
+114243,shot-114243-1-34,59301,Ayuda fuerte,0.0,1.8905538475198185,1.0,Babatunde Olumuyiwa
+114243,shot-114243-1-34,59219,Ayuda fuerte,0.0,1.8905538475198185,1.0,Beka Burjanadze
+114243,shot-114243-1-34,59220,Rebote (cerca del aro),,1.8905538475198185,1.0,Jonathan Rousselle
+114243,shot-114243-1-34,59301,Rebote (cerca del aro),,1.8905538475198185,1.0,Babatunde Olumuyiwa
+114243,shot-114243-1-35,59181,Ayuda fuerte,0.0,-9.569806431540087,1.0,Marcis Steinbergs
+114243,shot-114243-1-35,59227,Ayuda debil,1.0,-9.569806431540087,1.0,Archange Izaw Bolavie
+114243,shot-114243-1-35,59181,Rebote (cerca del aro),,-9.569806431540087,1.0,Marcis Steinbergs
+114243,shot-114243-1-35,59227,Rebote (cerca del aro),,-9.569806431540087,1.0,Archange Izaw Bolavie
+114243,shot-114243-2-39,35028,Ayuda debil,0.0,-9.712471500972477,0.0,Matt Thomas
+114243,shot-114243-2-39,59301,Rebote (cerca del aro),,-9.712471500972477,0.0,Babatunde Olumuyiwa
+114243,shot-114243-2-40,18503,Rebote (cerca del aro),,20.616459520780367,1.0,Grant Golden
+114243,shot-114243-2-40,59180,Rebote (cerca del aro),,20.616459520780367,1.0,Alex Reyes
+114243,shot-114243-2-44,35806,Ayuda fuerte,0.0,2.41329178579835,0.0,Retin Obasohan
+114243,shot-114243-2-44,59214,Ayuda fuerte,0.0,2.41329178579835,0.0,Daniel Perez
+114243,shot-114243-2-46,35806,Ayuda debil,0.0,7.418364349309343,1.0,Retin Obasohan
+114243,shot-114243-2-46,59181,Rebote (cerca del aro),,7.418364349309343,1.0,Marcis Steinbergs
+114243,shot-114243-2-47,35028,Rebote (cerca del aro),,-6.092654416608752,,Matt Thomas
+114243,shot-114243-2-47,59221,Rebote (cerca del aro),,-6.092654416608752,,Jovan Kljajic
+114243,shot-114243-2-47,59217,Rebote (cerca del aro),,-6.092654416608752,,Luka Bozic
+114243,shot-114243-2-51,25326,Rebote (cerca del aro),,-0.34141582856504726,1.0,Ivan Aurrecoechea
+114243,shot-114243-2-51,59217,Rebote (cerca del aro),,-0.34141582856504726,1.0,Luka Bozic
+114243,shot-114243-2-53,35028,Ayuda debil,0.0,-7.052624197829822,0.0,Matt Thomas
+114243,shot-114243-2-53,25326,Rebote (cerca del aro),,-7.052624197829822,0.0,Ivan Aurrecoechea
+114243,shot-114243-2-59,25326,Ayuda debil,1.0,2.1044996559652276,,Ivan Aurrecoechea
+114243,shot-114243-2-59,25326,Last,,2.1044996559652276,,Ivan Aurrecoechea
+114243,shot-114243-2-59,35028,Rebote (cerca del aro),,2.1044996559652276,,Matt Thomas
+114243,shot-114243-2-59,25326,Rebote (cerca del aro),,2.1044996559652276,,Ivan Aurrecoechea
+114243,shot-114243-2-59,59217,Rebote (cerca del aro),,2.1044996559652276,,Luka Bozic
+114243,shot-114243-2-59,59233,Rebote (cerca del aro),,2.1044996559652276,,Micah Speight
+114243,shot-114243-2-60,59183,Ayuda debil,1.0,-18.917979635040425,0.0,Hugo Benitez
+114243,shot-114243-2-60,59179,Rebote (cerca del aro),,-18.917979635040425,0.0,Louis Olinde
+114243,shot-114243-2-63,15630,Rebote (cerca del aro),,3.546958416615581,,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-2-63,59184,Rebote (cerca del aro),,3.546958416615581,,Agustin Ubal
+114243,shot-114243-2-67,59220,Rebote (cerca del aro),,2.372527777151106,,Jonathan Rousselle
+114243,shot-114243-2-67,59217,Rebote (cerca del aro),,2.372527777151106,,Luka Bozic
+114243,shot-114243-2-67,59301,Rebote (cerca del aro),,2.372527777151106,,Babatunde Olumuyiwa
+114243,shot-114243-2-69,15630,Rebote (cerca del aro),,-8.296119497268496,1.0,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-2-69,59184,Rebote (cerca del aro),,-8.296119497268496,1.0,Agustin Ubal
+114243,shot-114243-2-69,59181,Rebote (cerca del aro),,-8.296119497268496,1.0,Marcis Steinbergs
+114243,shot-114243-3-76,25271,Ayuda debil,0.0,23.039816775797547,1.0,Elias Valtonen
+114243,shot-114243-3-76,59220,Ayuda fuerte,0.0,23.039816775797547,1.0,Jonathan Rousselle
+114243,shot-114243-3-76,25271,Rebote (cerca del aro),,23.039816775797547,1.0,Elias Valtonen
+114243,shot-114243-3-76,28247,Rebote (cerca del aro),,23.039816775797547,1.0,Zach Hankins
+114243,shot-114243-3-78,25271,Ayuda debil,0.0,-18.699026367711745,,Elias Valtonen
+114243,shot-114243-3-78,35028,Ayuda debil,0.0,-18.699026367711745,,Matt Thomas
+114243,shot-114243-3-78,59217,Ayuda fuerte,0.0,-18.699026367711745,,Luka Bozic
+114243,shot-114243-3-78,25271,Rebote (cerca del aro),,-18.699026367711745,,Elias Valtonen
+114243,shot-114243-3-78,35028,Rebote (cerca del aro),,-18.699026367711745,,Matt Thomas
+114243,shot-114243-3-78,59217,Rebote (cerca del aro),,-18.699026367711745,,Luka Bozic
+114243,shot-114243-3-78,28247,Rebote (cerca del aro),,-18.699026367711745,,Zach Hankins
+114243,shot-114243-3-79,59214,Ayuda debil,1.0,2.7280322795775405,,Daniel Perez
+114243,shot-114243-3-79,18503,Rebote (cerca del aro),,2.7280322795775405,,Grant Golden
+114243,shot-114243-3-79,59214,Rebote (cerca del aro),,2.7280322795775405,,Daniel Perez
+114243,shot-114243-3-80,28247,Ayuda debil,0.0,2.076476392085574,0.0,Zach Hankins
+114243,shot-114243-3-80,28247,Last,,2.076476392085574,0.0,Zach Hankins
+114243,shot-114243-3-82,35806,Rebote (cerca del aro),,-0.8942891241176767,1.0,Retin Obasohan
+114243,shot-114243-3-84,18503,Rebote (cerca del aro),,2.945604562413024,,Grant Golden
+114243,shot-114243-3-87,25271,Ayuda fuerte,0.0,-20.450109649407423,,Elias Valtonen
+114243,shot-114243-3-87,35028,Ayuda debil,0.0,-20.450109649407423,,Matt Thomas
+114243,shot-114243-3-87,59220,Ayuda fuerte,0.0,-20.450109649407423,,Jonathan Rousselle
+114243,shot-114243-3-87,59220,Rebote (cerca del aro),,-20.450109649407423,,Jonathan Rousselle
+114243,shot-114243-3-87,59217,Rebote (cerca del aro),,-20.450109649407423,,Luka Bozic
+114243,shot-114243-3-89,59217,Ayuda debil,0.0,4.529280539789852,,Luka Bozic
+114243,shot-114243-3-94,59301,Rebote (cerca del aro),,7.427159686703021,,Babatunde Olumuyiwa
+114243,shot-114243-3-96,59217,Rebote (cerca del aro),,-9.348343482268746,,Luka Bozic
+114243,shot-114243-3-96,59301,Rebote (cerca del aro),,-9.348343482268746,,Babatunde Olumuyiwa
+114243,shot-114243-3-98,59301,Last,,17.474559737144858,0.0,Babatunde Olumuyiwa
+114243,shot-114243-3-98,59233,Rebote (cerca del aro),,17.474559737144858,0.0,Micah Speight
+114243,shot-114243-3-98,59301,Rebote (cerca del aro),,17.474559737144858,0.0,Babatunde Olumuyiwa
+114243,shot-114243-3-101,59301,Rebote (cerca del aro),,-12.006249024409996,1.0,Babatunde Olumuyiwa
+114243,shot-114243-3-105,59233,Ayuda fuerte,0.0,20.55720219874496,,Micah Speight
+114243,shot-114243-3-105,59301,Ayuda fuerte,0.0,20.55720219874496,,Babatunde Olumuyiwa
+114243,shot-114243-3-105,35028,Rebote (cerca del aro),,20.55720219874496,,Matt Thomas
+114243,shot-114243-3-105,59301,Rebote (cerca del aro),,20.55720219874496,,Babatunde Olumuyiwa
+114243,shot-114243-3-107,59301,Ayuda debil,0.0,-0.564685116230514,,Babatunde Olumuyiwa
+114243,shot-114243-3-107,59301,Rebote (cerca del aro),,-0.564685116230514,,Babatunde Olumuyiwa
+114243,shot-114243-3-113,18503,Ayuda debil,0.0,0.9780382493453175,,Grant Golden
+114243,shot-114243-3-113,59214,Ayuda debil,0.0,0.9780382493453175,,Daniel Perez
+114243,shot-114243-3-113,59179,Rebote (cerca del aro),,0.9780382493453175,,Louis Olinde
+114243,shot-114243-3-113,18503,Rebote (cerca del aro),,0.9780382493453175,,Grant Golden
+114243,shot-114243-3-113,18534,Rebote (cerca del aro),,0.9780382493453175,,Alfonso Plummer
+114243,shot-114243-3-117,59179,Rebote (cerca del aro),,11.84673964807186,,Louis Olinde
+114243,shot-114243-3-117,18503,Rebote (cerca del aro),,11.84673964807186,,Grant Golden
+114243,shot-114243-4-118,59220,Ayuda debil,0.0,-19.120265495663915,,Jonathan Rousselle
+114243,shot-114243-4-118,35028,Rebote (cerca del aro),,-19.120265495663915,,Matt Thomas
+114243,shot-114243-4-118,59220,Rebote (cerca del aro),,-19.120265495663915,,Jonathan Rousselle
+114243,shot-114243-4-118,28247,Rebote (cerca del aro),,-19.120265495663915,,Zach Hankins
+114243,shot-114243-4-119,18534,Ayuda debil,0.0,2.3149543530763026,1.0,Alfonso Plummer
+114243,shot-114243-4-119,18503,Rebote (cerca del aro),,2.3149543530763026,1.0,Grant Golden
+114243,shot-114243-4-119,59180,Rebote (cerca del aro),,2.3149543530763026,1.0,Alex Reyes
+114243,shot-114243-4-120,59181,Ayuda fuerte,0.0,-13.81502716824302,,Marcis Steinbergs
+114243,shot-114243-4-120,59214,Last,,-13.81502716824302,,Daniel Perez
+114243,shot-114243-4-120,15630,Rebote (cerca del aro),,-13.81502716824302,,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-4-120,59214,Rebote (cerca del aro),,-13.81502716824302,,Daniel Perez
+114243,shot-114243-4-120,59180,Rebote (cerca del aro),,-13.81502716824302,,Alex Reyes
+114243,shot-114243-4-121,28247,Rebote (cerca del aro),,8.756174269412853,1.0,Zach Hankins
+114243,shot-114243-4-123,28247,Last,,-0.4493658798155096,1.0,Zach Hankins
+114243,shot-114243-4-123,35028,Rebote (cerca del aro),,-0.4493658798155096,1.0,Matt Thomas
+114243,shot-114243-4-123,28247,Rebote (cerca del aro),,-0.4493658798155096,1.0,Zach Hankins
+114243,shot-114243-4-124,15630,Ayuda debil,0.0,-11.286354209456718,1.0,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-4-124,59186,Ayuda fuerte,0.0,-11.286354209456718,1.0,Max Gaspa
+114243,shot-114243-4-124,15630,Last,,-11.286354209456718,1.0,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-4-124,15630,Rebote (cerca del aro),,-11.286354209456718,1.0,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-4-124,59214,Rebote (cerca del aro),,-11.286354209456718,1.0,Daniel Perez
+114243,shot-114243-4-129,28247,Rebote (cerca del aro),,1.8887518364109823,1.0,Zach Hankins
+114243,shot-114243-4-130,59179,Ayuda fuerte,1.0,-32.97850405950826,0.0,Louis Olinde
+114243,shot-114243-4-130,15630,Rebote (cerca del aro),,-32.97850405950826,0.0,Kaodirichi Akobundu-Ehiogu
+114243,shot-114243-4-130,59179,Rebote (cerca del aro),,-32.97850405950826,0.0,Louis Olinde
+114243,shot-114243-4-130,59183,Rebote (cerca del aro),,-32.97850405950826,0.0,Hugo Benitez
+114243,shot-114243-4-130,59186,Rebote (cerca del aro),,-32.97850405950826,0.0,Max Gaspa
+114243,shot-114243-4-132,25271,Ayuda debil,0.0,-26.99311724185582,,Elias Valtonen
+114243,shot-114243-4-132,59217,Rebote (cerca del aro),,-26.99311724185582,,Luka Bozic
+114243,shot-114243-4-132,28247,Rebote (cerca del aro),,-26.99311724185582,,Zach Hankins
+114243,shot-114243-4-139,59179,Ayuda fuerte,0.0,-6.059213357510465,0.0,Louis Olinde
+114243,shot-114243-4-139,59183,Ayuda fuerte,0.0,-6.059213357510465,0.0,Hugo Benitez
+114243,shot-114243-4-139,59184,Last,,-6.059213357510465,0.0,Agustin Ubal
+114243,shot-114243-4-139,59184,Rebote (cerca del aro),,-6.059213357510465,0.0,Agustin Ubal
+114243,shot-114243-4-142,25271,Rebote (cerca del aro),,-17.13628769845363,,Elias Valtonen
+114243,shot-114243-4-142,25326,Rebote (cerca del aro),,-17.13628769845363,,Ivan Aurrecoechea
+114243,shot-114243-4-142,59220,Rebote (cerca del aro),,-17.13628769845363,,Jonathan Rousselle
+114243,shot-114243-4-143,18503,Ayuda debil,1.0,8.51321497233323,1.0,Grant Golden
+114243,shot-114243-4-143,18503,Last,,8.51321497233323,1.0,Grant Golden
+114243,shot-114243-4-143,59184,Rebote (cerca del aro),,8.51321497233323,1.0,Agustin Ubal
+114243,shot-114243-4-143,59181,Rebote (cerca del aro),,8.51321497233323,1.0,Marcis Steinbergs
+114243,shot-114243-4-143,18503,Rebote (cerca del aro),,8.51321497233323,1.0,Grant Golden
+114243,shot-114243-4-148,35806,Rebote (cerca del aro),,9.230623092131907,,Retin Obasohan
+114243,shot-114243-4-152,25271,Ayuda fuerte,0.0,-6.741271668227341,1.0,Elias Valtonen
+114243,shot-114243-4-152,35028,Rebote (cerca del aro),,-6.741271668227341,1.0,Matt Thomas
+114243,shot-114243-4-152,59219,Rebote (cerca del aro),,-6.741271668227341,1.0,Beka Burjanadze
+114243,shot-114243-4-154,25271,Rebote (cerca del aro),,-1.2814007069788573,1.0,Elias Valtonen
+114243,shot-114243-4-155,59181,Rebote (cerca del aro),,-8.53571150409855,1.0,Marcis Steinbergs
+114243,shot-114243-4-155,35806,Rebote (cerca del aro),,-8.53571150409855,1.0,Retin Obasohan
+114243,shot-114243-4-155,59227,Rebote (cerca del aro),,-8.53571150409855,1.0,Archange Izaw Bolavie
+114243,shot-114243-4-157,59181,Rebote (cerca del aro),,-15.690990534275514,,Marcis Steinbergs
+114243,shot-114243-4-157,35806,Rebote (cerca del aro),,-15.690990534275514,,Retin Obasohan
+114243,shot-114243-4-157,59227,Rebote (cerca del aro),,-15.690990534275514,,Archange Izaw Bolavie
+114243,shot-114243-4-157,18534,Rebote (cerca del aro),,-15.690990534275514,,Alfonso Plummer
+178442,shot-178442-1-2,59475,Ayuda debil,0.0,31.802276350475566,,Stan Okoye
+178442,shot-178442-1-2,22847,Ayuda fuerte,0.0,31.802276350475566,,Yves Pons
+178442,shot-178442-1-2,22847,Rebote (cerca del aro),,31.802276350475566,,Yves Pons
+178442,shot-178442-1-3,59151,Ayuda fuerte,0.0,15.261940520832617,1.0,Melwin Jan Pantzar
+178442,shot-178442-1-3,23056,Ayuda debil,0.0,15.261940520832617,1.0,Justin Jaworski
+178442,shot-178442-1-3,59147,Rebote (cerca del aro),,15.261940520832617,1.0,Tryggvi Hlinason
+178442,shot-178442-1-5,35821,Ayuda debil,0.0,1.7008061601991074,1.0,Luke Petrasek
+178442,shot-178442-1-5,59151,Ayuda fuerte,0.0,1.7008061601991074,1.0,Melwin Jan Pantzar
+178442,shot-178442-1-5,59151,Rebote (cerca del aro),,1.7008061601991074,1.0,Melwin Jan Pantzar
+178442,shot-178442-1-5,59147,Rebote (cerca del aro),,1.7008061601991074,1.0,Tryggvi Hlinason
+178442,shot-178442-1-7,35821,Rebote (cerca del aro),,0.9098429017208645,,Luke Petrasek
+178442,shot-178442-1-7,59147,Rebote (cerca del aro),,0.9098429017208645,,Tryggvi Hlinason
+178442,shot-178442-1-11,35376,Rebote (cerca del aro),,3.4854648894124836,1.0,Darrun Hilliard
+178442,shot-178442-1-11,59151,Rebote (cerca del aro),,3.4854648894124836,1.0,Melwin Jan Pantzar
+178442,shot-178442-1-11,59147,Rebote (cerca del aro),,3.4854648894124836,1.0,Tryggvi Hlinason
+178442,shot-178442-1-12,59170,Rebote (cerca del aro),,2.0006686920855543,,Artem Pustovyi
+178442,shot-178442-1-14,59475,Ayuda debil,0.0,11.443181631219666,1.0,Stan Okoye
+178442,shot-178442-1-14,59170,Last,,11.443181631219666,1.0,Artem Pustovyi
+178442,shot-178442-1-14,59170,Rebote (cerca del aro),,11.443181631219666,1.0,Artem Pustovyi
+178442,shot-178442-1-15,59152,Rebote (cerca del aro),,-1.6154024397023576,0.0,Bassala Bagayoko
+178442,shot-178442-1-15,59146,Rebote (cerca del aro),,-1.6154024397023576,0.0,Margiris Normantas
+178442,shot-178442-1-15,59149,Rebote (cerca del aro),,-1.6154024397023576,0.0,Aleix Font
+178442,shot-178442-1-17,31457,Ayuda fuerte,0.0,26.192919745899445,0.0,Shannon Evans
+178442,shot-178442-1-17,59475,Ayuda debil,0.0,26.192919745899445,0.0,Stan Okoye
+178442,shot-178442-1-17,31457,Rebote (cerca del aro),,26.192919745899445,0.0,Shannon Evans
+178442,shot-178442-1-18,59374,Ayuda debil,1.0,-8.994517100102193,,Kyle Kuric
+178442,shot-178442-1-18,59170,Ayuda fuerte,0.0,-8.994517100102193,,Artem Pustovyi
+178442,shot-178442-1-18,22847,Rebote (cerca del aro),,-8.994517100102193,,Yves Pons
+178442,shot-178442-1-18,59170,Rebote (cerca del aro),,-8.994517100102193,,Artem Pustovyi
+178442,shot-178442-1-20,28155,Rebote (cerca del aro),,5.542113365180846,1.0,Martin Krampelj
+178442,shot-178442-1-20,59152,Rebote (cerca del aro),,5.542113365180846,1.0,Bassala Bagayoko
+178442,shot-178442-1-21,28155,Ayuda fuerte,0.0,-13.865412126787056,0.0,Martin Krampelj
+178442,shot-178442-1-21,35376,Ayuda fuerte,0.0,-13.865412126787056,0.0,Darrun Hilliard
+178442,shot-178442-1-21,59152,Ayuda fuerte,1.0,-13.865412126787056,0.0,Bassala Bagayoko
+178442,shot-178442-1-21,35376,Rebote (cerca del aro),,-13.865412126787056,0.0,Darrun Hilliard
+178442,shot-178442-1-21,59152,Rebote (cerca del aro),,-13.865412126787056,0.0,Bassala Bagayoko
+178442,shot-178442-1-23,31457,Ayuda fuerte,0.0,-1.802287723488348,0.0,Shannon Evans
+178442,shot-178442-1-23,59167,Ayuda debil,0.0,-1.802287723488348,0.0,Jose Francisco Ortega Soriano
+178442,shot-178442-1-23,59374,Ayuda debil,0.0,-1.802287723488348,0.0,Kyle Kuric
+178442,shot-178442-1-28,59167,Ayuda fuerte,0.0,-2.2278397608851606,1.0,Jose Francisco Ortega Soriano
+178442,shot-178442-1-28,11845,Ayuda debil,0.0,-2.2278397608851606,1.0,Justin McKoy
+178442,shot-178442-1-28,28591,Ayuda fuerte,0.0,-2.2278397608851606,1.0,Ruben Guerrero
+178442,shot-178442-1-28,15369,Rebote (cerca del aro),,-2.2278397608851606,1.0,Sir'Jabari Rice
+178442,shot-178442-1-28,28591,Rebote (cerca del aro),,-2.2278397608851606,1.0,Ruben Guerrero
+178442,shot-178442-1-33,15369,Ayuda fuerte,0.0,-10.512983301176419,1.0,Sir'Jabari Rice
+178442,shot-178442-1-33,28591,Rebote (cerca del aro),,-10.512983301176419,1.0,Ruben Guerrero
+178442,shot-178442-2-37,11845,Rebote (cerca del aro),,4.350495378011509,,Justin McKoy
+178442,shot-178442-2-37,28591,Rebote (cerca del aro),,4.350495378011509,,Ruben Guerrero
+178442,shot-178442-2-43,59147,Ayuda fuerte,0.0,-13.334513470109663,,Tryggvi Hlinason
+178442,shot-178442-2-43,35821,Rebote (cerca del aro),,-13.334513470109663,,Luke Petrasek
+178442,shot-178442-2-43,59147,Rebote (cerca del aro),,-13.334513470109663,,Tryggvi Hlinason
+178442,shot-178442-2-43,23056,Rebote (cerca del aro),,-13.334513470109663,,Justin Jaworski
+178442,shot-178442-2-44,15369,Ayuda fuerte,0.0,-0.7294155228159696,1.0,Sir'Jabari Rice
+178442,shot-178442-2-44,59167,Ayuda debil,0.0,-0.7294155228159696,1.0,Jose Francisco Ortega Soriano
+178442,shot-178442-2-44,11845,Rebote (cerca del aro),,-0.7294155228159696,1.0,Justin McKoy
+178442,shot-178442-2-45,59147,Ayuda fuerte,1.0,-6.860245559150819,,Tryggvi Hlinason
+178442,shot-178442-2-45,59147,Rebote (cerca del aro),,-6.860245559150819,,Tryggvi Hlinason
+178442,shot-178442-2-45,23056,Rebote (cerca del aro),,-6.860245559150819,,Justin Jaworski
+178442,shot-178442-2-46,15369,Ayuda debil,0.0,12.695149811497558,0.0,Sir'Jabari Rice
+178442,shot-178442-2-46,28591,Rebote (cerca del aro),,12.695149811497558,0.0,Ruben Guerrero
+178442,shot-178442-2-54,28155,Ayuda fuerte,0.0,-5.386388821357137,,Martin Krampelj
+178442,shot-178442-2-54,35376,Ayuda debil,0.0,-5.386388821357137,,Darrun Hilliard
+178442,shot-178442-2-54,59152,Ayuda fuerte,1.0,-5.386388821357137,,Bassala Bagayoko
+178442,shot-178442-2-54,59146,Ayuda debil,0.0,-5.386388821357137,,Margiris Normantas
+178442,shot-178442-2-54,28155,Rebote (cerca del aro),,-5.386388821357137,,Martin Krampelj
+178442,shot-178442-2-54,59152,Rebote (cerca del aro),,-5.386388821357137,,Bassala Bagayoko
+178442,shot-178442-2-54,59146,Rebote (cerca del aro),,-5.386388821357137,,Margiris Normantas
+178442,shot-178442-2-54,23056,Rebote (cerca del aro),,-5.386388821357137,,Justin Jaworski
+178442,shot-178442-2-55,59211,Rebote (cerca del aro),,-7.82964731804681,,Konstantin Iroslavov Kostadinov
+178442,shot-178442-2-55,35581,Rebote (cerca del aro),,-7.82964731804681,,Aaron Best
+178442,shot-178442-2-56,11845,Rebote (cerca del aro),,-9.4193518767418,,Justin McKoy
+178442,shot-178442-2-58,31457,Rebote (cerca del aro),,0.9153752444264214,,Shannon Evans
+178442,shot-178442-2-58,22847,Rebote (cerca del aro),,0.9153752444264214,,Yves Pons
+178442,shot-178442-2-60,59211,Rebote (cerca del aro),,8.053247100313683,0.0,Konstantin Iroslavov Kostadinov
+178442,shot-178442-2-60,22847,Rebote (cerca del aro),,8.053247100313683,0.0,Yves Pons
+178442,shot-178442-2-63,59147,Ayuda debil,0.0,26.195649057757095,1.0,Tryggvi Hlinason
+178442,shot-178442-2-63,59147,Last,,26.195649057757095,1.0,Tryggvi Hlinason
+178442,shot-178442-2-63,59147,Rebote (cerca del aro),,26.195649057757095,1.0,Tryggvi Hlinason
+178442,shot-178442-2-65,35376,Ayuda fuerte,0.0,-12.193615526428445,1.0,Darrun Hilliard
+178442,shot-178442-2-65,59147,Last,,-12.193615526428445,1.0,Tryggvi Hlinason
+178442,shot-178442-2-65,35821,Rebote (cerca del aro),,-12.193615526428445,1.0,Luke Petrasek
+178442,shot-178442-2-65,59147,Rebote (cerca del aro),,-12.193615526428445,1.0,Tryggvi Hlinason
+178442,shot-178442-2-66,59170,Rebote (cerca del aro),,12.726517858782945,1.0,Artem Pustovyi
+178442,shot-178442-2-69,59146,Ayuda fuerte,0.0,25.434764974473538,,Margiris Normantas
+178442,shot-178442-2-69,35376,Rebote (cerca del aro),,25.434764974473538,,Darrun Hilliard
+178442,shot-178442-2-69,35821,Rebote (cerca del aro),,25.434764974473538,,Luke Petrasek
+178442,shot-178442-2-70,59234,Last,,3.7502626480338535,,Aaron Ganal
+178442,shot-178442-2-70,11845,Rebote (cerca del aro),,3.7502626480338535,,Justin McKoy
+178442,shot-178442-2-70,59234,Rebote (cerca del aro),,3.7502626480338535,,Aaron Ganal
+178442,shot-178442-3-76,59167,Ayuda fuerte,0.0,-27.461977061809293,1.0,Jose Francisco Ortega Soriano
+178442,shot-178442-3-76,35581,Ayuda debil,0.0,-27.461977061809293,1.0,Aaron Best
+178442,shot-178442-3-76,59167,Rebote (cerca del aro),,-27.461977061809293,1.0,Jose Francisco Ortega Soriano
+178442,shot-178442-3-76,35581,Rebote (cerca del aro),,-27.461977061809293,1.0,Aaron Best
+178442,shot-178442-3-76,59170,Rebote (cerca del aro),,-27.461977061809293,1.0,Artem Pustovyi
+178442,shot-178442-3-78,59147,Rebote (cerca del aro),,21.071563967529762,,Tryggvi Hlinason
+178442,shot-178442-3-80,59151,Ayuda fuerte,0.0,-33.65597434630305,,Melwin Jan Pantzar
+178442,shot-178442-3-80,35376,Rebote (cerca del aro),,-33.65597434630305,,Darrun Hilliard
+178442,shot-178442-3-80,59151,Rebote (cerca del aro),,-33.65597434630305,,Melwin Jan Pantzar
+178442,shot-178442-3-80,59147,Rebote (cerca del aro),,-33.65597434630305,,Tryggvi Hlinason
+178442,shot-178442-3-85,35376,Rebote (cerca del aro),,-4.24153576144333,1.0,Darrun Hilliard
+178442,shot-178442-3-85,59147,Rebote (cerca del aro),,-4.24153576144333,1.0,Tryggvi Hlinason
+178442,shot-178442-3-90,59374,Ayuda fuerte,0.0,4.595155550862749,1.0,Kyle Kuric
+178442,shot-178442-3-90,31457,Rebote (cerca del aro),,4.595155550862749,1.0,Shannon Evans
+178442,shot-178442-3-90,59170,Rebote (cerca del aro),,4.595155550862749,1.0,Artem Pustovyi
+178442,shot-178442-3-92,31457,Ayuda debil,1.0,7.709804053127318,,Shannon Evans
+178442,shot-178442-3-92,59167,Ayuda fuerte,0.0,7.709804053127318,,Jose Francisco Ortega Soriano
+178442,shot-178442-3-92,59170,Ayuda debil,0.0,7.709804053127318,,Artem Pustovyi
+178442,shot-178442-3-92,59170,Last,,7.709804053127318,,Artem Pustovyi
+178442,shot-178442-3-92,11845,Rebote (cerca del aro),,7.709804053127318,,Justin McKoy
+178442,shot-178442-3-92,59170,Rebote (cerca del aro),,7.709804053127318,,Artem Pustovyi
+178442,shot-178442-3-96,59152,Ayuda fuerte,0.0,1.1777195602811332,,Bassala Bagayoko
+178442,shot-178442-3-96,59152,Rebote (cerca del aro),,1.1777195602811332,,Bassala Bagayoko
+178442,shot-178442-3-96,23056,Rebote (cerca del aro),,1.1777195602811332,,Justin Jaworski
+178442,shot-178442-3-97,59211,Last,,-4.1403039819612175,1.0,Konstantin Iroslavov Kostadinov
+178442,shot-178442-3-97,59211,Rebote (cerca del aro),,-4.1403039819612175,1.0,Konstantin Iroslavov Kostadinov
+178442,shot-178442-3-100,15369,Ayuda fuerte,0.0,1.5091820742668745,1.0,Sir'Jabari Rice
+178442,shot-178442-3-100,35581,Ayuda debil,0.0,1.5091820742668745,1.0,Aaron Best
+178442,shot-178442-3-100,59167,Rebote (cerca del aro),,1.5091820742668745,1.0,Jose Francisco Ortega Soriano
+178442,shot-178442-3-100,35581,Rebote (cerca del aro),,1.5091820742668745,1.0,Aaron Best
+178442,shot-178442-3-101,23056,Rebote (cerca del aro),,4.348147641972986,1.0,Justin Jaworski
+178442,shot-178442-4-109,15369,Ayuda fuerte,0.0,9.072169756024522,0.0,Sir'Jabari Rice
+178442,shot-178442-4-109,59170,Ayuda debil,0.0,9.072169756024522,0.0,Artem Pustovyi
+178442,shot-178442-4-109,59170,Last,,9.072169756024522,0.0,Artem Pustovyi
+178442,shot-178442-4-109,59170,Rebote (cerca del aro),,9.072169756024522,0.0,Artem Pustovyi
+178442,shot-178442-4-112,59147,Last,,12.97812632334027,,Tryggvi Hlinason
+178442,shot-178442-4-112,59147,Rebote (cerca del aro),,12.97812632334027,,Tryggvi Hlinason
+178442,shot-178442-4-114,28155,Ayuda debil,0.0,-13.778212623914193,,Martin Krampelj
+178442,shot-178442-4-114,35376,Rebote (cerca del aro),,-13.778212623914193,,Darrun Hilliard
+178442,shot-178442-4-114,59151,Rebote (cerca del aro),,-13.778212623914193,,Melwin Jan Pantzar
+178442,shot-178442-4-114,59147,Rebote (cerca del aro),,-13.778212623914193,,Tryggvi Hlinason
+178442,shot-178442-4-124,35821,Rebote (cerca del aro),,12.122258544442843,1.0,Luke Petrasek
+178442,shot-178442-4-125,31457,Ayuda debil,0.0,-7.649730889738642,1.0,Shannon Evans
+178442,shot-178442-4-125,59170,Rebote (cerca del aro),,-7.649730889738642,1.0,Artem Pustovyi
+178442,shot-178442-4-128,31457,Rebote (cerca del aro),,-15.440120686031662,,Shannon Evans
+178442,shot-178442-4-128,59170,Rebote (cerca del aro),,-15.440120686031662,,Artem Pustovyi
+178442,shot-178442-4-133,59151,Ayuda fuerte,0.0,7.39594121876064,,Melwin Jan Pantzar
+178442,shot-178442-4-133,59151,Rebote (cerca del aro),,7.39594121876064,,Melwin Jan Pantzar
+178442,shot-178442-4-133,59147,Rebote (cerca del aro),,7.39594121876064,,Tryggvi Hlinason
+178442,shot-178442-4-134,22847,Ayuda debil,0.0,-2.4892449215334125,1.0,Yves Pons
+178442,shot-178442-4-134,35581,Rebote (cerca del aro),,-2.4892449215334125,1.0,Aaron Best
+178442,shot-178442-4-136,59147,Ayuda debil,1.0,-16.689299506369714,,Tryggvi Hlinason
+178442,shot-178442-4-136,59147,Rebote (cerca del aro),,-16.689299506369714,,Tryggvi Hlinason
+178442,shot-178442-4-136,23056,Rebote (cerca del aro),,-16.689299506369714,,Justin Jaworski
+178442,shot-178442-5-140,35821,Rebote (cerca del aro),,1.8489211454708965,1.0,Luke Petrasek
+178442,shot-178442-5-143,11845,Ayuda debil,0.0,2.151157618322742,1.0,Justin McKoy
+178442,shot-178442-5-143,15369,Rebote (cerca del aro),,2.151157618322742,1.0,Sir'Jabari Rice
+178442,shot-178442-5-143,59170,Rebote (cerca del aro),,2.151157618322742,1.0,Artem Pustovyi
+178442,shot-178442-5-145,59170,Last,,-12.756182793804413,,Artem Pustovyi
+178442,shot-178442-5-145,15369,Rebote (cerca del aro),,-12.756182793804413,,Sir'Jabari Rice
+178442,shot-178442-5-145,59170,Rebote (cerca del aro),,-12.756182793804413,,Artem Pustovyi
+178442,shot-178442-5-149,59211,Rebote (cerca del aro),,-3.0028527909651075,0.0,Konstantin Iroslavov Kostadinov
+178442,shot-178442-5-149,35581,Rebote (cerca del aro),,-3.0028527909651075,0.0,Aaron Best
+178442,shot-178442-5-154,59152,Ayuda fuerte,1.0,8.620836448666765,,Bassala Bagayoko
+178442,shot-178442-5-154,59152,Rebote (cerca del aro),,8.620836448666765,,Bassala Bagayoko
+178442,shot-178442-5-154,23056,Rebote (cerca del aro),,8.620836448666765,,Justin Jaworski
+178442,shot-178442-5-154,59148,Rebote (cerca del aro),,8.620836448666765,,Stefan Lazarevic
+178442,shot-178442-5-157,28155,Last,,9.237895926063402,,Martin Krampelj
+179612,shot-179612-1-2,15452,Last,,22.384065081177283,1.0,Chase Audige
+179612,shot-179612-1-2,15452,Rebote (cerca del aro),,22.384065081177283,1.0,Chase Audige
+179612,shot-179612-1-2,59127,Rebote (cerca del aro),,22.384065081177283,1.0,Aleksander Balcerowski
+179612,shot-179612-1-6,59143,Ayuda fuerte,0.0,6.8443066637895384,1.0,Neal Sako
+179612,shot-179612-1-6,446,Rebote (cerca del aro),,6.8443066637895384,1.0,Kameron Taylor
+179612,shot-179612-1-10,59127,Ayuda fuerte,0.0,0.20734914507561086,1.0,Aleksander Balcerowski
+179612,shot-179612-1-10,35326,Ayuda debil,0.0,0.20734914507561086,1.0,James Webb
+179612,shot-179612-1-10,59237,Rebote (cerca del aro),,0.20734914507561086,1.0,Nihad Dedovic
+179612,shot-179612-1-10,59127,Rebote (cerca del aro),,0.20734914507561086,1.0,Aleksander Balcerowski
+179612,shot-179612-1-10,35326,Rebote (cerca del aro),,0.20734914507561086,1.0,James Webb
+179612,shot-179612-1-14,35326,Ayuda debil,0.0,5.357980282905601,0.0,James Webb
+179612,shot-179612-1-14,59127,Rebote (cerca del aro),,5.357980282905601,0.0,Aleksander Balcerowski
+179612,shot-179612-1-16,35326,Rebote (cerca del aro),,19.838035775528425,,James Webb
+179612,shot-179612-1-17,59143,Rebote (cerca del aro),,12.786774081760896,0.0,Neal Sako
+179612,shot-179612-1-17,59141,Rebote (cerca del aro),,12.786774081760896,0.0,Jaime Pradilla
+179612,shot-179612-1-19,59237,Ayuda debil,0.0,10.923652075593253,,Nihad Dedovic
+179612,shot-179612-1-19,59237,Rebote (cerca del aro),,10.923652075593253,,Nihad Dedovic
+179612,shot-179612-1-28,22740,Rebote (cerca del aro),,-3.8574035443225547,0.0,Nathan Reuvers
+179612,shot-179612-1-28,24598,Rebote (cerca del aro),,-3.8574035443225547,0.0,Braxton Key
+179612,shot-179612-1-29,59124,Ayuda debil,1.0,11.1224810591724,,Augustine Rubit
+179612,shot-179612-1-29,22729,Ayuda fuerte,0.0,11.1224810591724,,Chris Duarte
+179612,shot-179612-1-29,24056,Ayuda fuerte,0.0,11.1224810591724,,Killian Tillie
+179612,shot-179612-1-29,59124,Rebote (cerca del aro),,11.1224810591724,,Augustine Rubit
+179612,shot-179612-1-29,22729,Rebote (cerca del aro),,11.1224810591724,,Chris Duarte
+179612,shot-179612-1-29,24056,Rebote (cerca del aro),,11.1224810591724,,Killian Tillie
+179612,shot-179612-1-29,59123,Rebote (cerca del aro),,11.1224810591724,,Alberto Diaz
+179612,shot-179612-1-31,15487,Ayuda fuerte,0.0,-9.86407160388034,,Omari Moore
+179612,shot-179612-1-31,24598,Ayuda debil,0.0,-9.86407160388034,,Braxton Key
+179612,shot-179612-1-31,22740,Rebote (cerca del aro),,-9.86407160388034,,Nathan Reuvers
+179612,shot-179612-1-31,24598,Rebote (cerca del aro),,-9.86407160388034,,Braxton Key
+179612,shot-179612-1-33,22740,Ayuda fuerte,0.0,7.851068123830988,1.0,Nathan Reuvers
+179612,shot-179612-2-40,59126,Ayuda debil,0.0,5.269226355559724,,Emir Sulejmanovic
+179612,shot-179612-2-41,15487,Ayuda fuerte,0.0,15.497051247539481,,Omari Moore
+179612,shot-179612-2-41,31587,Last,,15.497051247539481,,Darius Thompson
+179612,shot-179612-2-41,15487,Rebote (cerca del aro),,15.497051247539481,,Omari Moore
+179612,shot-179612-2-41,31587,Rebote (cerca del aro),,15.497051247539481,,Darius Thompson
+179612,shot-179612-2-41,59141,Rebote (cerca del aro),,15.497051247539481,,Jaime Pradilla
+179612,shot-179612-2-43,35475,Ayuda fuerte,0.0,7.082561415927863,,Isaac Nogues
+179612,shot-179612-2-43,59143,Rebote (cerca del aro),,7.082561415927863,,Neal Sako
+179612,shot-179612-2-44,59123,Ayuda debil,0.0,3.121511638679941,0.0,Alberto Diaz
+179612,shot-179612-2-44,58359,Rebote (cerca del aro),,3.121511638679941,0.0,Justin Cobbs
+179612,shot-179612-2-45,15487,Ayuda debil,0.0,-1.8007271773877989,1.0,Omari Moore
+179612,shot-179612-2-45,15487,Last,,-1.8007271773877989,1.0,Omari Moore
+179612,shot-179612-2-45,15487,Rebote (cerca del aro),,-1.8007271773877989,1.0,Omari Moore
+179612,shot-179612-2-45,24598,Rebote (cerca del aro),,-1.8007271773877989,1.0,Braxton Key
+179612,shot-179612-2-46,59126,Rebote (cerca del aro),,1.4865302953757435,0.0,Emir Sulejmanovic
+179612,shot-179612-2-49,59126,Ayuda debil,1.0,5.9898193235503,,Emir Sulejmanovic
+179612,shot-179612-2-49,59123,Ayuda fuerte,0.0,5.9898193235503,,Alberto Diaz
+179612,shot-179612-2-49,58359,Rebote (cerca del aro),,5.9898193235503,,Justin Cobbs
+179612,shot-179612-2-49,59126,Rebote (cerca del aro),,5.9898193235503,,Emir Sulejmanovic
+179612,shot-179612-2-49,59123,Rebote (cerca del aro),,5.9898193235503,,Alberto Diaz
+179612,shot-179612-2-53,59127,Ayuda debil,1.0,-12.345255076106383,,Aleksander Balcerowski
+179612,shot-179612-2-53,59237,Rebote (cerca del aro),,-12.345255076106383,,Nihad Dedovic
+179612,shot-179612-2-53,59127,Rebote (cerca del aro),,-12.345255076106383,,Aleksander Balcerowski
+179612,shot-179612-2-53,35326,Rebote (cerca del aro),,-12.345255076106383,,James Webb
+179612,shot-179612-2-54,59142,Rebote (cerca del aro),,-13.74839614331308,,Brancou Badio
+179612,shot-179612-2-54,24598,Rebote (cerca del aro),,-13.74839614331308,,Braxton Key
+179612,shot-179612-2-55,59237,Rebote (cerca del aro),,-1.953000451928034,1.0,Nihad Dedovic
+179612,shot-179612-2-55,59127,Rebote (cerca del aro),,-1.953000451928034,1.0,Aleksander Balcerowski
+179612,shot-179612-2-55,35326,Rebote (cerca del aro),,-1.953000451928034,1.0,James Webb
+179612,shot-179612-2-56,59142,Ayuda fuerte,0.0,2.7879003526201274,,Brancou Badio
+179612,shot-179612-2-56,446,Ayuda debil,0.0,2.7879003526201274,,Kameron Taylor
+179612,shot-179612-2-56,24598,Ayuda debil,0.0,2.7879003526201274,,Braxton Key
+179612,shot-179612-2-56,59144,Ayuda debil,0.0,2.7879003526201274,,Jean Claudio Montero
+179612,shot-179612-2-56,59142,Rebote (cerca del aro),,2.7879003526201274,,Brancou Badio
+179612,shot-179612-2-56,22740,Rebote (cerca del aro),,2.7879003526201274,,Nathan Reuvers
+179612,shot-179612-2-56,24598,Rebote (cerca del aro),,2.7879003526201274,,Braxton Key
+179612,shot-179612-2-59,59125,Ayuda debil,0.0,4.173757307911899,1.0,Jonathan Barreiro
+179612,shot-179612-2-59,59127,Rebote (cerca del aro),,4.173757307911899,1.0,Aleksander Balcerowski
+179612,shot-179612-2-59,35326,Rebote (cerca del aro),,4.173757307911899,1.0,James Webb
+179612,shot-179612-2-59,59125,Rebote (cerca del aro),,4.173757307911899,1.0,Jonathan Barreiro
+179612,shot-179612-2-60,35326,Ayuda debil,0.0,-15.90184472871016,1.0,James Webb
+179612,shot-179612-2-60,35326,Last,,-15.90184472871016,1.0,James Webb
+179612,shot-179612-2-60,35326,Rebote (cerca del aro),,-15.90184472871016,1.0,James Webb
+179612,shot-179612-2-61,446,Ayuda fuerte,0.0,3.635168020718929,1.0,Kameron Taylor
+179612,shot-179612-2-61,59144,Rebote (cerca del aro),,3.635168020718929,1.0,Jean Claudio Montero
+179612,shot-179612-2-65,22729,Rebote (cerca del aro),,-5.529205237467551,,Chris Duarte
+179612,shot-179612-2-65,59123,Rebote (cerca del aro),,-5.529205237467551,,Alberto Diaz
+179612,shot-179612-2-66,59125,Ayuda fuerte,0.0,-26.38118932630475,,Jonathan Barreiro
+179612,shot-179612-2-66,59124,Last,,-26.38118932630475,,Augustine Rubit
+179612,shot-179612-2-66,59126,Rebote (cerca del aro),,-26.38118932630475,,Emir Sulejmanovic
+179612,shot-179612-2-66,59124,Rebote (cerca del aro),,-26.38118932630475,,Augustine Rubit
+179612,shot-179612-2-66,59123,Rebote (cerca del aro),,-26.38118932630475,,Alberto Diaz
+179612,shot-179612-2-67,59144,Ayuda fuerte,0.0,9.109591314828037,1.0,Jean Claudio Montero
+179612,shot-179612-2-67,59141,Rebote (cerca del aro),,9.109591314828037,1.0,Jaime Pradilla
+179612,shot-179612-2-68,59126,Ayuda debil,0.0,17.299238834456922,,Emir Sulejmanovic
+179612,shot-179612-2-68,59125,Rebote (cerca del aro),,17.299238834456922,,Jonathan Barreiro
+179612,shot-179612-3-73,59237,Ayuda fuerte,1.0,21.244033271946535,,Nihad Dedovic
+179612,shot-179612-3-73,59237,Rebote (cerca del aro),,21.244033271946535,,Nihad Dedovic
+179612,shot-179612-3-73,59124,Rebote (cerca del aro),,21.244033271946535,,Augustine Rubit
+179612,shot-179612-3-74,59144,Ayuda fuerte,0.0,4.258760965677915,0.0,Jean Claudio Montero
+179612,shot-179612-3-74,59141,Last,,4.258760965677915,0.0,Jaime Pradilla
+179612,shot-179612-3-74,59141,Rebote (cerca del aro),,4.258760965677915,0.0,Jaime Pradilla
+179612,shot-179612-3-75,59143,Rebote (cerca del aro),,27.20228343028805,,Neal Sako
+179612,shot-179612-3-75,59141,Rebote (cerca del aro),,27.20228343028805,,Jaime Pradilla
+179612,shot-179612-3-77,59140,Ayuda fuerte,0.0,12.565656731331394,1.0,Josep Puerto
+179612,shot-179612-3-77,59143,Last,,12.565656731331394,1.0,Neal Sako
+179612,shot-179612-3-78,59140,Ayuda debil,0.0,11.00794509225976,,Josep Puerto
+179612,shot-179612-3-78,59143,Rebote (cerca del aro),,11.00794509225976,,Neal Sako
+179612,shot-179612-3-78,59144,Rebote (cerca del aro),,11.00794509225976,,Jean Claudio Montero
+179612,shot-179612-3-79,59237,Ayuda fuerte,0.0,-7.692847433031787,,Nihad Dedovic
+179612,shot-179612-3-79,59213,Ayuda fuerte,1.0,-7.692847433031787,,Kendrick Perry
+179612,shot-179612-3-79,59237,Rebote (cerca del aro),,-7.692847433031787,,Nihad Dedovic
+179612,shot-179612-3-79,59124,Rebote (cerca del aro),,-7.692847433031787,,Augustine Rubit
+179612,shot-179612-3-79,24056,Rebote (cerca del aro),,-7.692847433031787,,Killian Tillie
+179612,shot-179612-3-79,59213,Rebote (cerca del aro),,-7.692847433031787,,Kendrick Perry
+179612,shot-179612-3-80,59143,Last,,2.7037848800704154,1.0,Neal Sako
+179612,shot-179612-3-80,59143,Rebote (cerca del aro),,2.7037848800704154,1.0,Neal Sako
+179612,shot-179612-3-80,59141,Rebote (cerca del aro),,2.7037848800704154,1.0,Jaime Pradilla
+179612,shot-179612-3-81,59213,Ayuda debil,0.0,4.605512694000488,0.0,Kendrick Perry
+179612,shot-179612-3-81,59124,Rebote (cerca del aro),,4.605512694000488,0.0,Augustine Rubit
+179612,shot-179612-3-81,24056,Rebote (cerca del aro),,4.605512694000488,0.0,Killian Tillie
+179612,shot-179612-3-81,59213,Rebote (cerca del aro),,4.605512694000488,0.0,Kendrick Perry
+179612,shot-179612-3-83,59144,Ayuda debil,1.0,-5.844284231054019,,Jean Claudio Montero
+179612,shot-179612-3-83,59144,Last,,-5.844284231054019,,Jean Claudio Montero
+179612,shot-179612-3-83,59141,Rebote (cerca del aro),,-5.844284231054019,,Jaime Pradilla
+179612,shot-179612-3-83,59144,Rebote (cerca del aro),,-5.844284231054019,,Jean Claudio Montero
+179612,shot-179612-3-87,24598,Ayuda fuerte,0.0,10.173551261493046,0.0,Braxton Key
+179612,shot-179612-3-87,59140,Last,,10.173551261493046,0.0,Josep Puerto
+179612,shot-179612-3-91,22729,Ayuda fuerte,0.0,-9.669975876348879,1.0,Chris Duarte
+179612,shot-179612-3-91,22729,Rebote (cerca del aro),,-9.669975876348879,1.0,Chris Duarte
+179612,shot-179612-3-93,446,Ayuda debil,0.0,2.3895392436400584,,Kameron Taylor
+179612,shot-179612-3-93,15487,Ayuda fuerte,0.0,2.3895392436400584,,Omari Moore
+179612,shot-179612-3-93,446,Rebote (cerca del aro),,2.3895392436400584,,Kameron Taylor
+179612,shot-179612-3-93,22740,Rebote (cerca del aro),,2.3895392436400584,,Nathan Reuvers
+179612,shot-179612-3-96,446,Ayuda debil,0.0,8.717893566370307,,Kameron Taylor
+179612,shot-179612-3-96,446,Rebote (cerca del aro),,8.717893566370307,,Kameron Taylor
+179612,shot-179612-3-96,15487,Rebote (cerca del aro),,8.717893566370307,,Omari Moore
+179612,shot-179612-3-96,22740,Rebote (cerca del aro),,8.717893566370307,,Nathan Reuvers
+179612,shot-179612-3-97,59127,Rebote (cerca del aro),,8.870528574341524,0.0,Aleksander Balcerowski
+179612,shot-179612-3-100,446,Ayuda fuerte,0.0,0.05805031511803804,,Kameron Taylor
+179612,shot-179612-3-100,24598,Last,,0.05805031511803804,,Braxton Key
+179612,shot-179612-3-100,24598,Rebote (cerca del aro),,0.05805031511803804,,Braxton Key
+179612,shot-179612-3-101,15452,Ayuda debil,1.0,-2.0788341726724013,,Chase Audige
+179612,shot-179612-3-101,15452,Rebote (cerca del aro),,-2.0788341726724013,,Chase Audige
+179612,shot-179612-3-101,35326,Rebote (cerca del aro),,-2.0788341726724013,,James Webb
+179612,shot-179612-3-101,59123,Rebote (cerca del aro),,-2.0788341726724013,,Alberto Diaz
+179612,shot-179612-4-108,15487,Ayuda fuerte,0.0,0.6969509870579138,1.0,Omari Moore
+179612,shot-179612-4-108,59141,Ayuda fuerte,0.0,0.6969509870579138,1.0,Jaime Pradilla
+179612,shot-179612-4-108,59144,Ayuda fuerte,0.0,0.6969509870579138,1.0,Jean Claudio Montero
+179612,shot-179612-4-108,59141,Rebote (cerca del aro),,0.6969509870579138,1.0,Jaime Pradilla
+179612,shot-179612-4-109,59237,Rebote (cerca del aro),,-23.98724411072675,0.0,Nihad Dedovic
+179612,shot-179612-4-109,59127,Rebote (cerca del aro),,-23.98724411072675,0.0,Aleksander Balcerowski
+179612,shot-179612-4-109,24056,Rebote (cerca del aro),,-23.98724411072675,0.0,Killian Tillie
+179612,shot-179612-4-114,59144,Ayuda debil,0.0,3.3675946831866526,,Jean Claudio Montero
+179612,shot-179612-4-117,22740,Rebote (cerca del aro),,8.689439474097753,0.0,Nathan Reuvers
+179612,shot-179612-4-123,59143,Ayuda debil,1.0,-22.092154754185778,,Neal Sako
+179612,shot-179612-4-123,59143,Last,,-22.092154754185778,,Neal Sako
+179612,shot-179612-4-123,59143,Rebote (cerca del aro),,-22.092154754185778,,Neal Sako
+179612,shot-179612-4-123,59141,Rebote (cerca del aro),,-22.092154754185778,,Jaime Pradilla
+179612,shot-179612-4-128,446,Ayuda debil,0.0,15.139677303028492,,Kameron Taylor
+179612,shot-179612-4-128,59143,Ayuda fuerte,0.0,15.139677303028492,,Neal Sako
+179612,shot-179612-4-128,446,Last,,15.139677303028492,,Kameron Taylor
+179612,shot-179612-4-128,446,Rebote (cerca del aro),,15.139677303028492,,Kameron Taylor
+179612,shot-179612-4-128,59141,Rebote (cerca del aro),,15.139677303028492,,Jaime Pradilla
+179612,shot-179612-4-130,59143,Rebote (cerca del aro),,7.236058584837977,1.0,Neal Sako
+179612,shot-179612-4-132,15452,Ayuda debil,0.0,2.345746482776441,0.0,Chase Audige
+179612,shot-179612-4-132,15452,Last,,2.345746482776441,0.0,Chase Audige
+179612,shot-179612-4-132,15452,Rebote (cerca del aro),,2.345746482776441,0.0,Chase Audige
+179612,shot-179612-4-132,59213,Rebote (cerca del aro),,2.345746482776441,0.0,Kendrick Perry
+179612,shot-179612-4-135,22740,Last,,5.077546819646031,1.0,Nathan Reuvers
+179612,shot-179612-4-135,446,Rebote (cerca del aro),,5.077546819646031,1.0,Kameron Taylor
+179612,shot-179612-4-135,22740,Rebote (cerca del aro),,5.077546819646031,1.0,Nathan Reuvers
+179612,shot-179612-4-138,22729,Ayuda fuerte,0.0,1.502938530832978,,Chris Duarte
+179612,shot-179612-4-138,24056,Ayuda fuerte,0.0,1.502938530832978,,Killian Tillie
+179612,shot-179612-4-138,59127,Rebote (cerca del aro),,1.502938530832978,,Aleksander Balcerowski
+179612,shot-179612-4-138,24056,Rebote (cerca del aro),,1.502938530832978,,Killian Tillie
+179612,shot-179612-4-144,22740,Ayuda fuerte,1.0,-7.7501072041062145,1.0,Nathan Reuvers
+179612,shot-179612-4-144,446,Rebote (cerca del aro),,-7.7501072041062145,1.0,Kameron Taylor
+179612,shot-179612-4-144,22740,Rebote (cerca del aro),,-7.7501072041062145,1.0,Nathan Reuvers
+179612,shot-179612-4-144,59141,Rebote (cerca del aro),,-7.7501072041062145,1.0,Jaime Pradilla
+179612,shot-179612-4-144,59144,Rebote (cerca del aro),,-7.7501072041062145,1.0,Jean Claudio Montero
+184439,shot-184439-1-0,59114,Ayuda fuerte,1.0,13.65852250434839,,Tim Abromaitis
+184439,shot-184439-1-0,59114,Rebote (cerca del aro),,13.65852250434839,,Tim Abromaitis
+184439,shot-184439-1-7,59114,Ayuda debil,0.0,-32.52534899030314,,Tim Abromaitis
+184439,shot-184439-1-7,59114,Rebote (cerca del aro),,-32.52534899030314,,Tim Abromaitis
+184439,shot-184439-1-7,59119,Rebote (cerca del aro),,-32.52534899030314,,Francisco Guerra
+184439,shot-184439-1-9,34854,Ayuda fuerte,0.0,8.016091727993782,,Patty Mills
+184439,shot-184439-1-14,59119,Rebote (cerca del aro),,3.596655955258967,1.0,Francisco Guerra
+184439,shot-184439-1-16,59215,Ayuda fuerte,0.0,-16.31631324778987,,Alberto Abalde
+184439,shot-184439-1-16,34982,Ayuda fuerte,0.0,-16.31631324778987,,Facundo Campazzo
+184439,shot-184439-1-16,28010,Ayuda debil,0.0,-16.31631324778987,,Chuma Okeke
+184439,shot-184439-1-16,28010,Rebote (cerca del aro),,-16.31631324778987,,Chuma Okeke
+184439,shot-184439-1-19,59118,Rebote (cerca del aro),,21.124032716703894,,Giorgi Shermadini
+184439,shot-184439-1-19,59114,Rebote (cerca del aro),,21.124032716703894,,Tim Abromaitis
+184439,shot-184439-1-19,59120,Rebote (cerca del aro),,21.124032716703894,,Bruno Fitipaldo
+184439,shot-184439-1-20,34919,Ayuda debil,0.0,-10.619006428912144,,Theo Maledon
+184439,shot-184439-1-20,36019,Rebote (cerca del aro),,-10.619006428912144,,Walter Tavares
+184439,shot-184439-1-23,59116,Ayuda fuerte,0.0,-22.312072972937244,1.0,Jaime Fernandez Bernabe
+184439,shot-184439-1-23,59120,Ayuda debil,0.0,-22.312072972937244,1.0,Bruno Fitipaldo
+184439,shot-184439-1-23,59118,Rebote (cerca del aro),,-22.312072972937244,1.0,Giorgi Shermadini
+184439,shot-184439-1-23,59113,Rebote (cerca del aro),,-22.312072972937244,1.0,Aaron Doornekamp
+184439,shot-184439-1-23,59120,Rebote (cerca del aro),,-22.312072972937244,1.0,Bruno Fitipaldo
+184439,shot-184439-1-27,59115,Ayuda fuerte,0.0,34.00691541910568,,Thomas Scrubb
+184439,shot-184439-1-27,59116,Ayuda fuerte,0.0,34.00691541910568,,Jaime Fernandez Bernabe
+184439,shot-184439-1-27,59122,Ayuda debil,0.0,34.00691541910568,,Marcelinho Huertas
+184439,shot-184439-1-27,59115,Rebote (cerca del aro),,34.00691541910568,,Thomas Scrubb
+184439,shot-184439-1-27,59118,Rebote (cerca del aro),,34.00691541910568,,Giorgi Shermadini
+184439,shot-184439-1-27,59113,Rebote (cerca del aro),,34.00691541910568,,Aaron Doornekamp
+184439,shot-184439-1-28,34919,Rebote (cerca del aro),,11.056136732304154,,Theo Maledon
+184439,shot-184439-1-29,34919,Ayuda fuerte,1.0,4.243863363717892,0.0,Theo Maledon
+184439,shot-184439-1-29,34838,Rebote (cerca del aro),,4.243863363717892,0.0,Trey Lyles
+184439,shot-184439-1-30,34919,Ayuda fuerte,0.0,11.296619798787809,0.0,Theo Maledon
+184439,shot-184439-1-30,34919,Rebote (cerca del aro),,11.296619798787809,0.0,Theo Maledon
+184439,shot-184439-1-30,25431,Rebote (cerca del aro),,11.296619798787809,0.0,Andres Feliz Sarita
+184439,shot-184439-1-30,34832,Rebote (cerca del aro),,11.296619798787809,0.0,Alex Len
+184439,shot-184439-2-37,34919,Ayuda fuerte,0.0,2.8413913769506536,,Theo Maledon
+184439,shot-184439-2-37,34832,Ayuda debil,0.0,2.8413913769506536,,Alex Len
+184439,shot-184439-2-37,34919,Rebote (cerca del aro),,2.8413913769506536,,Theo Maledon
+184439,shot-184439-2-41,34982,Rebote (cerca del aro),,-2.743328605122656,,Facundo Campazzo
+184439,shot-184439-2-44,35726,Rebote (cerca del aro),,-27.88124045755187,1.0,David Kramer
+184439,shot-184439-2-44,25431,Rebote (cerca del aro),,-27.88124045755187,1.0,Andres Feliz Sarita
+184439,shot-184439-2-44,34832,Rebote (cerca del aro),,-27.88124045755187,1.0,Alex Len
+184439,shot-184439-2-46,25431,Ayuda fuerte,0.0,-3.426895707984386,1.0,Andres Feliz Sarita
+184439,shot-184439-2-46,34982,Ayuda fuerte,0.0,-3.426895707984386,1.0,Facundo Campazzo
+184439,shot-184439-2-46,34838,Last,,-3.426895707984386,1.0,Trey Lyles
+184439,shot-184439-2-46,34838,Rebote (cerca del aro),,-3.426895707984386,1.0,Trey Lyles
+184439,shot-184439-2-52,59118,Last,,5.945238063149887,,Giorgi Shermadini
+184439,shot-184439-2-52,59118,Rebote (cerca del aro),,5.945238063149887,,Giorgi Shermadini
+184439,shot-184439-2-52,59117,Rebote (cerca del aro),,5.945238063149887,,Rokas Giedraitis
+184439,shot-184439-2-52,59121,Rebote (cerca del aro),,5.945238063149887,,Hector Alderete Diaz
+184439,shot-184439-2-53,34838,Ayuda debil,0.0,23.155228721023384,,Trey Lyles
+184439,shot-184439-2-53,25431,Ayuda fuerte,0.0,23.155228721023384,,Andres Feliz Sarita
+184439,shot-184439-2-53,34838,Rebote (cerca del aro),,23.155228721023384,,Trey Lyles
+184439,shot-184439-2-53,35726,Rebote (cerca del aro),,23.155228721023384,,David Kramer
+184439,shot-184439-2-53,25431,Rebote (cerca del aro),,23.155228721023384,,Andres Feliz Sarita
+184439,shot-184439-2-54,59118,Ayuda fuerte,0.0,5.651686890128204,0.0,Giorgi Shermadini
+184439,shot-184439-2-54,59117,Ayuda fuerte,0.0,5.651686890128204,0.0,Rokas Giedraitis
+184439,shot-184439-2-54,34854,Ayuda debil,0.0,5.651686890128204,0.0,Patty Mills
+184439,shot-184439-2-54,59117,Rebote (cerca del aro),,5.651686890128204,0.0,Rokas Giedraitis
+184439,shot-184439-2-63,28010,Ayuda debil,0.0,20.162145688092743,,Chuma Okeke
+184439,shot-184439-2-63,36019,Rebote (cerca del aro),,20.162145688092743,,Walter Tavares
+184439,shot-184439-2-63,59174,Rebote (cerca del aro),,20.162145688092743,,Sergio Llull
+184439,shot-184439-2-63,59215,Rebote (cerca del aro),,20.162145688092743,,Alberto Abalde
+184439,shot-184439-2-63,28010,Rebote (cerca del aro),,20.162145688092743,,Chuma Okeke
+184439,shot-184439-2-64,59113,Rebote (cerca del aro),,24.874665432748586,,Aaron Doornekamp
+184439,shot-184439-2-65,59120,Ayuda debil,0.0,2.5920078873164982,1.0,Bruno Fitipaldo
+184439,shot-184439-2-65,59118,Rebote (cerca del aro),,2.5920078873164982,1.0,Giorgi Shermadini
+184439,shot-184439-2-65,59117,Rebote (cerca del aro),,2.5920078873164982,1.0,Rokas Giedraitis
+184439,shot-184439-2-67,59118,Ayuda fuerte,0.0,-9.948343031533156,0.0,Giorgi Shermadini
+184439,shot-184439-2-68,59174,Ayuda debil,0.0,-5.03613777966045,1.0,Sergio Llull
+184439,shot-184439-2-68,59215,Ayuda fuerte,0.0,-5.03613777966045,1.0,Alberto Abalde
+184439,shot-184439-2-68,34982,Ayuda debil,0.0,-5.03613777966045,1.0,Facundo Campazzo
+184439,shot-184439-2-68,28010,Ayuda fuerte,0.0,-5.03613777966045,1.0,Chuma Okeke
+184439,shot-184439-2-68,36019,Rebote (cerca del aro),,-5.03613777966045,1.0,Walter Tavares
+184439,shot-184439-2-68,59174,Rebote (cerca del aro),,-5.03613777966045,1.0,Sergio Llull
+184439,shot-184439-2-68,34982,Rebote (cerca del aro),,-5.03613777966045,1.0,Facundo Campazzo
+184439,shot-184439-2-69,59117,Rebote (cerca del aro),,2.084552408127152,1.0,Rokas Giedraitis
+184439,shot-184439-3-75,59116,Ayuda debil,0.0,-2.9795550614457937,,Jaime Fernandez Bernabe
+184439,shot-184439-3-75,59113,Rebote (cerca del aro),,-2.9795550614457937,,Aaron Doornekamp
+184439,shot-184439-3-78,36019,Ayuda fuerte,1.0,18.793453513111558,,Walter Tavares
+184439,shot-184439-3-78,59174,Ayuda fuerte,0.0,18.793453513111558,,Sergio Llull
+184439,shot-184439-3-78,59215,Ayuda fuerte,1.0,18.793453513111558,,Alberto Abalde
+184439,shot-184439-3-78,36019,Rebote (cerca del aro),,18.793453513111558,,Walter Tavares
+184439,shot-184439-3-78,59215,Rebote (cerca del aro),,18.793453513111558,,Alberto Abalde
+184439,shot-184439-3-79,59122,Ayuda fuerte,0.0,5.048277006803623,0.0,Marcelinho Huertas
+184439,shot-184439-3-79,59115,Rebote (cerca del aro),,5.048277006803623,0.0,Thomas Scrubb
+184439,shot-184439-3-79,59118,Rebote (cerca del aro),,5.048277006803623,0.0,Giorgi Shermadini
+184439,shot-184439-3-79,59113,Rebote (cerca del aro),,5.048277006803623,0.0,Aaron Doornekamp
+184439,shot-184439-3-81,59174,Ayuda fuerte,0.0,4.356744311176293,,Sergio Llull
+184439,shot-184439-3-81,34982,Ayuda debil,0.0,4.356744311176293,,Facundo Campazzo
+184439,shot-184439-3-81,36019,Rebote (cerca del aro),,4.356744311176293,,Walter Tavares
+184439,shot-184439-3-81,59174,Rebote (cerca del aro),,4.356744311176293,,Sergio Llull
+184439,shot-184439-3-85,34838,Ayuda fuerte,0.0,-11.838432476476143,,Trey Lyles
+184439,shot-184439-3-85,36019,Ayuda debil,1.0,-11.838432476476143,,Walter Tavares
+184439,shot-184439-3-85,59174,Ayuda debil,0.0,-11.838432476476143,,Sergio Llull
+184439,shot-184439-3-85,34838,Rebote (cerca del aro),,-11.838432476476143,,Trey Lyles
+184439,shot-184439-3-85,36019,Rebote (cerca del aro),,-11.838432476476143,,Walter Tavares
+184439,shot-184439-3-87,59174,Ayuda fuerte,0.0,9.114428367340842,1.0,Sergio Llull
+184439,shot-184439-3-87,59215,Ayuda debil,0.0,9.114428367340842,1.0,Alberto Abalde
+184439,shot-184439-3-87,34982,Rebote (cerca del aro),,9.114428367340842,1.0,Facundo Campazzo
+184439,shot-184439-3-93,36019,Ayuda debil,0.0,11.215654095151997,1.0,Walter Tavares
+184439,shot-184439-3-98,34919,Ayuda fuerte,0.0,-38.792889354445485,,Theo Maledon
+184439,shot-184439-3-98,25431,Ayuda fuerte,0.0,-38.792889354445485,,Andres Feliz Sarita
+184439,shot-184439-3-98,34896,Rebote (cerca del aro),,-38.792889354445485,,Usman Garuba Alari
+184439,shot-184439-3-98,28010,Rebote (cerca del aro),,-38.792889354445485,,Chuma Okeke
+184439,shot-184439-3-100,34896,Ayuda fuerte,0.0,6.277881798597683,,Usman Garuba Alari
+184439,shot-184439-3-100,34896,Rebote (cerca del aro),,6.277881798597683,,Usman Garuba Alari
+184439,shot-184439-3-100,25431,Rebote (cerca del aro),,6.277881798597683,,Andres Feliz Sarita
+184439,shot-184439-3-100,28010,Rebote (cerca del aro),,6.277881798597683,,Chuma Okeke
+184439,shot-184439-3-100,59175,Rebote (cerca del aro),,6.277881798597683,,Gabriele Procida
+184439,shot-184439-3-105,34919,Ayuda debil,0.0,-1.0008023284413952,,Theo Maledon
+184439,shot-184439-3-105,34896,Ayuda fuerte,1.0,-1.0008023284413952,,Usman Garuba Alari
+184439,shot-184439-3-105,28010,Rebote (cerca del aro),,-1.0008023284413952,,Chuma Okeke
+184439,shot-184439-4-107,25431,Ayuda fuerte,0.0,13.229614590008943,1.0,Andres Feliz Sarita
+184439,shot-184439-4-107,34896,Rebote (cerca del aro),,13.229614590008943,1.0,Usman Garuba Alari
+184439,shot-184439-4-107,25431,Rebote (cerca del aro),,13.229614590008943,1.0,Andres Feliz Sarita
+184439,shot-184439-4-107,59175,Rebote (cerca del aro),,13.229614590008943,1.0,Gabriele Procida
+184439,shot-184439-4-110,34919,Ayuda fuerte,0.0,-2.5495820905208575,1.0,Theo Maledon
+184439,shot-184439-4-110,28010,Ayuda debil,0.0,-2.5495820905208575,1.0,Chuma Okeke
+184439,shot-184439-4-110,34919,Rebote (cerca del aro),,-2.5495820905208575,1.0,Theo Maledon
+184439,shot-184439-4-110,28010,Rebote (cerca del aro),,-2.5495820905208575,1.0,Chuma Okeke
+184439,shot-184439-4-111,59118,Rebote (cerca del aro),,13.239563045338905,,Giorgi Shermadini
+184439,shot-184439-4-111,59122,Rebote (cerca del aro),,13.239563045338905,,Marcelinho Huertas
+184439,shot-184439-4-114,59118,Rebote (cerca del aro),,-9.279052896443496,,Giorgi Shermadini
+184439,shot-184439-4-118,34919,Ayuda fuerte,0.0,10.152681268926074,,Theo Maledon
+184439,shot-184439-4-118,28010,Rebote (cerca del aro),,10.152681268926074,,Chuma Okeke
+184439,shot-184439-4-120,34919,Rebote (cerca del aro),,0.40008726015702223,1.0,Theo Maledon
+184439,shot-184439-4-120,28010,Rebote (cerca del aro),,0.40008726015702223,1.0,Chuma Okeke
+184439,shot-184439-4-123,59118,Rebote (cerca del aro),,32.91146277702951,,Giorgi Shermadini
+184439,shot-184439-4-123,59114,Rebote (cerca del aro),,32.91146277702951,,Tim Abromaitis
+184439,shot-184439-4-123,59117,Rebote (cerca del aro),,32.91146277702951,,Rokas Giedraitis
+184439,shot-184439-4-124,34919,Ayuda fuerte,0.0,-10.299524819148587,,Theo Maledon
+184439,shot-184439-4-124,34982,Ayuda fuerte,0.0,-10.299524819148587,,Facundo Campazzo
+184439,shot-184439-4-127,34838,Ayuda debil,0.0,-13.833095030804373,1.0,Trey Lyles
+184439,shot-184439-4-127,34838,Last,,-13.833095030804373,1.0,Trey Lyles
+184439,shot-184439-4-127,34838,Rebote (cerca del aro),,-13.833095030804373,1.0,Trey Lyles
+184439,shot-184439-4-131,59113,Ayuda fuerte,0.0,0.7419633358418167,1.0,Aaron Doornekamp
+184439,shot-184439-4-131,59122,Ayuda fuerte,0.0,0.7419633358418167,1.0,Marcelinho Huertas
+184439,shot-184439-4-131,59118,Rebote (cerca del aro),,0.7419633358418167,1.0,Giorgi Shermadini
+184439,shot-184439-4-131,59113,Rebote (cerca del aro),,0.7419633358418167,1.0,Aaron Doornekamp
+184439,shot-184439-4-131,59122,Rebote (cerca del aro),,0.7419633358418167,1.0,Marcelinho Huertas
+184439,shot-184439-4-133,34919,Ayuda fuerte,0.0,-4.845805566100175,1.0,Theo Maledon
+184439,shot-184439-4-133,25431,Ayuda debil,0.0,-4.845805566100175,1.0,Andres Feliz Sarita
+184439,shot-184439-4-133,34982,Ayuda debil,0.0,-4.845805566100175,1.0,Facundo Campazzo
+184439,shot-184439-4-133,36019,Rebote (cerca del aro),,-4.845805566100175,1.0,Walter Tavares
+184439,shot-184439-4-133,34982,Rebote (cerca del aro),,-4.845805566100175,1.0,Facundo Campazzo
+188630,shot-188630-1-4,59164,Ayuda debil,1.0,8.848145554807644,1.0,Joel Parra Lopez
+188630,shot-188630-1-4,59163,Rebote (cerca del aro),,8.848145554807644,1.0,Kevin Punter
+188630,shot-188630-1-5,59157,Rebote (cerca del aro),,-2.3797077142600074,1.0,Mike Tobey
+188630,shot-188630-1-5,32336,Rebote (cerca del aro),,-2.3797077142600074,1.0,Kassius Robertson
+188630,shot-188630-1-8,59157,Rebote (cerca del aro),,12.79243677603884,0.0,Mike Tobey
+188630,shot-188630-1-11,59164,Rebote (cerca del aro),,0.49968223918197907,,Joel Parra Lopez
+188630,shot-188630-1-13,59165,Ayuda fuerte,0.0,-4.804702363931362,,Youssoupha Fall
+188630,shot-188630-1-13,59161,Ayuda fuerte,0.0,-4.804702363931362,,Juan Ignacio Marcos
+188630,shot-188630-1-13,59165,Rebote (cerca del aro),,-4.804702363931362,,Youssoupha Fall
+188630,shot-188630-1-13,59160,Rebote (cerca del aro),,-4.804702363931362,,Tornike Shengelia
+188630,shot-188630-1-14,59157,Last,,4.715847661044407,1.0,Mike Tobey
+188630,shot-188630-1-14,59157,Rebote (cerca del aro),,4.715847661044407,1.0,Mike Tobey
+188630,shot-188630-1-14,35402,Rebote (cerca del aro),,4.715847661044407,1.0,Nico Brussino
+188630,shot-188630-1-26,59290,Ayuda fuerte,0.0,7.6628405750459905,1.0,Juan Nunez Garcia
+188630,shot-188630-1-26,15680,Ayuda debil,0.0,7.6628405750459905,1.0,Miles Norris
+188630,shot-188630-1-26,59162,Ayuda fuerte,0.0,7.6628405750459905,1.0,Dario Brizuela
+188630,shot-188630-1-26,34962,Rebote (cerca del aro),,7.6628405750459905,1.0,Willy Hernangomez
+188630,shot-188630-1-26,15680,Rebote (cerca del aro),,7.6628405750459905,1.0,Miles Norris
+188630,shot-188630-1-26,59162,Rebote (cerca del aro),,7.6628405750459905,1.0,Dario Brizuela
+188630,shot-188630-1-28,59290,Ayuda fuerte,0.0,-1.6769379491331051,,Juan Nunez Garcia
+188630,shot-188630-1-28,18522,Ayuda debil,0.0,-1.6769379491331051,,Myles Cale
+188630,shot-188630-1-28,59290,Rebote (cerca del aro),,-1.6769379491331051,,Juan Nunez Garcia
+188630,shot-188630-1-28,18522,Rebote (cerca del aro),,-1.6769379491331051,,Myles Cale
+188630,shot-188630-1-28,15680,Rebote (cerca del aro),,-1.6769379491331051,,Miles Norris
+188630,shot-188630-2-35,59295,Ayuda fuerte,0.0,9.655129613330054,1.0,Carlos Alocen
+188630,shot-188630-2-35,15347,Ayuda debil,0.0,9.655129613330054,1.0,Isaiah Wong
+188630,shot-188630-2-35,15347,Last,,9.655129613330054,1.0,Isaiah Wong
+188630,shot-188630-2-35,59156,Rebote (cerca del aro),,9.655129613330054,1.0,Pierre Pelos
+188630,shot-188630-2-35,15347,Rebote (cerca del aro),,9.655129613330054,1.0,Isaiah Wong
+188630,shot-188630-2-37,59295,Ayuda fuerte,0.0,-2.6305400694128878,1.0,Carlos Alocen
+188630,shot-188630-2-37,59295,Rebote (cerca del aro),,-2.6305400694128878,1.0,Carlos Alocen
+188630,shot-188630-2-37,59156,Rebote (cerca del aro),,-2.6305400694128878,1.0,Pierre Pelos
+188630,shot-188630-2-39,59295,Rebote (cerca del aro),,-26.345132795567693,,Carlos Alocen
+188630,shot-188630-2-39,59156,Rebote (cerca del aro),,-26.345132795567693,,Pierre Pelos
+188630,shot-188630-2-39,31539,Rebote (cerca del aro),,-26.345132795567693,,Chimezie Metu
+188630,shot-188630-2-41,59156,Ayuda debil,1.0,-4.913670334702402,,Pierre Pelos
+188630,shot-188630-2-41,59156,Rebote (cerca del aro),,-4.913670334702402,,Pierre Pelos
+188630,shot-188630-2-41,31539,Rebote (cerca del aro),,-4.913670334702402,,Chimezie Metu
+188630,shot-188630-2-42,59290,Ayuda fuerte,0.0,8.627237420178503,1.0,Juan Nunez Garcia
+188630,shot-188630-2-42,34962,Rebote (cerca del aro),,8.627237420178503,1.0,Willy Hernangomez
+188630,shot-188630-2-45,59156,Rebote (cerca del aro),,-1.540188904608776,,Pierre Pelos
+188630,shot-188630-2-45,61550,Rebote (cerca del aro),,-1.540188904608776,,Brandon Jefferson
+188630,shot-188630-2-46,15347,Ayuda debil,0.0,33.075858067611165,,Isaiah Wong
+188630,shot-188630-2-46,15347,Rebote (cerca del aro),,33.075858067611165,,Isaiah Wong
+188630,shot-188630-2-46,35402,Rebote (cerca del aro),,33.075858067611165,,Nico Brussino
+188630,shot-188630-2-54,59161,Ayuda fuerte,0.0,-8.550385761000612,1.0,Juan Ignacio Marcos
+188630,shot-188630-2-54,59165,Rebote (cerca del aro),,-8.550385761000612,1.0,Youssoupha Fall
+188630,shot-188630-2-57,61550,Ayuda debil,0.0,-0.620538875199955,1.0,Brandon Jefferson
+188630,shot-188630-2-57,32336,Last,,-0.620538875199955,1.0,Kassius Robertson
+188630,shot-188630-2-57,32336,Rebote (cerca del aro),,-0.620538875199955,1.0,Kassius Robertson
+188630,shot-188630-2-58,15347,Ayuda debil,0.0,-4.307656970858247,,Isaiah Wong
+188630,shot-188630-2-58,59157,Rebote (cerca del aro),,-4.307656970858247,,Mike Tobey
+188630,shot-188630-2-58,15347,Rebote (cerca del aro),,-4.307656970858247,,Isaiah Wong
+188630,shot-188630-2-58,61550,Rebote (cerca del aro),,-4.307656970858247,,Brandon Jefferson
+188630,shot-188630-2-59,59165,Rebote (cerca del aro),,4.85979654044182,0.0,Youssoupha Fall
+188630,shot-188630-2-59,59160,Rebote (cerca del aro),,4.85979654044182,0.0,Tornike Shengelia
+188630,shot-188630-2-59,18522,Rebote (cerca del aro),,4.85979654044182,0.0,Myles Cale
+188630,shot-188630-2-60,59163,Ayuda debil,0.0,-20.892258576227405,1.0,Kevin Punter
+188630,shot-188630-2-60,59163,Last,,-20.892258576227405,1.0,Kevin Punter
+188630,shot-188630-2-60,59163,Rebote (cerca del aro),,-20.892258576227405,1.0,Kevin Punter
+188630,shot-188630-2-60,59165,Rebote (cerca del aro),,-20.892258576227405,1.0,Youssoupha Fall
+188630,shot-188630-2-62,59163,Ayuda fuerte,1.0,-20.8307246359958,0.0,Kevin Punter
+188630,shot-188630-2-62,59161,Ayuda fuerte,1.0,-20.8307246359958,0.0,Juan Ignacio Marcos
+188630,shot-188630-2-62,59163,Rebote (cerca del aro),,-20.8307246359958,0.0,Kevin Punter
+188630,shot-188630-2-62,59161,Rebote (cerca del aro),,-20.8307246359958,0.0,Juan Ignacio Marcos
+188630,shot-188630-2-62,59160,Rebote (cerca del aro),,-20.8307246359958,0.0,Tornike Shengelia
+188630,shot-188630-2-62,59162,Rebote (cerca del aro),,-20.8307246359958,0.0,Dario Brizuela
+188630,shot-188630-3-67,31539,Rebote (cerca del aro),,-7.17738362369942,1.0,Chimezie Metu
+188630,shot-188630-3-69,15347,Ayuda debil,0.0,3.2429586666045935,1.0,Isaiah Wong
+188630,shot-188630-3-70,59163,Ayuda debil,0.0,8.277109572425871,0.0,Kevin Punter
+188630,shot-188630-3-70,59161,Ayuda debil,0.0,8.277109572425871,0.0,Juan Ignacio Marcos
+188630,shot-188630-3-70,34962,Rebote (cerca del aro),,8.277109572425871,0.0,Willy Hernangomez
+188630,shot-188630-3-77,59160,Ayuda fuerte,0.0,0.08524073796856513,1.0,Tornike Shengelia
+188630,shot-188630-3-77,34962,Last,,0.08524073796856513,1.0,Willy Hernangomez
+188630,shot-188630-3-77,59163,Rebote (cerca del aro),,0.08524073796856513,1.0,Kevin Punter
+188630,shot-188630-3-77,34962,Rebote (cerca del aro),,0.08524073796856513,1.0,Willy Hernangomez
+188630,shot-188630-3-77,59161,Rebote (cerca del aro),,0.08524073796856513,1.0,Juan Ignacio Marcos
+188630,shot-188630-3-79,61550,Ayuda fuerte,1.0,-21.545321984218468,,Brandon Jefferson
+188630,shot-188630-3-79,59156,Rebote (cerca del aro),,-21.545321984218468,,Pierre Pelos
+188630,shot-188630-3-79,61550,Rebote (cerca del aro),,-21.545321984218468,,Brandon Jefferson
+188630,shot-188630-3-80,59161,Ayuda fuerte,0.0,-0.3805634368096662,1.0,Juan Ignacio Marcos
+188630,shot-188630-3-80,18522,Rebote (cerca del aro),,-0.3805634368096662,1.0,Myles Cale
+188630,shot-188630-3-82,59163,Ayuda debil,0.0,0.13311335602153562,0.0,Kevin Punter
+188630,shot-188630-3-82,34962,Ayuda fuerte,0.0,0.13311335602153562,0.0,Willy Hernangomez
+188630,shot-188630-3-82,59161,Rebote (cerca del aro),,0.13311335602153562,0.0,Juan Ignacio Marcos
+188630,shot-188630-3-82,18522,Rebote (cerca del aro),,0.13311335602153562,0.0,Myles Cale
+188630,shot-188630-3-84,59295,Ayuda debil,1.0,26.621289974202426,,Carlos Alocen
+188630,shot-188630-3-84,59295,Rebote (cerca del aro),,26.621289974202426,,Carlos Alocen
+188630,shot-188630-3-84,59157,Rebote (cerca del aro),,26.621289974202426,,Mike Tobey
+188630,shot-188630-3-85,59161,Ayuda fuerte,0.0,-0.786830751176737,,Juan Ignacio Marcos
+188630,shot-188630-3-85,59165,Rebote (cerca del aro),,-0.786830751176737,,Youssoupha Fall
+188630,shot-188630-3-85,59160,Rebote (cerca del aro),,-0.786830751176737,,Tornike Shengelia
+188630,shot-188630-3-85,59164,Rebote (cerca del aro),,-0.786830751176737,,Joel Parra Lopez
+188630,shot-188630-3-87,32336,Ayuda debil,0.0,3.528953508549641,0.0,Kassius Robertson
+188630,shot-188630-3-87,59157,Rebote (cerca del aro),,3.528953508549641,0.0,Mike Tobey
+188630,shot-188630-3-88,59156,Ayuda debil,0.0,-8.655452930553793,0.0,Pierre Pelos
+188630,shot-188630-3-88,59157,Ayuda debil,0.0,-8.655452930553793,0.0,Mike Tobey
+188630,shot-188630-3-88,35402,Ayuda fuerte,0.0,-8.655452930553793,0.0,Nico Brussino
+188630,shot-188630-3-88,59156,Rebote (cerca del aro),,-8.655452930553793,0.0,Pierre Pelos
+188630,shot-188630-3-88,59157,Rebote (cerca del aro),,-8.655452930553793,0.0,Mike Tobey
+188630,shot-188630-3-88,32336,Rebote (cerca del aro),,-8.655452930553793,0.0,Kassius Robertson
+188630,shot-188630-3-91,59165,Rebote (cerca del aro),,-1.004130484446918,1.0,Youssoupha Fall
+188630,shot-188630-3-93,59162,Ayuda debil,0.0,20.125627036861076,,Dario Brizuela
+188630,shot-188630-3-93,59165,Rebote (cerca del aro),,20.125627036861076,,Youssoupha Fall
+188630,shot-188630-3-93,59164,Rebote (cerca del aro),,20.125627036861076,,Joel Parra Lopez
+188630,shot-188630-3-93,59162,Rebote (cerca del aro),,20.125627036861076,,Dario Brizuela
+188630,shot-188630-3-95,59290,Rebote (cerca del aro),,0.1214766540760337,1.0,Juan Nunez Garcia
+188630,shot-188630-3-95,59165,Rebote (cerca del aro),,0.1214766540760337,1.0,Youssoupha Fall
+188630,shot-188630-4-101,32336,Rebote (cerca del aro),,8.844273584730189,,Kassius Robertson
+188630,shot-188630-4-105,59295,Ayuda debil,0.0,9.389121038822019,,Carlos Alocen
+188630,shot-188630-4-105,32336,Ayuda fuerte,0.0,9.389121038822019,,Kassius Robertson
+188630,shot-188630-4-105,59295,Rebote (cerca del aro),,9.389121038822019,,Carlos Alocen
+188630,shot-188630-4-105,59157,Rebote (cerca del aro),,9.389121038822019,,Mike Tobey
+188630,shot-188630-4-105,32336,Rebote (cerca del aro),,9.389121038822019,,Kassius Robertson
+188630,shot-188630-4-105,35402,Rebote (cerca del aro),,9.389121038822019,,Nico Brussino
+188630,shot-188630-4-106,59290,Ayuda fuerte,0.0,-2.482236763837683,,Juan Nunez Garcia
+188630,shot-188630-4-106,59164,Ayuda debil,0.0,-2.482236763837683,,Joel Parra Lopez
+188630,shot-188630-4-106,59162,Ayuda fuerte,0.0,-2.482236763837683,,Dario Brizuela
+188630,shot-188630-4-106,59290,Rebote (cerca del aro),,-2.482236763837683,,Juan Nunez Garcia
+188630,shot-188630-4-106,59165,Rebote (cerca del aro),,-2.482236763837683,,Youssoupha Fall
+188630,shot-188630-4-106,59164,Rebote (cerca del aro),,-2.482236763837683,,Joel Parra Lopez
+188630,shot-188630-4-106,59162,Rebote (cerca del aro),,-2.482236763837683,,Dario Brizuela
+188630,shot-188630-4-111,59290,Ayuda fuerte,0.0,-14.42669678277224,1.0,Juan Nunez Garcia
+188630,shot-188630-4-111,59165,Last,,-14.42669678277224,1.0,Youssoupha Fall
+188630,shot-188630-4-111,59165,Rebote (cerca del aro),,-14.42669678277224,1.0,Youssoupha Fall
+188630,shot-188630-4-111,59164,Rebote (cerca del aro),,-14.42669678277224,1.0,Joel Parra Lopez
+188630,shot-188630-4-115,59164,Ayuda fuerte,0.0,-13.602590829861839,,Joel Parra Lopez
+188630,shot-188630-4-115,15680,Ayuda fuerte,0.0,-13.602590829861839,,Miles Norris
+188630,shot-188630-4-115,59162,Ayuda debil,0.0,-13.602590829861839,,Dario Brizuela
+188630,shot-188630-4-115,59290,Rebote (cerca del aro),,-13.602590829861839,,Juan Nunez Garcia
+188630,shot-188630-4-115,59165,Rebote (cerca del aro),,-13.602590829861839,,Youssoupha Fall
+188630,shot-188630-4-115,59164,Rebote (cerca del aro),,-13.602590829861839,,Joel Parra Lopez
+188630,shot-188630-4-115,59162,Rebote (cerca del aro),,-13.602590829861839,,Dario Brizuela
+188630,shot-188630-4-116,59295,Ayuda debil,0.0,-5.9545393937987185,,Carlos Alocen
+188630,shot-188630-4-116,25182,Ayuda debil,0.0,-5.9545393937987185,,Eric Vila
+188630,shot-188630-4-116,59156,Rebote (cerca del aro),,-5.9545393937987185,,Pierre Pelos
+188630,shot-188630-4-116,59158,Rebote (cerca del aro),,-5.9545393937987185,,Ziga Samar
+188630,shot-188630-4-118,59156,Ayuda debil,1.0,13.575386455961507,,Pierre Pelos
+188630,shot-188630-4-118,59156,Last,,13.575386455961507,,Pierre Pelos
+188630,shot-188630-4-118,59156,Rebote (cerca del aro),,13.575386455961507,,Pierre Pelos
+188630,shot-188630-4-118,61550,Rebote (cerca del aro),,13.575386455961507,,Brandon Jefferson
+188630,shot-188630-4-119,59246,Ayuda fuerte,0.0,0.2110261132442517,1.0,Daniel Gonzalez
+188630,shot-188630-4-119,15680,Ayuda debil,0.0,0.2110261132442517,1.0,Miles Norris
+188630,shot-188630-4-119,59165,Rebote (cerca del aro),,0.2110261132442517,1.0,Youssoupha Fall
+188630,shot-188630-4-119,59162,Rebote (cerca del aro),,0.2110261132442517,1.0,Dario Brizuela
+188630,shot-188630-4-120,59165,Ayuda fuerte,0.0,-3.6196080858261865,1.0,Youssoupha Fall
+188630,shot-188630-4-120,59165,Rebote (cerca del aro),,-3.6196080858261865,1.0,Youssoupha Fall
+188630,shot-188630-4-120,59164,Rebote (cerca del aro),,-3.6196080858261865,1.0,Joel Parra Lopez
+188630,shot-188630-4-120,15680,Rebote (cerca del aro),,-3.6196080858261865,1.0,Miles Norris
+188630,shot-188630-4-121,94471,Rebote (cerca del aro),,4.357697559103215,1.0,Mervedi Kasekelayi Miteo
+188630,shot-188630-4-122,59246,Ayuda fuerte,0.0,-13.17386566868867,0.0,Daniel Gonzalez
+188630,shot-188630-4-122,59290,Rebote (cerca del aro),,-13.17386566868867,0.0,Juan Nunez Garcia
+188630,shot-188630-4-122,59164,Rebote (cerca del aro),,-13.17386566868867,0.0,Joel Parra Lopez
+188630,shot-188630-4-124,59295,Rebote (cerca del aro),,-0.27580504846065423,,Carlos Alocen
+188630,shot-188630-4-124,94471,Rebote (cerca del aro),,-0.27580504846065423,,Mervedi Kasekelayi Miteo
+188630,shot-188630-4-124,25182,Rebote (cerca del aro),,-0.27580504846065423,,Eric Vila
+188630,shot-188630-4-127,59290,Rebote (cerca del aro),,-11.108923635687376,,Juan Nunez Garcia
+188630,shot-188630-4-127,59229,Rebote (cerca del aro),,-11.108923635687376,,Sayon Keita
+188630,shot-188630-4-127,59246,Rebote (cerca del aro),,-11.108923635687376,,Daniel Gonzalez
+188630,shot-188630-4-129,61550,Rebote (cerca del aro),,23.888415744819383,,Brandon Jefferson
+188630,shot-188630-4-132,59290,Rebote (cerca del aro),,-3.4736711407737886,,Juan Nunez Garcia
+188630,shot-188630-4-132,59229,Rebote (cerca del aro),,-3.4736711407737886,,Sayon Keita
+188630,shot-188630-4-132,59164,Rebote (cerca del aro),,-3.4736711407737886,,Joel Parra Lopez
+188630,shot-188630-4-132,59246,Rebote (cerca del aro),,-3.4736711407737886,,Daniel Gonzalez

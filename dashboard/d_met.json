@@ -1,0 +1,1 @@
+{"title": "Métricas defensivas por jugador", "description": "Defensas totales, volumen sobre el equipo, tiros defendidos, puntos vs esperado y calidad permitida por tiro.", "source": {"kind": "file", "url": "/_blob/299de2388405b701aa3917cbb6cfc035", "name": "metricas_defensa_jugador.csv", "format": "csv"}, "fixed": true, "updated": {"at": "2026-12-14T00:00:00Z", "by": "Claude"}}

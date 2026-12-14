@@ -1,0 +1,5 @@
+definicion,descripcion,n,pct_lado1,media_lado1,media_lado0,MW_p,coef_ctrl_dist,p_cluster,IC_partidos,rho
+D1,Base vs ayuda más cercana al base,308,66.6,0.284,1.142,0.4447,-0.613,0.742,"(np.float64(-4.011), np.float64(2.746))",-0.044
+D2,Línea central y=0,312,48.4,0.229,0.839,0.6062,-0.329,0.8601,"(np.float64(-4.321), np.float64(2.72))",-0.029
+D3,Ayuda más cercana al receptor (en el tiro),308,33.4,-0.947,1.334,0.0673,-1.78,0.2289,"(np.float64(-4.436), np.float64(0.893))",-0.104
+D4,Defensor del bloqueador,308,62.3,0.833,0.137,0.4824,0.693,0.5802,"(np.float64(-1.361), np.float64(3.412))",0.04
