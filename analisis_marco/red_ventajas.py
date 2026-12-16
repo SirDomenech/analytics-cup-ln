@@ -161,7 +161,13 @@ def main(ev_dir, csv, out, poa_csv=None):
     poa_rol = sorted(({'rol': k, 'v': round(100 * v / len(d), 1)} for k, v in poa_rol.items()), key=lambda z: -z['v'])
     datos = dict(nodos=nodos, poa_rol=poa_rol, poa_tipo=poa_tipo, enlaces=enlaces, barras=barras, n=len(d),
                  roles=[r for r in ROL.values() if any(x['rol'] == r for x in nodos)],
-                 media_ventajas=round(float(d.n_ventajas.mean()), 2), media_puntos=round(float(d.puntos.mean()), 2))
+                 media_ventajas=round(float(d.n_ventajas.mean()), 2), media_puntos=round(float(d.puntos.mean()), 2),
+                 kpi=dict(f1=round(100 * float(d.f1_exito.mean())), f2=round(100 * float(d.f2_exito.dropna().mean())),
+                          n_f2=int(d.f2_exito.notna().sum()), fracaso=round(100 * float(d.fracaso_accion.mean())),
+                          n_fracaso=int(d.fracaso_accion.sum()),
+                          pendiente=round(float(np.polyfit(d.n_ventajas, d.puntos, 1)[0]), 2),
+                          top=poa_tipo[0] if poa_tipo else None,
+                          frecuente=max((x for x in poa_tipo if x['lo'] > 0), key=lambda x: x['n'], default=None)))
     with open(out, 'w', encoding='utf-8') as f:
         f.write(PLANTILLA.replace('/*DATOS*/null', json.dumps(datos, ensure_ascii=False)))
     print(f'{out}: {len(nodos)} nodos, {len(enlaces)} aristas, {len(d)} acciones')
@@ -201,6 +207,12 @@ html, body { margin: 0; }
 body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 .viz-root { background: var(--surface-1); color: var(--text-primary); min-height: 100vh;
   padding: 28px 32px 40px; box-sizing: border-box; }
+.eyebrow { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); margin: 0 0 4px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 220px)); gap: 12px; margin: 14px 0 18px; }
+.kpi { background: var(--surface-2); border-radius: 10px; padding: 10px 14px; }
+.kpi .v { font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.kpi .l { font-size: 12.5px; color: var(--text-secondary); margin-top: 4px; line-height: 1.35; }
+.poa .raro { font-style: italic; }
 h1 { font-size: 22px; font-weight: 600; margin: 0 0 6px; }
 h2 { font-size: 16px; font-weight: 600; margin: 28px 0 4px; }
 .sub { color: var(--text-secondary); font-size: 14px; margin: 0 0 14px; max-width: 960px; line-height: 1.45; }
@@ -252,7 +264,9 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 </head>
 <body>
 <div class="viz-root">
-  <h1>Red de ventajas: cómo se encadenan en el bloqueo con show</h1>
+  <p class="eyebrow">Bloqueo directo con show · red de ventajas y PoA</p>
+  <h1>El show se pierde por el pase al bloqueador, y cada ventaja que se encadena se paga</h1>
+  <div class="kpis" id="kpis"></div>
   <p class="sub" id="sub"></p>
   <div class="legend" id="legend" role="group" aria-label="Filtrar por rol"></div>
   <div class="seg" id="tam" role="group" aria-label="Tamaño de los puntos"><span class="m">Tamaño de los puntos:</span>
@@ -260,11 +274,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   <svg id="red" role="img" aria-label="Red de ventajas del ataque por fases"></svg>
 
   <h2>Puntos según las ventajas que encadena el ataque</h2>
-  <p class="sub" style="margin-bottom:0">Puntos por acción según el número de ventajas que gana el ataque en la acción. Cada ventaja más suma unos 0,15 puntos.</p>
+  <p class="sub" style="margin-bottom:0">Puntos por acción según el número de ventajas que gana el ataque en la acción. <span id="pend"></span></p>
   <div class="bars" id="bars"></div>
 
   <h2>PoA: cuántos puntos vale cada ventaja</h2>
-  <p class="sub" style="margin-bottom:0">PoA (points of attack): los puntos que añade a la acción cada ventaja concreta, frente a la misma acción sin ella. Se estima con una regresión sobre todas las ventajas a la vez (ridge, validada dejando un partido fuera). La línea fina es el intervalo del 95 % por remuestreo de partidos; si cruza el cero, el efecto no está claro.</p>
+  <p class="sub" style="margin-bottom:0">PoA (points of attack): los puntos que añade a la acción cada ventaja concreta, frente a la misma acción sin ella. Se estima con una regresión sobre todas las ventajas a la vez (ridge, validada dejando un partido fuera). La línea fina es el intervalo del 95 % por remuestreo de partidos; si cruza el cero, el efecto no está claro. En cursiva, ventajas con menos de 15 casos. Los puntos son esperados (calidad del tiro de SkillCorner), no anotados, para quitar el azar de meter o fallar.</p>
   <div id="poaTipo"></div>
 
   <details>
@@ -418,6 +432,15 @@ D.nodos.filter(n => n.rol).sort((a, b) => a.fase.localeCompare(b.fase) || b.n - 
   const tr = document.createElement('tr');
   tr.innerHTML = `<td>${n.fase === 'F1' ? 'Fase 1' : 'Fase 2'}</td><td>${n.rol}</td><td>${n.nombre}</td><td class="num">${n.n}</td><td class="num">${n.fracaso} %</td><td class="num">${fmt(n.puntos.toFixed(2))}</td><td class="num">${n.poa !== undefined ? fmt((n.poa >= 0 ? '+' : '') + n.poa.toFixed(2)) : '—'}</td><td class="num">${n.poa_total !== undefined ? fmt(n.poa_total.toFixed(1)) : '—'}</td>`;
   tb.appendChild(tr); });
+// ---------- Cifras clave ----------
+{ const K = D.kpi, f = x => fmt((x >= 0 ? '+' : '') + x.toFixed(2));
+  const tiles = [[`${K.f1} %`, 'de los bloqueos: la defensa gana el 2c2 (Fase 1)'],
+    [`${K.f2} %`, `de los ${K.n_f2} con balón fuera: la defensa niega pintura y tiro liberado (Fase 2)`],
+    [`${K.fracaso} %`, `de las acciones (${K.n_fracaso}) acaban con ventaja clara del ataque`]];
+  if (K.frecuente) tiles.push([`${f(K.frecuente.poa)} pts`, `vale cada ${K.frecuente.nombre.toLowerCase()} (${K.frecuente.n} veces): el error caro más frecuente`]);
+  document.getElementById('kpis').innerHTML = tiles.map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  document.getElementById('pend').textContent = `Cada ventaja más suma unos ${fmt(K.pendiente.toFixed(2))} puntos.`; }
+
 // ---------- PoA por ventaja concreta (barras divergentes desde 0, con intervalo) ----------
 { const cont = document.getElementById('poaTipo');
   const LW = 380, VW = 120, PW = 420, FH = 24, top = 22;
@@ -430,12 +453,12 @@ D.nodos.filter(n => n.rol).sort((a, b) => a.fase.localeCompare(b.fase) || b.n - 
     el('line', {x1: X(t), x2: X(t), y1: top - 6, y2: Ht - 6, class: Math.abs(t) < 1e-9 ? 'cero' : 'rej'}, g);
     el('text', {x: X(t), y: top - 10, class: 'eje', 'text-anchor': 'middle'}, g).textContent = fmt((t > 0 ? '+' : '') + t.toFixed(2)); }
   D.poa_tipo.forEach((b, i) => { const y = top + FH * i + FH / 2; const col = `var(${COLOR[b.rol]})`;
-    const lab = el('text', {x: LW - 10, y: y + 4, 'text-anchor': 'end', class: 'lbl2'}, g);
+    const lab = el('text', {x: LW - 10, y: y + 4, 'text-anchor': 'end', class: 'lbl2' + (b.n < 15 ? ' raro' : '')}, g);
     lab.textContent = b.nombre + ' '; const sp = el('tspan', {class: 'm'}, lab); sp.textContent = `· ${CORTO[b.rol]} · ${b.fase}`;
     el('line', {x1: X(b.lo), x2: X(b.hi), y1: y, y2: y, class: 'ic'}, g);
     const x0 = X(0), x1 = X(b.poa);
     el('rect', {x: Math.min(x0, x1), y: y - 6, width: Math.max(2, Math.abs(x1 - x0)), height: 12, rx: 3, style: `fill:${col}`}, g);
-    el('text', {x: LW + PW + 12, y: y + 4, class: 'lbl2'}, g).textContent = `${fmt((b.poa >= 0 ? '+' : '') + b.poa.toFixed(2))} pts · ${b.n} veces`;
+    el('text', {x: LW + PW + 12, y: y + 4, class: 'lbl2'}, g).textContent = `${fmt((b.poa >= 0 ? '+' : '') + b.poa.toFixed(2))} pts · ${b.n} veces${b.n < 15 ? ' (pocos casos)' : ''}`;
     const hit = el('rect', {x: 0, y: y - FH / 2, width: LW + PW + VW, height: FH, fill: 'transparent'}, g);
     hit.addEventListener('mousemove', e => mostrar(e, `<b>${b.nombre}</b><br><span class="m">${b.rol} · ${b.fase}</span><br>${b.n} veces<br><b>PoA: ${fmt((b.poa >= 0 ? '+' : '') + b.poa.toFixed(2))} pts</b><br>IC 95 %: ${fmt(b.lo.toFixed(2))} a ${fmt(b.hi.toFixed(2))}`));
     hit.addEventListener('mouseleave', ocultar); }); }

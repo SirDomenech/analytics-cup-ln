@@ -23,6 +23,18 @@ RADIO_REBOTE = 10.0     # pies: zona de rebote alrededor del aro
 ANTES = 25              # frames (1 s) antes del bloqueo para decidir el lado de la jugada
 RECUP_T = 37            # frames (1,5 s) tras el pase fuera para medir la recuperación
 BIEN_DEFENDIDO = {'plus', 'blocked'}   # contestLevel de SkillCorner que cuenta como tiro bien defendido en la Fase 1
+# Criterio de tiro bien defendido: 'nivel' (plus/blocked), 'nivel_tipo' (además average de 2)
+# o 'valor' (puntos esperados del tiro por debajo de la media de todos los tiros de los 10 partidos)
+CRITERIO_TIRO = os.environ.get('CRITERIO_TIRO', 'nivel')
+XP_MEDIA = None
+
+
+def bien_defendido(sh):
+    if CRITERIO_TIRO == 'valor' and sh.get('shotQuality') is not None:
+        return sh['shotQuality'] / 100 * (3 if sh['three'] else 2) < XP_MEDIA
+    if CRITERIO_TIRO == 'nivel_tipo' and sh.get('contestLevel') == 'average' and not sh['three']:
+        return True
+    return sh.get('contestLevel') in BIEN_DEFENDIDO
 RECUP_D = 6.0           # pies: el defensor del bloqueador debe estar a menos de esto de él
 
 # Eventos que no son una ventaja intermedia sino la concesión del propio desenlace (tiro, toque, tiro liberado).
@@ -209,7 +221,7 @@ def fase1(pick, tl, lado, yH):
             continue
         if tipo == 'pick':
             return dict(f1_exito=1, f1_motivo='A: 2c2 muere (nueva acción)', pase_fuera=None, f1_fin=fr)
-        if tipo == 'shot' and e['shooterId'] in (H, S) and e.get('contestLevel') in BIEN_DEFENDIDO:
+        if tipo == 'shot' and e['shooterId'] in (H, S) and bien_defendido(e):
             # Tiro contestado: la defensa ha cumplido (fuerza un tiro difícil)
             return dict(f1_exito=1, f1_motivo='A: tiro contestado en 2c2', pase_fuera=None, f1_fin=fr)
         if tipo == 'shot' and e['shooterId'] in (H, S):
@@ -224,7 +236,7 @@ def fase1(pick, tl, lado, yH):
             # Pase fuera del 2c2: se evalúa la primera acción del receptor
             R = e['receiverId']
             t, fa, a = primera_accion(tl, e['endFrame'], R)
-            if t == 'shot' and a.get('contestLevel') in BIEN_DEFENDIDO:
+            if t == 'shot' and bien_defendido(a):
                 res = (1, 'B: receptor tira contestado')
             elif t == 'shot':
                 res = (0, 'B: receptor tira')
@@ -526,7 +538,12 @@ def cruce_linea(TR, f0, f_fin, yS0, lado, H):
 
 
 def main(ev_dir, tr_dir, out_dir):
+    global XP_MEDIA
     os.makedirs(out_dir, exist_ok=True)
+    # Puntos esperados medios de todos los tiros de los 10 partidos (referencia del criterio 'valor')
+    xps = [sh['shotQuality'] / 100 * (3 if sh['three'] else 2) for g in GAMES
+           for sh in json.load(open(buscar(ev_dir, f'{g}_dynamic_events*.json')))['shots'] if sh.get('shotQuality') is not None]
+    XP_MEDIA = float(np.mean(xps))
     filas = []
     for g in GAMES:
         n_prev = len(filas)
