@@ -19,7 +19,7 @@ Solo los datos de SkillCorner del concurso: tracking a 25 fps y eventos de 10 pa
 
 **Fases.**
 1. **Fase 1 (2c2):** desde el bloqueo hasta el primer pase fuera del 2c2. La defensa gana si el 2c2 muere, si fuerza un tiro bien defendido o si el receptor del pase fuera no consigue nada en su primera acción.
-2. **Fase 2 (balón fuera):** hasta que muere la ventaja. La defensa gana si no hay toque de pintura ni tiro liberado.
+2. **Fase 2 (balón fuera):** hasta que muere la ventaja. La defensa gana si no hay toque de pintura ni tiro liberado (sin oposición, o un triple con contestación media, que vale lo mismo).
 3. **Fase 3 (tiro):** el rebote. Queda fuera de este análisis.
 
 **Tareas y ventajas.** Cada rol tiene tareas concretas; cuando falla una, el ataque gana una ventaja. Solo cuenta si el ataque la aprovecha. Por ejemplo, que el defensor del bloqueador llegue tarde solo es fallo si el bloqueador recibe solo, el Last tiene que salir a la caída o llega el toque de pintura mientras sigue lejos. El desenlace (tiro, toque, tiro liberado) no cuenta como ventaja: sirve para saber quién lo concede.
@@ -30,36 +30,36 @@ Solo los datos de SkillCorner del concurso: tracking a 25 fps y eventos de 10 pa
 
 ## Resultados
 
-**1. El show aguanta dos de cada tres veces en el 2c2.** La defensa gana la Fase 1 en el 67 % de los bloqueos y la Fase 2 en el 60 %. En total, 266 de 608 acciones (44 %) acaban con ventaja clara del ataque.
+**1. El show aguanta dos de cada tres veces en el 2c2, pero sufre con el balón fuera.** La defensa gana la Fase 1 en el 67 % de los bloqueos y la Fase 2 solo en el 44 %. En total, 281 de 608 acciones (46 %) acaban con ventaja clara del ataque.
 
 **2. El show se pierde por el pase al bloqueador, no por la línea.**
 
 | Ventaja | Rol que falla | Veces | PoA (puntos) [IC 95 %] |
 |---|---|---|---|
 | Su atacante recibe el pase fuera y ataca | Next | 23 | **+0,31** [+0,04; +0,62] |
-| Pase limpio al bloqueador | Defensor del balón | 80 | **+0,28** [+0,14; +0,41] |
-| El manejador asiste desde la pintura | Defensor del bloqueador | 6 | **+0,25** [+0,02; +0,55] |
-| El bloqueador recibe solo en la pintura | Goalkeeper | 29 | **+0,24** [+0,04; +0,48] |
-| Pase a la espalda | Last | 10 | +0,21 [−0,04; +0,43] |
-| El manejador gana la línea del bloqueo | Defensor del bloqueador | 60 | +0,05 [−0,08; +0,18] |
-| El defensor del bloqueador no recupera a tiempo | Defensor del bloqueador | 45 | +0,03 [−0,11; +0,18] |
+| Pase limpio al bloqueador | Defensor del balón | 80 | **+0,28** [+0,15; +0,41] |
+| El manejador asiste desde la pintura | Defensor del bloqueador | 6 | **+0,25** [+0,01; +0,55] |
+| El bloqueador recibe solo en la pintura | Goalkeeper | 29 | **+0,24** [+0,04; +0,49] |
+| Pase a la espalda | Last | 10 | +0,20 [−0,05; +0,41] |
+| El manejador gana la línea del bloqueo | Defensor del bloqueador | 60 | +0,06 [−0,08; +0,19] |
+| El defensor del bloqueador no recupera a tiempo | Defensor del bloqueador | 58 | +0,12 [−0,01; +0,25] |
 
-El pase limpio al bloqueador es el error más frecuente con un coste claro: además de sumar 0,28 puntos, baja el éxito de la Fase 1 del 69 % al 52 % (p = 0,004). Ganar la línea, en cambio, apenas vale puntos por sí solo. Los fallos de la ayuda (Next, Goalkeeper) ocurren menos, pero cuestan tanto o más.
+El pase limpio al bloqueador es el error más frecuente con un coste claro: además de sumar 0,28 puntos, baja el éxito de la Fase 1 del 69 % al 52 % (p = 0,004). Ganar la línea, en cambio, apenas vale puntos por sí solo. Los fallos de la ayuda (Next, Goalkeeper) ocurren menos, pero cuestan tanto o más. El PoA es el mismo con tres criterios distintos de tiro bien defendido: no depende de esa decisión.
 
 **3. Las ventajas se encadenan como una bola de nieve.**
 
-| Ventajas del ataque en la acción | Acciones | La defensa gana | Puntos por acción |
+| Ventajas del ataque en la acción | Acciones | La defensa gana | Puntos esperados por acción |
 |---|---|---|---|
-| 0 | 392 | 67 % | 0,64 |
-| 1 | 140 | 44 % | 0,88 |
-| 2 | 53 | 32 % | 1,13 |
-| 3 o más | 23 | 9 % | 1,13 |
+| 0 | 381 | 65 % | 0,63 |
+| 1 | 150 | 39 % | 0,89 |
+| 2 | 53 | 32 % | 1,14 |
+| 3 o más | 24 | 8 % | 1,13 |
 
-Romper el show obliga a ayudar a un defensor de fuera del 2c2 (+43 puntos porcentuales, p < 0,001), y cada eslabón más que gana el ataque suma 0,21 puntos (p = 0,025).
+Romper el show obliga a ayudar a un defensor de fuera del 2c2 (+43 puntos porcentuales, p < 0,001), y cada eslabón más que gana el ataque suma 0,26 puntos (p = 0,008). Perder la Fase 2 cuesta +0,64 puntos por acción (p = 0,001).
 
-**4. La cadena se bifurca en la recepción.** Cada 5 pies más de espacio en la recepción del pase fuera suben el tiro liberado 9 puntos porcentuales y bajan el toque de pintura 16. El tiro liberado es el peor desenlace: +0,72 puntos por acción (p = 0,003).
+**4. La cadena se bifurca en la recepción.** Cada 5 pies más de espacio en la recepción del pase fuera suben el tiro liberado 20 puntos porcentuales y bajan el toque de pintura 16. El tiro liberado es el peor desenlace: +0,72 puntos por acción (p = 0,003).
 
-**5. Llegar tarde no es fallo si nadie lo castiga.** Cuando el defensor del bloqueador llega tarde y el ataque no lo aprovecha, la defensa pierde la Fase 2 solo el 16 % de las veces; cuando lo aprovecha, el 77 %.
+**5. Llegar tarde no es fallo si nadie lo castiga.** Cuando el defensor del bloqueador llega tarde y el ataque no lo aprovecha, la defensa pierde la Fase 2 el 27 % de las veces; cuando lo aprovecha, el 83 %.
 
 ## Qué miden las etiquetas de SkillCorner
 
@@ -91,6 +91,6 @@ py -3.11 etiquetas.py <eventos> <tracking> <salida>
 py -3.11 red_ventajas.py <eventos> <salida>/shows_roles_fases.csv red_ventajas.html <salida>/poa_coeficientes.csv
 ```
 
-Las reglas completas y todos los resultados están en `marco_teorico.md` (sección 9). Los diagramas interactivos son `analisis_marco/red_ventajas.html` (red de ventajas por fases, con el PoA) y `analisis_marco/flujo_ventajas.html` (quién falla primero y cómo pierde la defensa).
+Las reglas completas y todos los resultados están en `marco_teorico.md` (sección 9) y, con todo el detalle del procedimiento y el historial de decisiones, en la carpeta `documentacion/`. Los diagramas interactivos son `analisis_marco/red_ventajas.html` (red de ventajas por fases, con el PoA) y `analisis_marco/flujo_ventajas.html` (quién falla primero y cómo pierde la defensa).
 
 El cuaderno `analytics_cup_roles.ipynb` corresponde a una versión anterior del análisis (residuos de calidad del tiro, ayuda buena y rebote) y no reproduce estas cifras.

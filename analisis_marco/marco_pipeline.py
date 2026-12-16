@@ -29,6 +29,12 @@ CRITERIO_TIRO = os.environ.get('CRITERIO_TIRO', 'nivel')
 XP_MEDIA = None
 
 
+def es_liberado(sh):
+    """Tiro liberado (Fase 2): sin oposición (open o light) o triple average, que vale lo mismo que un light
+    (1,08 frente a 1,09 puntos esperados por tiro)."""
+    return sh.get('contested') is False or (sh.get('contestLevel') == 'average' and bool(sh.get('three')))
+
+
 def bien_defendido(sh):
     if CRITERIO_TIRO == 'valor' and sh.get('shotQuality') is not None:
         return sh['shotQuality'] / 100 * (3 if sh['three'] else 2) < XP_MEDIA
@@ -291,9 +297,9 @@ def fase2(pick, tl, ev, pase):
                 and PINTURA & set(t.get('regionsIn') or []) for t in ev['touches'])
     toque = toque or any(p['possessionId'] == poss and f_ini <= p['startFrame'] <= f_fin
                          and p['complete'] and p['receiverRegion'] in PINTURA for p in ev['passes'])
-    # Tiro liberado: tiro sin oposición (contested = false) dentro de la fase
+    # Tiro liberado dentro de la fase (ver es_liberado)
     liberado = any(sh['possessionId'] == poss and f_ini <= sh['startFrame'] <= f_fin
-                   and sh.get('contested') is False for sh in ev['shots'])
+                   and es_liberado(sh) for sh in ev['shots'])
     return dict(f2_exito=int(not (toque or liberado)), f2_toque=int(toque), f2_liberado=int(liberado),
                 f2_fin=motivo, f2_frames=(f_ini, f_fin))
 
@@ -474,7 +480,7 @@ def tareas_f2(pick, roles, f2, tl, ev):
             evs.append((fr, rol, 'F2: pierde el 1c1 (su atacante toca la pintura)'))
     # Tiro liberado: el defensor del tirador
     for sh in ev['shots']:
-        if sh['possessionId'] == poss and a <= sh['startFrame'] <= b and sh.get('contested') is False:
+        if sh['possessionId'] == poss and a <= sh['startFrame'] <= b and es_liberado(sh):
             for rol, j in atac.items():
                 if j is not None and not (isinstance(j, float) and np.isnan(j)) and int(j) == sh['shooterId']:
                     evs.append((sh['startFrame'], rol, 'F2: tiro liberado de su atacante'))
@@ -492,7 +498,7 @@ def tareas_f2(pick, roles, f2, tl, ev):
     gk_esq = False
     for e in esq:
         t, fa, acc = primera_accion(tl, e['endFrame'], e['receiverId'])
-        if t == 'drive' or (t == 'shot' and acc.get('contested') is False):
+        if t == 'drive' or (t == 'shot' and es_liberado(acc)):
             evs.append((fa, 'gk', 'F2: pierde el 1c1 en la esquina'))
             gk_esq = True
     out = dict(

@@ -442,7 +442,7 @@ En el momento del bloqueo, entre los tres defensores que no defienden ni al mane
 ### 9.3 Fases y su éxito defensivo
 
 - **Fase 1 (2c2):** desde el bloqueo hasta el primer pase fuera del 2c2. La defensa gana si el 2c2 muere sin pase fuera ni tiro (incluidas pérdidas, pases fallados y un nuevo bloqueo), o si el receptor del pase fuera, en su primera acción, no tira, no rebasa, no pasa a la esquina del lado de la jugada y no triangula con el bloqueador. **Un tiro bien defendido cuenta como éxito de la defensa**, lo tire el manejador, el bloqueador o el receptor del pase fuera. Bien defendido = nivel de contestación de SkillCorner `plus` o `blocked` (0,81 y 0 puntos por tiro). Un tiro `average` sigue siendo fracaso: deja 1,03 puntos por tiro, al nivel del tiro medio.
-- **Fase 2 (balón fuera del 2c2):** desde el pase fuera hasta que muere la ventaja (el balón vuelve al manejador, llega a una esquina sin continuación, tiro, pérdida o nuevo bloqueo). **La defensa gana si no hay toque de pintura ni tiro liberado** (tiro con `contested = false`).
+- **Fase 2 (balón fuera del 2c2):** desde el pase fuera hasta que muere la ventaja (el balón vuelve al manejador, llega a una esquina sin continuación, tiro, pérdida o nuevo bloqueo). **La defensa gana si no hay toque de pintura ni tiro liberado.** Tiro liberado = sin oposición (`open` o `light`) o triple `average`, que vale lo mismo que un `light` (1,08 frente a 1,09 puntos esperados por tiro).
 - **Fase 3 (tiro):** primer tiro después del bloqueo, sin falta. La defensa gana con rebote defensivo o saque a su favor.
 
 ### 9.4 Tareas: cuándo falla cada rol
@@ -498,81 +498,28 @@ Estos cierres solo cuentan para el primer responsable. No entran en la tasa de f
 
 ### 9.6 Resultados vigentes
 
-Salen de `marco_pipeline.py`, `poa.py`, `estadistica.py`, `fase2_profundo.py`, `cadena.py` y `etiquetas.py`. Diagramas interactivos: `analisis_marco/red_ventajas.html` (red de ventajas por fases, con el PoA) y `analisis_marco/flujo_ventajas.html` (primer responsable).
+El detalle completo (tablas, intervalos, procedimiento e historial de decisiones) está en la carpeta `documentacion/`, sobre todo en `documentacion/09_resultados.md`. Aquí, lo esencial.
 
-**Éxito defensivo por fase:** Fase 1, **67 %** (608 bloqueos). Fase 2, 60 % (311 bloqueos con pase fuera). **266 de 608 acciones (44 %) acaban en fracaso.**
-
-**Primer responsable** (266 acciones con fracaso): defensor del bloqueador 94 (35 %), defensor del balón 56 (21 %), Last 42 (16 %), Next 30 (11 %), Goalkeeper 28 (11 %), sin rol 10 (4 %), sin responsable 6 (2 %).
-
-**Ventajas aprovechadas.** El manejador gana la línea 137 veces y se aprovecha en 60 (tira o fuerza ayuda). El pase limpio al bloqueador se da 112 veces y se aprovecha en 80.
-
-**Recuperación del defensor del bloqueador** (311 acciones con Fase 2): a tiempo 127 (la defensa pierde la F2 el 45 %); tarde sin coste 62 (16 %); tarde y aprovechada 35 + 10 cortas (77 %); Fase 2 corta neutra 76.
-
-**Tareas de la Fase 1** (diferencia de éxito de la fase; errores agrupados por partido, IC por remuestreo de partidos):
-
-| Tarea | Fallos | Éxito si cumple → si falla | Diferencia [IC 95 %] | p |
-|---|---|---|---|---|
-| **Defensor del balón** (pase limpio aprovechado) | 80 | 69 % → 52 % | **−16,8 pp [−26,7; −8,6]** | **0,004** |
-| Goalkeeper | 29 | 68 % → 52 % | −16,2 pp [−28,2; +0,3] | 0,047 |
-| Last | 10 | 67 % → 50 % | −17,4 pp [−41,9; +14,6] | 0,26 |
-| Next: pase directo a la esquina | 9 | 69 % → 56 % | −13,3 pp [−67,6; +28,4] | 0,52 |
-| Defensor del bloqueador (línea aprovechada) | 60 | 66 % → 77 % | +10,6 pp [−2,5; +22,6] | 0,14 |
-
-**PoA (points of attack): cuántos puntos vale cada ventaja.** Regresión ridge de los puntos esperados de la acción (calidad del tiro × 2 o 3, más tiros libres anotados) sobre todas las ventajas a la vez; penalización elegida dejando un partido fuera (λ = 10); IC por remuestreo de partidos. Base: 0,68 puntos en una acción sin ventajas.
-
-| Ventaja | Rol | Veces | PoA [IC 95 %] |
-|---|---|---|---|
-| **Su atacante recibe y tira o rebasa** (F1) | Next | 23 | **+0,31 [+0,04; +0,62]** |
-| **Pase limpio al bloqueador** (F1) | Defensor del balón | 80 | **+0,28 [+0,14; +0,41]** |
-| **El manejador asiste desde la pintura** (F2) | Defensor del bloqueador | 6 | **+0,25 [+0,02; +0,55]** |
-| **El bloqueador recibe solo en la pintura** (F1) | Goalkeeper | 29 | **+0,24 [+0,04; +0,48]** |
-| Pase a la espalda (F1) | Last | 10 | +0,21 [−0,04; +0,43] |
-| Caída tras recuperar (F2) | Defensor del bloqueador | 10 | +0,20 [−0,06; +0,44] |
-| Caída antes de que recupere (F2) | Last | 11 | +0,15 [−0,02; +0,29] |
-| Pase directo a la esquina (F1) | Next | 9 | +0,10 [−0,08; +0,29] |
-| Gana la línea (F1) | Defensor del bloqueador | 60 | +0,05 [−0,08; +0,18] |
-| No recupera a tiempo (F2) | Defensor del bloqueador | 45 | +0,03 [−0,11; +0,18] |
-| El bloqueador recibe solo (F2) | Defensor del bloqueador | 31 | +0,01 [−0,12; +0,13] |
-| Ayuda provocada (F2, 3 casos: poco fiable) | Defensor del bloqueador | 3 | −0,22 [−0,38; +0,00] |
-
-PoA concedido por rol, por cada 100 bloqueos: defensor del balón +3,7; Next +1,3; defensor del bloqueador +1,2; Goalkeeper +1,1; Last +0,6. El PoA predice los puntos esperados de partidos no vistos un 5 % mejor que la media (error 0,505 frente a 0,530), casi igual que contar ventajas (0,506): su valor es poner precio a cada ventaja, no predecir.
-
-**Ventajas por acción** (sin contar el desenlace; media 0,53):
-
-| Ventajas | Acciones | La defensa gana | La defensa pierde | Puntos por acción |
-|---|---|---|---|---|
-| 0 | 392 | 262 (67 %) | 130 | 0,64 |
-| 1 | 140 | 61 (44 %) | 79 | 0,88 |
-| 2 | 53 | 17 (32 %) | 36 | 1,13 |
-| 3 o más | 23 | 2 (9 %) | 21 | 1,13 |
-
-**Fase 2: consecuencias del fracaso:** +0,38 puntos por acción [+0,16; +0,58] (p = 0,008); puntos esperados +0,23 (p = 0,011); faltas del 5 % al 12 % (p = 0,03). Solo el tiro liberado: +0,72 puntos (p = 0,003). Las tareas de la Fase 2 y la recuperación por grados son circulares y solo sirven para atribuir. Un **Next más hundido hacia el aro** al empezar la Fase 2 se asocia a más fracaso (−6,3 pp por cada 5 pies más lejos del aro, p = 0,004).
-
-**Bola de nieve** (311 jugadas con Fase 2):
-
-| Eslabón | Efecto [IC 95 %] | p |
-|---|---|---|
-| **Show roto → ayuda forzada** | **+43 pp [+26; +56]** | **< 0,001** |
-| Ayuda forzada → distancia en la recepción | +0,6 pies [+0,1; +1,4] | 0,16 |
-| **+5 pies en la recepción → tiro liberado** | **+9 pp [+6; +13]** | **0,001** |
-| **+5 pies en la recepción → toque de pintura** | **−16 pp [−20; −10]** | **< 0,001** |
-| **Fracaso de la Fase 2 → puntos** | **+0,38 [+0,16; +0,59]** | **0,008** |
-| **Cada eslabón más que gana el ataque → puntos** | **+0,21 [+0,07; +0,37]** | **0,025** |
+- **Éxito por fase:** Fase 1, 67 % (608 bloqueos). Fase 2, 44 % (311; toque de pintura 105, tiro liberado 89). **281 de 608 acciones (46 %) acaban en fracaso.**
+- **Primer responsable:** defensor del bloqueador 38 %, defensor del balón 20 %, Last 14 %, Goalkeeper 13 %, Next 10 %, sin rol 4 %, ninguno 2 %.
+- **Tareas de la Fase 1:** pase limpio aprovechado (defensor del balón) −16,8 pp de éxito (p = 0,004); Goalkeeper −16,2 pp (p = 0,047); la línea aprovechada no tiene efecto.
+- **PoA** (puntos esperados que añade cada ventaja; ridge, λ = 10): Next, su atacante recibe y ataca +0,31 [+0,04; +0,62]; pase limpio al bloqueador +0,28 [+0,15; +0,41]; el manejador asiste desde la pintura +0,25 [+0,01; +0,55]; bloqueador solo en la pintura (Goalkeeper) +0,24 [+0,04; +0,49]. Ganar la línea +0,06 y no recuperar a tiempo +0,12, sin intervalo claro. El PoA es el mismo con los tres criterios de tiro bien defendido probados.
+- **Ventajas por acción** (media 0,55): con 0, la defensa gana el 65 %; con 1, el 39 %; con 2, el 32 %; con 3 o más, el 8 %.
+- **Fase 2:** perderla cuesta +0,64 puntos por acción (p = 0,001); el tiro liberado, +0,72 (p = 0,002). Un Next más hundido hacia el aro al empezar la Fase 2 se asocia a más fracaso (−7,0 pp por cada 5 pies, p = 0,011).
+- **Bola de nieve:** show roto → ayuda forzada +43 pp (p < 0,001); +5 pies en la recepción → tiro liberado +20 pp y toque −16 pp; cada eslabón más → +0,26 puntos (p = 0,008).
+- **Recuperación por grados:** tarde sin coste, la defensa pierde la Fase 2 el 27 %; tarde y aprovechada, el 83 %.
 
 ### 9.7 Contraste de las etiquetas de SkillCorner con el tracking
 
-`etiquetas.py` calcula medidas propias para 1.431 tiros y 659 penetraciones de los 10 partidos.
-
-- **`contestLevel`.** Sobre todo es la distancia del defensor más cercano (nuestro defensor más cercano coincide con el de SkillCorner en el 97 % de los tiros). Solo con esa distancia se acierta si un tiro es `plus`/`blocked` el 70 % de las veces (AUC 0,77, validado dejando un partido fuera); añadiendo si el defensor está entre el tirador y el aro, cuántos defensores hay cerca y el tipo de tiro, el 73 % (AUC 0,80). La velocidad de cierre no aporta. Regla equivalente: bien defendido si el defensor está a menos de unos 3,25 pies cerca del aro, 3,75 a media distancia y 4,25 en tiros lejanos (66–75 % de acierto). Alrededor de una cuarta parte depende de lo que no se ve en el tracking (manos, altura).
-- **`blowby`.** Coincide con dejar atrás al defensor: en el 85 % de las penetraciones con `blowby` el manejador acaba más cerca del aro que su defensor (42 % sin `blowby`); la separación final es de 6,6 pies frente a 3,9. Pero acaban igual (tiro cerca del aro 41 % frente a 36 %; pérdidas 4 % en ambas): la ventaja muere en la ayuda. Por eso no cuenta como ventaja.
-- **`shotQuality`.** Calibrada frente al acierto real: por quintiles, calidad 22 → 20 % de acierto, 33 → 29 %, 39 → 36 %, 46 → 51 %, 74 → 73 %. La distancia al aro, la del defensor, el nivel de contestación y el tipo de tiro explican el 56 % de su variación.
+Ver `documentacion/08_etiquetas_skillcorner.md`. `contestLevel` se reproduce en un 73 % con la distancia y la posición del defensor (AUC 0,80); `blowby` coincide con acabar por delante del defensor en el 85 % de los casos; `shotQuality` está calibrada frente al acierto real. El nivel `average` mezcla tiros de 2 bien defendidos (0,83 puntos esperados) y triples que valen como un `light` (1,08).
 
 ### 9.8 Conclusiones
 
-1. **El show se pierde por el pase al bloqueador, no por la línea.** El pase limpio aprovechado es el fallo más frecuente con valor claro (80 veces, +0,28 puntos cada vez, −17 pp de éxito en la Fase 1). Ganar la línea, una vez filtrado lo que no se aprovecha, apenas vale puntos (+0,05).
-2. **Los fallos de la ayuda pasan poco pero cuestan.** Que el atacante del Next reciba y ataque (+0,31) o que el bloqueador reciba solo en la pintura (Goalkeeper, +0,24) valen tanto o más que el pase limpio.
-3. **Las ventajas se encadenan.** Romper el show obliga a ayudar (+43 pp). Sin ventajas la defensa gana 2 de cada 3 acciones; con 2, 1 de cada 3; con 3 o más, casi nunca.
-4. **La cadena se bifurca en la recepción.** Si el defensor llega tarde, tiro liberado (1,43 puntos por acción). Si llega encima, el balón sigue hasta la pintura y aparecen las faltas.
-5. **Llegar tarde no es fallo si nadie lo castiga.** Cuando el defensor del bloqueador llega tarde sin coste, la defensa pierde la Fase 2 solo el 16 % de las veces.
+1. **El show se pierde por el pase al bloqueador, no por la línea.**
+2. **Los fallos de la ayuda pasan poco pero cuestan** tanto o más que el pase limpio.
+3. **Perder la Fase 2 es caro, sobre todo por el tiro liberado.**
+4. **Las ventajas se encadenan** como una bola de nieve.
+5. **La cadena se bifurca en la recepción:** defensor lejos, tiro liberado; encima, toque de pintura y faltas.
+6. **Llegar tarde no es fallo si nadie lo castiga.**
 
-**Limitaciones.** Son 10 partidos; los errores agrupados con 10 grupos son poco precisos, por eso se dan también intervalos por remuestreo de partidos. Son asociaciones, no causas. Muchas reglas se fijaron después de ver los datos (secciones 5 a 8 y esta versión 2), así que los p-valores son exploratorios. Las tareas de la Fase 2 y la recuperación por grados son circulares y solo sirven para atribuir. El éxito de la Fase 1 depende del nivel de contestación de SkillCorner; se ha contrastado con el tracking (sección 9.7) y se explica en buena parte, pero no del todo. El PoA de las ventajas raras (menos de 15 casos) es poco preciso.
+**Limitaciones.** 10 partidos; asociaciones, no causas; reglas fijadas en parte después de ver los datos (p-valores exploratorios); tareas de la Fase 2 y recuperación por grados circulares; dependencia parcial de etiquetas de SkillCorner; el PoA pone precio, no predice.

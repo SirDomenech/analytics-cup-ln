@@ -19,7 +19,7 @@ Only the SkillCorner data provided for the competition: 25 fps tracking and even
 
 **Phases.**
 1. **Phase 1 (2-on-2):** from the screen to the first pass out of the 2-on-2. The defence wins if the 2-on-2 dies, if it forces a well-defended shot, or if the receiver of the pass out gets nothing on his first action.
-2. **Phase 2 (ball out):** until the advantage dies. The defence wins if there is no paint touch and no open shot.
+2. **Phase 2 (ball out):** until the advantage dies. The defence wins if there is no paint touch and no open shot (uncontested, or a three with average contest, which is worth the same).
 3. **Phase 3 (shot):** the rebound. Outside the scope of this analysis.
 
 **Tasks and advantages.** Each role has concrete tasks; when one fails, the offence gains an advantage. It only counts if the offence exploits it. For example, the screener's defender recovering late is only a failure if the screener receives alone, the Last has to step up to the roll, or the paint touch or open shot arrives while he is still far. The outcome itself (shot, paint touch, open shot) is not counted as an advantage: it is used to tell who conceded it.
@@ -30,36 +30,36 @@ Only the SkillCorner data provided for the competition: 25 fps tracking and even
 
 ## Results
 
-**1. The show holds two times out of three in the 2-on-2.** The defence wins Phase 1 in 67 % of screens and Phase 2 in 60 %. Overall, 266 of 608 actions (44 %) end with a clear offensive advantage.
+**1. The show holds two times out of three in the 2-on-2, but struggles once the ball is out.** The defence wins Phase 1 in 67 % of screens and Phase 2 in only 44 %. Overall, 281 of 608 actions (46 %) end with a clear offensive advantage.
 
 **2. The show is lost through the pass to the screener, not by turning the corner.**
 
 | Advantage | Role that fails | Times | PoA (points) [95 % CI] |
 |---|---|---|---|
 | His man receives the pass out and attacks | Next | 23 | **+0.31** [+0.04; +0.62] |
-| Clean pass to the screener | Ball defender | 80 | **+0.28** [+0.14; +0.41] |
-| Ball handler assists from the paint | Screener's defender | 6 | **+0.25** [+0.02; +0.55] |
-| Screener receives alone in the paint | Goalkeeper | 29 | **+0.24** [+0.04; +0.48] |
-| Pass behind the defence | Last | 10 | +0.21 [−0.04; +0.43] |
-| Ball handler turns the corner of the screen | Screener's defender | 60 | +0.05 [−0.08; +0.18] |
-| Screener's defender does not recover in time | Screener's defender | 45 | +0.03 [−0.11; +0.18] |
+| Clean pass to the screener | Ball defender | 80 | **+0.28** [+0.15; +0.41] |
+| Ball handler assists from the paint | Screener's defender | 6 | **+0.25** [+0.01; +0.55] |
+| Screener receives alone in the paint | Goalkeeper | 29 | **+0.24** [+0.04; +0.49] |
+| Pass behind the defence | Last | 10 | +0.20 [−0.05; +0.41] |
+| Ball handler turns the corner of the screen | Screener's defender | 60 | +0.06 [−0.08; +0.19] |
+| Screener's defender does not recover in time | Screener's defender | 58 | +0.12 [−0.01; +0.25] |
 
-The clean pass to the screener is the most frequent mistake with a clear cost: besides adding 0.28 points, it lowers Phase 1 success from 69 % to 52 % (p = 0.004). Turning the corner, on the other hand, is worth almost nothing on its own. Help-side failures (Next, Goalkeeper) happen less often but cost as much or more.
+The clean pass to the screener is the most frequent mistake with a clear cost: besides adding 0.28 points, it lowers Phase 1 success from 69 % to 52 % (p = 0.004). Turning the corner, on the other hand, is worth almost nothing on its own. Help-side failures (Next, Goalkeeper) happen less often but cost as much or more. PoA is the same under three different definitions of a well-defended shot: it does not depend on that choice.
 
 **3. Advantages snowball.**
 
-| Offensive advantages in the action | Actions | Defence wins | Points per action |
+| Offensive advantages in the action | Actions | Defence wins | Expected points per action |
 |---|---|---|---|
-| 0 | 392 | 67 % | 0.64 |
-| 1 | 140 | 44 % | 0.88 |
-| 2 | 53 | 32 % | 1.13 |
-| 3 or more | 23 | 9 % | 1.13 |
+| 0 | 381 | 65 % | 0.63 |
+| 1 | 150 | 39 % | 0.89 |
+| 2 | 53 | 32 % | 1.14 |
+| 3 or more | 24 | 8 % | 1.13 |
 
-Breaking the show forces a defender from outside the 2-on-2 to help (+43 percentage points, p < 0.001), and each extra link the offence wins adds 0.21 points (p = 0.025).
+Breaking the show forces a defender from outside the 2-on-2 to help (+43 percentage points, p < 0.001), and each extra link the offence wins adds 0.26 points (p = 0.008). Losing Phase 2 costs +0.64 points per action (p = 0.001).
 
-**4. The chain forks at the catch.** Every 5 more feet of space at the catch of the pass out raise the open shot by 9 percentage points and lower the paint touch by 16. The open shot is the worst outcome: +0.72 points per action (p = 0.003).
+**4. The chain forks at the catch.** Every 5 more feet of space at the catch of the pass out raise the open shot by 20 percentage points and lower the paint touch by 16. The open shot is the worst outcome: +0.72 points per action (p = 0.003).
 
-**5. Arriving late is not a failure if nobody punishes it.** When the screener's defender recovers late and the offence does not exploit it, the defence loses Phase 2 only 16 % of the time; when it does, 77 %.
+**5. Arriving late is not a failure if nobody punishes it.** When the screener's defender recovers late and the offence does not exploit it, the defence loses Phase 2 27 % of the time; when it does, 83 %.
 
 ## What the SkillCorner labels measure
 
@@ -91,6 +91,6 @@ py -3.11 etiquetas.py <events> <tracking> <out>
 py -3.11 red_ventajas.py <events> <out>/shows_roles_fases.csv red_ventajas.html <out>/poa_coeficientes.csv
 ```
 
-The full rules and all results are in `marco_teorico.md` (section 9, in Spanish). The interactive diagrams are `analisis_marco/red_ventajas.html` (advantage network by phase, with PoA) and `analisis_marco/flujo_ventajas.html` (who fails first and how the defence loses).
+The full rules and all results are in `marco_teorico.md` (section 9) and, with full procedural detail and the decision log, in the `documentacion/` folder (both in Spanish). The interactive diagrams are `analisis_marco/red_ventajas.html` (advantage network by phase, with PoA) and `analisis_marco/flujo_ventajas.html` (who fails first and how the defence loses).
 
 The notebook `analytics_cup_roles.ipynb` belongs to an earlier version of the analysis (shot-quality residuals, good help and rebounding) and does not reproduce these figures.
