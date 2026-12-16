@@ -93,4 +93,4 @@ py -3.11 red_ventajas.py <eventos> <salida>/shows_roles_fases.csv red_ventajas.h
 
 Las reglas completas y todos los resultados están en `marco_teorico.md` (sección 9) y, con todo el detalle del procedimiento y el historial de decisiones, en la carpeta `documentacion/`. Los diagramas interactivos son `analisis_marco/red_ventajas.html` (red de ventajas por fases, con el PoA) y `analisis_marco/flujo_ventajas.html` (quién falla primero y cómo pierde la defensa).
 
-El cuaderno `analytics_cup_roles.ipynb` corresponde a una versión anterior del análisis (residuos de calidad del tiro, ayuda buena y rebote) y no reproduce estas cifras.
+El cuaderno `analytics_cup_roles.ipynb` reproduce todas las cifras de este documento llamando a esos scripts (`executed_roles.ipynb` es la versión ya ejecutada). Indica la carpeta del tracking con la variable de entorno `SC_TRACKING`; los resultados intermedios se guardan en `resultados/`.

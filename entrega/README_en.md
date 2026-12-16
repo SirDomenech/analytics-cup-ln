@@ -93,4 +93,4 @@ py -3.11 red_ventajas.py <events> <out>/shows_roles_fases.csv red_ventajas.html 
 
 The full rules and all results are in `marco_teorico.md` (section 9) and, with full procedural detail and the decision log, in the `documentacion/` folder (both in Spanish). The interactive diagrams are `analisis_marco/red_ventajas.html` (advantage network by phase, with PoA) and `analisis_marco/flujo_ventajas.html` (who fails first and how the defence loses).
 
-The notebook `analytics_cup_roles.ipynb` belongs to an earlier version of the analysis (shot-quality residuals, good help and rebounding) and does not reproduce these figures.
+The notebook `analytics_cup_roles.ipynb` reproduces every figure in this document by calling those scripts (`executed_roles.ipynb` is the executed version). Set the tracking folder with the `SC_TRACKING` environment variable; intermediate results are written to `resultados/`.

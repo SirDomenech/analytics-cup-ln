@@ -24,7 +24,11 @@ Desde `analisis_marco/`, con `<eventos>` = carpeta de eventos, `<tracking>` = ca
 
 Los pasos 1, 6, 7 y 8 leen el tracking y tardan varios minutos. Los demás son rápidos.
 
-## 11.3 Variables de entorno
+## 11.3 Notebook
+
+`entrega/analytics_cup_roles.ipynb` ejecuta todos los pasos anteriores en orden y muestra cada cifra de la entrega, incluido el contraste de etiquetas y la robustez del PoA. Variables: `SC_EVENTOS`, `SC_TRACKING` y `SC_SALIDA` (por defecto `resultados/`, ignorada por git). Los pasos ya hechos no se repiten salvo con `REHACER = True`. `entrega/executed_roles.ipynb` es la versión ejecutada.
+
+## 11.4 Variables de entorno
 
 | Variable | Valores | Efecto |
 |---|---|---|
@@ -32,7 +36,7 @@ Los pasos 1, 6, 7 y 8 leen el tracking y tardan varios minutos. Los demás son r
 | `POA_OBJETIVO` | `xp` (por defecto), `pts` | Objetivo del PoA: puntos esperados o puntos reales. Con `pts`, los ficheros salen con el sufijo `_pts`. |
 | `MARGEN_LINEA` | pies (por defecto 0) | Margen para el cruce de la línea del bloqueo |
 
-## 11.4 Columnas principales de `shows_roles_fases.csv`
+## 11.5 Columnas principales de `shows_roles_fases.csv`
 
 | Columna | Qué es |
 |---|---|
@@ -56,6 +60,6 @@ Los pasos 1, 6, 7 y 8 leen el tracking y tardan varios minutos. Los demás son r
 | `n_fallos`, `n_ventajas` | Número de eventos y de ventajas (sin desenlaces) |
 | `fracaso_accion`, `primer_responsable`, `primer_motivo`, `primer_frame` | Fracaso de la acción y su primer responsable |
 
-## 11.5 Privacidad antes de publicar
+## 11.6 Privacidad antes de publicar
 
 Según el README del repositorio, antes de publicar hay que quitar nombres de jugadores, posiciones en pista y datos brutos de SkillCorner. Los CSV de salida contienen ids de jugadores y frames: no se publican. Los HTML solo muestran roles y recuentos.
