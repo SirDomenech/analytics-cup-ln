@@ -1,70 +1,96 @@
-# Roles defensivos en el bloqueo con show: ayuda, last y rebote
+# Defender el bloqueo con show: roles, fases y el precio de cada ventaja
 
 Analytics Cup 2.0 · Baloncesto (ACB 2025-26) · 10 partidos de SkillCorner
 
 ## Pregunta
 
-¿Qué roles defensivos explican la calidad que concede una defensa de bloqueo con show, y cuál de ellos debemos reforzar? El objetivo de la defensa es que el rival no anote, así que medimos la calidad concedida por encima de lo esperado.
+Cuando una defensa sale en show al bloqueo directo, ¿dónde pierde la acción, quién la pierde y cuántos puntos cuesta cada error? Para responderlo convertimos el lenguaje de pizarra de un entrenador (roles, fases y tareas) en reglas que se miden con tracking, y ponemos precio en puntos a cada ventaja que gana el ataque.
 
 ## Datos
 
-Usamos solo los datos de SkillCorner de este concurso: tracking y eventos de 10 partidos de la ACB 2025-26. No usamos agregados de temporada ni otros datos externos.
+Solo los datos de SkillCorner del concurso: tracking a 25 fps y eventos de 10 partidos de la ACB 2025-26. Analizamos los 615 bloqueos directos defendidos con show; 608 tienen los cinco roles asignables. No usamos datos externos.
 
-## Métodos
+## Marco
 
-**Residuo (criterio principal).** Para cada tiro, el residuo es la calidad oficial del tiro (`shotQuality`) menos la calidad esperada. La calidad esperada sale de un modelo lineal con contestación, distancia, triple y distancia del defensor más cercano (R² = 0,50, 1.433 tiros). Un residuo negativo indica que la defensa concedió menos de lo esperado.
+**Roles.** Además de los dos defensores del 2c2 (el del manejador y el del bloqueador), los tres defensores restantes reciben un rol en el momento del bloqueo:
+- **Next:** el defensor del lado de la jugada cuyo atacante está más cerca del manejador. Niega el pase al lado y el 1c1 de su atacante.
+- **Goalkeeper:** el más cercano a la línea entre el bloqueador y el aro. Recoge la caída del bloqueador.
+- **Last:** el que queda, en el lado contrario. Niega el pase a la espalda.
 
-**Roles.** Dentro de cada bloqueo con pase, definimos:
-- **Ayuda:** defensor no asignado al receptor que entra a menos de 6 pies de él entre el pase y el tiro.
-- **Ayuda buena:** la ayuda llega a 6 pies o menos del tirador 0,5 s antes del tiro, y su atacante no queda libre en el tiro (hay otro defensor a 6 pies o menos de él).
-- **Last:** el defensor no asignado al receptor más cercano al aro en el tiro, en lado débil y a menos de 6 pies de su atacante.
-- **Ventaja de rebote:** defensores menos atacantes (sin contar al tirador) a menos de 10 pies del aro en el momento del tiro.
+**Fases.**
+1. **Fase 1 (2c2):** desde el bloqueo hasta el primer pase fuera del 2c2. La defensa gana si el 2c2 muere, si fuerza un tiro bien defendido o si el receptor del pase fuera no consigue nada en su primera acción.
+2. **Fase 2 (balón fuera):** hasta que muere la ventaja. La defensa gana si no hay toque de pintura ni tiro liberado.
+3. **Fase 3 (tiro):** el rebote. Queda fuera de este análisis.
 
-**Rebote.** Para este rol el criterio es el rebote defensivo registrado, no el residuo, porque la ventaja de rebote afecta a las segundas oportunidades y no a la calidad del tiro.
+**Tareas y ventajas.** Cada rol tiene tareas concretas; cuando falla una, el ataque gana una ventaja. Solo cuenta si el ataque la aprovecha. Por ejemplo, que el defensor del bloqueador llegue tarde solo es fallo si el bloqueador recibe solo, el Last tiene que salir a la caída o llega el toque de pintura mientras sigue lejos. El desenlace (tiro, toque, tiro liberado) no cuenta como ventaja: sirve para saber quién lo concede.
 
-**Estadística.** Los p-valores y los intervalos de confianza usan errores agrupados por partido. Los intervalos por partidos se obtienen con remuestreo de partidos (2.000 repeticiones).
+**PoA (points of attack).** Cada tipo de ventaja vale los puntos que añade a la acción frente a la misma acción sin ella. Se estima con una regresión ridge de los puntos esperados de la acción (calidad del tiro de SkillCorner × 2 o 3, más tiros libres anotados) sobre todas las ventajas a la vez. La penalización se elige dejando un partido fuera.
+
+**Estadística.** Errores agrupados por partido e intervalos del 95 % por remuestreo de partidos (2.000 repeticiones).
 
 ## Resultados
 
-| Rol | Muestra | Efecto | Estadística |
+**1. El show aguanta dos de cada tres veces en el 2c2.** La defensa gana la Fase 1 en el 67 % de los bloqueos y la Fase 2 en el 60 %. En total, 266 de 608 acciones (44 %) acaban con ventaja clara del ataque.
+
+**2. El show se pierde por el pase al bloqueador, no por la línea.**
+
+| Ventaja | Rol que falla | Veces | PoA (puntos) [IC 95 %] |
 |---|---|---|---|
-| Ayuda buena, lado fuerte | 291 ayudas (48 buenas) | −4,8 puntos, controlando distancia | p = 0,08 |
-| Ayuda buena, lado débil | 264 ayudas (31 buenas) | −3,8 puntos, controlando distancia | p = 0,14 |
-| Ayuda buena en bloqueos con show | 329 tiros con pase (39 con ayuda buena) | −8,4 puntos | p = 0,009 |
-| *Last* (regla revisada) | 698 tiros (92 con last) | +0,6 puntos, controlando distancia | p = 0,65 |
-| Ventaja de rebote, todos los tiros | 696 tiros con rebote registrado | OR = 1,61 por jugador | p < 0,001 |
-| Ventaja de rebote, solo tiros con pase | 289 tiros | OR = 1,93 por jugador | p = 0,001 |
-| Ventaja de rebote con radio de 6 pies | 696 tiros | OR = 1,19 por jugador | p = 0,28 |
+| Su atacante recibe el pase fuera y ataca | Next | 23 | **+0,31** [+0,04; +0,62] |
+| Pase limpio al bloqueador | Defensor del balón | 80 | **+0,28** [+0,14; +0,41] |
+| El manejador asiste desde la pintura | Defensor del bloqueador | 6 | **+0,25** [+0,02; +0,55] |
+| El bloqueador recibe solo en la pintura | Goalkeeper | 29 | **+0,24** [+0,04; +0,48] |
+| Pase a la espalda | Last | 10 | +0,21 [−0,04; +0,43] |
+| El manejador gana la línea del bloqueo | Defensor del bloqueador | 60 | +0,05 [−0,08; +0,18] |
+| El defensor del bloqueador no recupera a tiempo | Defensor del bloqueador | 45 | +0,03 [−0,11; +0,18] |
 
-La ayuda buena en bloqueos con show es el resultado con más señal: los tiros con ayuda buena concedieron 8 puntos menos de lo esperado. Las ayudas buenas por lado van en la misma dirección, pero sin significación estadística. *Last* no muestra efecto en la muestra actual.
+El pase limpio al bloqueador es el error más frecuente con un coste claro: además de sumar 0,28 puntos, baja el éxito de la Fase 1 del 69 % al 52 % (p = 0,004). Ganar la línea, en cambio, apenas vale puntos por sí solo. Los fallos de la ayuda (Next, Goalkeeper) ocurren menos, pero cuestan tanto o más.
 
-En rebote, cada jugador de ventaja en la zona del aro aumenta la probabilidad de rebote defensivo. Con ventaja 0, la defensa gana el rebote en el 61 % de los casos; con ventaja +2, en el 75 %.
+**3. Las ventajas se encadenan como una bola de nieve.**
 
-Show por sí solo no se asocia a menos rebote defensivo cuando controlamos la ventaja (OR = 0,66, p = 0,21). Show / Under no concede significativamente menos que Show / Over (−3,8 puntos, p = 0,20; 38 casos under).
+| Ventajas del ataque en la acción | Acciones | La defensa gana | Puntos por acción |
+|---|---|---|---|
+| 0 | 392 | 67 % | 0,64 |
+| 1 | 140 | 44 % | 0,88 |
+| 2 | 53 | 32 % | 1,13 |
+| 3 o más | 23 | 9 % | 1,13 |
+
+Romper el show obliga a ayudar a un defensor de fuera del 2c2 (+43 puntos porcentuales, p < 0,001), y cada eslabón más que gana el ataque suma 0,21 puntos (p = 0,025).
+
+**4. La cadena se bifurca en la recepción.** Cada 5 pies más de espacio en la recepción del pase fuera suben el tiro liberado 9 puntos porcentuales y bajan el toque de pintura 16. El tiro liberado es el peor desenlace: +0,72 puntos por acción (p = 0,003).
+
+**5. Llegar tarde no es fallo si nadie lo castiga.** Cuando el defensor del bloqueador llega tarde y el ataque no lo aprovecha, la defensa pierde la Fase 2 solo el 16 % de las veces; cuando lo aprovecha, el 77 %.
+
+## Qué miden las etiquetas de SkillCorner
+
+El análisis usa tres etiquetas de SkillCorner sin definición pública. Las contrastamos con medidas propias del tracking (1.431 tiros y 659 penetraciones):
+- **Nivel de contestación** (decide si un tiro de la Fase 1 está bien defendido: `plus` o `blocked`). La distancia del defensor más cercano, si está entre el tirador y el aro y el tipo de tiro lo reproducen en el 73 % de los casos (AUC 0,80 en partidos no vistos).
+- **Blowby.** En el 85 % de los casos el manejador acaba más cerca del aro que su defensor (42 % sin la etiqueta). Pero esas penetraciones acaban igual que el resto, así que no las contamos como ventaja.
+- **Calidad del tiro.** Está calibrada: los tiros con calidad media de 22 entran el 20 % de las veces y los de 74, el 73 %.
 
 ## Limitaciones
 
-- **Diez partidos.** Son tendencias para reforzar la defensa, no conclusiones sobre la liga.
-- **Asociación, no causa.** La ayuda buena y la calidad concedida se relacionan, pero no demostramos que una cause la otra.
-- **Residuo y tirador.** El modelo de calidad esperada no incluye la habilidad del tirador, así que el residuo puede reflejar en parte quién lanza.
-- **Solapamiento.** La definición de ayuda buena incluye la distancia del defensor al tirador, que ya forma parte del modelo de calidad esperada.
-- **Muestra de tiros.** Solo medimos tiros con pase y con ayuda identificable. Ice, blitz y sin cobertura tienen muy pocos casos.
-- **No medimos tamaño ni orientación del cuerpo.** Los datos tienen posición y velocidad, pero no altura ni postura.
-
-## Decisiones tomadas después de ver resultados
-
-Algunas definiciones se ajustaron tras ver los primeros resultados, y lo indicamos para que se lean como tales:
-- **Lado del pase:** la segunda definición (356 casos) sustituyó a la primera (46 casos).
-- **Recuperación del defensor del bloqueador:** la segunda definición sustituyó a la primera, que daba nulo.
-- **Last:** la regla pasó de "lado débil" a "lado débil y a menos de 6 pies de su atacante", porque la primera aparecía en el 40 % de los tiros.
-- **Radio de rebote:** 10 pies se eligió después de ver también el de 6 pies, que se reporta como sensibilidad.
+- **Diez partidos.** Son tendencias para entrenar la defensa, no conclusiones sobre la liga. El PoA de las ventajas raras (menos de 15 casos) es poco preciso.
+- **Asociación, no causa.**
+- **Reglas exploratorias.** Varias reglas se fijaron después de ver los datos (entre ellas, qué tiro cuenta como bien defendido y cuándo una ventaja se aprovecha). Los p-valores deben leerse como exploratorios.
+- **Circularidad en la Fase 2.** Las tareas de la Fase 2 se definen por el toque de pintura o el tiro liberado, igual que el fracaso de la fase. Sirven para atribuir responsabilidades, no como prueba.
+- **El PoA pone precio, no predice.** Predice los puntos esperados de partidos no vistos solo un 5 % mejor que la media, porque una sola acción tiene mucho azar.
+- **No medimos manos, altura ni postura.**
 
 ## Reproducibilidad
 
-El cuaderno `analytics_cup_roles.ipynb` reproduce todas las cifras de este documento con Python (pandas, numpy, scipy, statsmodels, scikit-learn). Para ejecutarlo:
+Los scripts están en `analisis_marco/` y usan Python 3.11 con pandas, numpy y scipy. El tracking no está en el repositorio; se descarga de SkillCorner Open Data.
 
-1. Instala las dependencias con `pip install -r requirements.txt`.
-2. Coloca los archivos de los 10 partidos en una carpeta y define `SC_DATA` con su ruta.
-3. Ejecuta el cuaderno de principio a fin.
+```
+py -3.11 marco_pipeline.py <eventos> <tracking> <salida>        # roles, fases, tareas, ventajas
+py -3.11 poa.py <eventos> <salida>/shows_roles_fases.csv <salida>
+py -3.11 estadistica.py <salida>/shows_roles_fases.csv
+py -3.11 fase2_profundo.py <eventos> <tracking> <salida>/shows_roles_fases.csv
+py -3.11 cadena.py <eventos> <tracking> <salida>/shows_roles_fases.csv <salida>/shows_roles_fases_fase2.csv
+py -3.11 etiquetas.py <eventos> <tracking> <salida>
+py -3.11 red_ventajas.py <eventos> <salida>/shows_roles_fases.csv red_ventajas.html <salida>/poa_coeficientes.csv
+```
 
-No se usa ningún dato externo al concurso ni se incluyen los datos en el repositorio.
+Las reglas completas y todos los resultados están en `marco_teorico.md` (sección 9). Los diagramas interactivos son `analisis_marco/red_ventajas.html` (red de ventajas por fases, con el PoA) y `analisis_marco/flujo_ventajas.html` (quién falla primero y cómo pierde la defensa).
+
+El cuaderno `analytics_cup_roles.ipynb` corresponde a una versión anterior del análisis (residuos de calidad del tiro, ayuda buena y rebote) y no reproduce estas cifras.
