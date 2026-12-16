@@ -92,7 +92,13 @@ def main(ev_dir, csv, out, poa_csv=None):
     d = d[d.roles_ok].copy()
     d['seq'] = d.secuencia.map(lambda s: [x for x in json.loads(s) if not mp.es_desenlace(x[2])])
     d['des'] = d.apply(desenlace, axis=1)
-    d['puntos'] = d.pick.map(puntos_accion(ev_dir, d))
+    # Puntos esperados de la acción (los mismos que usa el PoA: calidad del tiro × 2 o 3 + tiros libres anotados).
+    # Si no están, puntos anotados.
+    pa = os.path.join(os.path.dirname(poa_csv), 'poa_acciones.csv') if poa_csv else None
+    if pa and os.path.exists(pa):
+        d['puntos'] = d.pick.map(pd.read_csv(pa).set_index('pick').pts)
+    else:
+        d['puntos'] = d.pick.map(puntos_accion(ev_dir, d))
     d['n_ventajas'] = d.seq.map(len)  # solo ventajas intermedias, sin el desenlace
 
     # Nodos: (fase, rol, tipo). Posición horizontal: orden medio dentro de su fase.
@@ -273,8 +279,8 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
     <button aria-pressed="true" data-k="n">Veces que ocurre</button><button aria-pressed="false" data-k="poa">PoA (puntos que vale cada vez)</button></div>
   <svg id="red" role="img" aria-label="Red de ventajas del ataque por fases"></svg>
 
-  <h2>Puntos según las ventajas que encadena el ataque</h2>
-  <p class="sub" style="margin-bottom:0">Puntos por acción según el número de ventajas que gana el ataque en la acción. <span id="pend"></span></p>
+  <h2>Puntos esperados según las ventajas que encadena el ataque</h2>
+  <p class="sub" style="margin-bottom:0">Puntos esperados por acción (calidad del tiro × 2 o 3, más tiros libres anotados) según el número de ventajas que gana el ataque. <span id="pend"></span></p>
   <div class="bars" id="bars"></div>
 
   <h2>PoA: cuántos puntos vale cada ventaja</h2>
@@ -283,9 +289,9 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
   <details>
     <summary>Ver los datos en tabla</summary>
-    <table id="tabla"><thead><tr><th>Fase</th><th>Rol que falla</th><th>Ventaja del ataque</th><th class="num">Acciones</th><th class="num">Acaban en fracaso</th><th class="num">Puntos por acción</th><th class="num">PoA por vez</th><th class="num">PoA total</th></tr></thead><tbody></tbody></table>
+    <table id="tabla"><thead><tr><th>Fase</th><th>Rol que falla</th><th>Ventaja del ataque</th><th class="num">Acciones</th><th class="num">Acaban en fracaso</th><th class="num">Puntos esperados por acción</th><th class="num">PoA por vez</th><th class="num">PoA total</th></tr></thead><tbody></tbody></table>
   </details>
-  <p class="nota">Bloqueos directos con show, 10 partidos de la ACB 2025-26 (datos abiertos de SkillCorner). Cada punto es un tipo de ventaja que gana el ataque: el fallo de un rol defensivo según las reglas de marco_teorico.md (sección 9, versión 2). Solo cuentan las ventajas que el ataque aprovecha; el tiro, el toque de pintura y el tiro liberado son el desenlace, no una ventaja. Un tiro bien defendido en el 2c2 (nivel de contestación plus o blocked de SkillCorner) cuenta como victoria de la defensa. Su tamaño es el número de acciones en las que aparece y su color, el rol que falla. Dentro de cada fase, los puntos más a la izquierda suelen llegar antes. Las aristas unen cada ventaja con la siguiente de la misma acción; su grosor es el número de acciones. Puntos por acción: primer tiro después del bloqueo más tiros libres de la posesión.</p>
+  <p class="nota">Bloqueos directos con show, 10 partidos de la ACB 2025-26 (datos abiertos de SkillCorner). Cada punto es un tipo de ventaja que gana el ataque: el fallo de un rol defensivo según las reglas de marco_teorico.md (sección 9, versión 2). Solo cuentan las ventajas que el ataque aprovecha; el tiro, el toque de pintura y el tiro liberado son el desenlace, no una ventaja. Un tiro bien defendido en el 2c2 (nivel de contestación plus o blocked de SkillCorner) cuenta como victoria de la defensa. Su tamaño es el número de acciones en las que aparece y su color, el rol que falla. Dentro de cada fase, los puntos más a la izquierda suelen llegar antes. Las aristas unen cada ventaja con la siguiente de la misma acción; su grosor es el número de acciones. Puntos esperados por acción: calidad del primer tiro después del bloqueo (shotQuality de SkillCorner) × 2 o 3, más los tiros libres anotados de la posesión; son los mismos que usa el PoA.</p>
   <div id="tip" role="tooltip"></div>
 </div>
 <script>
@@ -395,7 +401,7 @@ const nodosSvg = D.nodos.map(n => {
     aristas.forEach(a => { if (a.s.id === n.id || a.t.id === n.id) { vec.add(a.s.id); vec.add(a.t.id); ps.add(a.p); } });
     foco(vec, ps, null);
     const fr = n.fracaso !== undefined && n.fase !== 'des' ? `<br>Acaban en fracaso: ${n.fracaso} %` : '';
-    mostrar(ev, `<b>${n.etq}</b>${n.rol ? '<br><span class="m">' + n.rol + ' · ' + (n.fase === 'F1' ? 'Fase 1' : 'Fase 2') + '</span>' : ''}<br>${n.n} acciones${fr}<br>Puntos por acción: ${fmt(n.puntos)}${n.poa !== undefined ? `<br><b>PoA: ${fmt((n.poa >= 0 ? '+' : '') + n.poa.toFixed(2))} pts cada vez</b> · ${fmt(n.poa_total.toFixed(1))} en total` : ''}`); };
+    mostrar(ev, `<b>${n.etq}</b>${n.rol ? '<br><span class="m">' + n.rol + ' · ' + (n.fase === 'F1' ? 'Fase 1' : 'Fase 2') + '</span>' : ''}<br>${n.n} acciones${fr}<br>Puntos esperados por acción: ${fmt(n.puntos)}${n.poa !== undefined ? `<br><b>PoA: ${fmt((n.poa >= 0 ? '+' : '') + n.poa.toFixed(2))} pts cada vez</b> · ${fmt(n.poa_total.toFixed(1))} en total` : ''}`); };
   c.addEventListener('mousemove', h); c.addEventListener('mouseleave', () => { foco(null); ocultar(); });
   return {n, c, t};
 });
@@ -420,7 +426,7 @@ D.barras.forEach(b => { const row = document.createElement('div'); row.className
   row.innerHTML = `<div class="k">${b.nv} ${b.nv === '1' ? 'ventaja' : 'ventajas'}</div>
     <div class="bar-bg"><div class="bar" style="width:${100 * b.puntos / pmax}%"></div><div class="media" style="left:${100 * D.media_puntos / pmax}%"></div></div>
     <div class="v">${fmt(b.puntos.toFixed(2))} pts · ${b.n} acciones</div>`;
-  row.addEventListener('mousemove', e => mostrar(e, `<b>${b.nv} ${b.nv === '1' ? 'ventaja' : 'ventajas'}</b><br>${b.n} acciones<br>Puntos por acción: ${fmt(b.puntos.toFixed(2))}<br>Acaban en fracaso: ${b.fracaso} %`));
+  row.addEventListener('mousemove', e => mostrar(e, `<b>${b.nv} ${b.nv === '1' ? 'ventaja' : 'ventajas'}</b><br>${b.n} acciones<br>Puntos esperados por acción: ${fmt(b.puntos.toFixed(2))}<br>Acaban en fracaso: ${b.fracaso} %`));
   row.addEventListener('mouseleave', ocultar); bx.appendChild(row); });
 { const row = document.createElement('div'); row.className = 'row';
   row.innerHTML = `<div></div><div class="bar-bg" style="height:16px"><span class="media-t" style="left:${100 * D.media_puntos / pmax}%">media ${fmt(D.media_puntos.toFixed(2))} pts</span></div><div></div>`;

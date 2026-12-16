@@ -14,7 +14,7 @@ Desde `analisis_marco/`, con `<eventos>` = carpeta de eventos, `<tracking>` = ca
 |---|---|---|
 | 1 | `py -3.11 marco_pipeline.py <eventos> <tracking> <salida>` | `shows_roles_fases.csv` |
 | 2 | `py -3.11 poa.py <eventos> <salida>/shows_roles_fases.csv <salida>` | `poa_coeficientes.csv`, `poa_acciones.csv` y el informe por pantalla |
-| 3 | `py -3.11 red_ventajas.py <eventos> <salida>/shows_roles_fases.csv red_ventajas.html <salida>/poa_coeficientes.csv` | `red_ventajas.html` |
+| 3 | `py -3.11 red_ventajas.py <eventos> <salida>/shows_roles_fases.csv red_ventajas.html <salida>/poa_coeficientes.csv` | `red_ventajas.html` (usa `poa_acciones.csv` de la misma carpeta para los puntos esperados) |
 | 4 | `py -3.11 diagrama_flujo.py <salida>/shows_roles_fases.csv flujo_ventajas.html` | `flujo_ventajas.html` |
 | 5 | `py -3.11 estadistica.py <salida>/shows_roles_fases.csv` | Pruebas de las tareas (por pantalla) |
 | 6 | `py -3.11 fase2_profundo.py <eventos> <tracking> <salida>/shows_roles_fases.csv` | `shows_roles_fases_fase2.csv` y consecuencias de la Fase 2 |
