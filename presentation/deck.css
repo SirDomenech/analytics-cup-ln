@@ -1,0 +1,61 @@
+section {
+  padding: 128px;
+  background: #121A33;
+  color: #ffffff;
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+section.dk { background: #121A33; color: #ffffff; }
+.kicker {
+  color: #ffffff;
+  opacity: 0.75;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 24px 0;
+}
+.title {
+  font-size: 88px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0;
+}
+.lead {
+  font-size: 36px;
+  color: #c9cfe4;
+  line-height: 1.4;
+  margin: 32px 0 0 0;
+}
+.card {
+  background: #1b2545;
+  border: 3px solid #fd6a0f;
+  border-radius: 16px;
+  padding: 32px;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #ffffff;
+}
+.card .label {
+  color: #fd6a0f;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 24px;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+.footer {
+  position: absolute;
+  left: 128px;
+  right: 128px;
+  bottom: 64px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  opacity: 0.7;
+  margin: 0;
+}
+
+section { isolation: isolate; }

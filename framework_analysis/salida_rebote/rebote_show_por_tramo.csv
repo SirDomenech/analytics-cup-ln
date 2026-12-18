@@ -1,0 +1,11 @@
+tramo,cobertura,DRB_pct,tiros_fallados,aviso
+cerca (<10 pies),show,69.6,46,
+cerca (<10 pies),resto,69.7,76,
+media (10-22 pies),show,69.0,29,
+media (10-22 pies),resto,72.7,55,
+media-larga (>22 pies),show,,1,menos de 15 tiros
+media-larga (>22 pies),resto,,0,menos de 15 tiros
+sin dato de posición,show,,0,menos de 15 tiros
+sin dato de posición,resto,,3,menos de 15 tiros
+triple,show,69.0,84,
+triple,resto,78.8,113,

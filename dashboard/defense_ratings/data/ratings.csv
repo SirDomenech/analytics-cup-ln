@@ -1,0 +1,210 @@
+playerId,player,team,position,role,role_name,actions,first_failures,first_failure_rate,ci_low,ci_high,role_avg_rate,rating,status,adjusted_rate
+P121,Player 121,Team A,,BD,Ball defender,12,0,0.0,0.0,24.3,9.1,5,official,4.1
+P042,Player 042,Team H,,BD,Ball defender,32,1,3.1,0.6,15.7,9.1,5,official,4.5
+P020,Player 020,Team P,,BD,Ball defender,10,0,0.0,0.0,27.8,9.1,5,official,4.6
+P036,Player 036,Team D,,BD,Ball defender,10,0,0.0,0.0,27.8,9.1,5,official,4.6
+P043,Player 043,Team K,,BD,Ball defender,10,0,0.0,0.0,27.8,9.1,5,official,4.6
+P050,Player 050,Team O,,BD,Ball defender,10,0,0.0,0.0,27.8,9.1,5,official,4.6
+P103,Player 103,Team Q,,BD,Ball defender,10,0,0.0,0.0,27.8,9.1,5,official,4.6
+P017,Player 017,Team N,,BD,Ball defender,8,0,0.0,0.0,32.4,9.1,3,indicative,5.1
+P135,Player 135,Team J,,BD,Ball defender,8,0,0.0,0.0,32.4,9.1,3,indicative,5.1
+P005,Player 005,Team C,,BD,Ball defender,7,0,0.0,0.0,35.4,9.1,3,indicative,5.4
+P083,Player 083,Team M,,BD,Ball defender,7,0,0.0,0.0,35.4,9.1,3,indicative,5.4
+P136,Player 136,Team J,,BD,Ball defender,7,0,0.0,0.0,35.4,9.1,3,indicative,5.4
+P138,Player 138,Team B,,BD,Ball defender,7,0,0.0,0.0,35.4,9.1,3,indicative,5.4
+P065,Player 065,Team G,,BD,Ball defender,6,0,0.0,0.0,39.0,9.1,3,indicative,5.7
+P096,Player 096,Team F,,BD,Ball defender,6,0,0.0,0.0,39.0,9.1,3,indicative,5.7
+P132,Player 132,Team N,,BD,Ball defender,6,0,0.0,0.0,39.0,9.1,3,indicative,5.7
+P004,Player 004,Team G,,BD,Ball defender,5,0,0.0,0.0,43.4,9.1,3,indicative,6.1
+P028,Player 028,Team P,,BD,Ball defender,5,0,0.0,0.0,43.4,9.1,3,indicative,6.1
+P107,Player 107,Team K,,BD,Ball defender,5,0,0.0,0.0,43.4,9.1,3,indicative,6.1
+P112,Player 112,Team B,,BD,Ball defender,5,0,0.0,0.0,43.4,9.1,3,indicative,6.1
+P116,Player 116,Team C,,BD,Ball defender,5,0,0.0,0.0,43.4,9.1,3,indicative,6.1
+P139,Player 139,Team K,,BD,Ball defender,5,0,0.0,0.0,43.4,9.1,3,indicative,6.1
+P075,Player 075,Team L,,BD,Ball defender,17,1,5.9,1.0,27.0,9.1,3,official,7.1
+P062,Player 062,Team D,,BD,Ball defender,11,1,9.1,1.6,37.7,9.1,3,official,9.1
+P076,Player 076,Team L,,BD,Ball defender,11,1,9.1,1.6,37.7,9.1,3,official,9.1
+P130,Player 130,Team H,,BD,Ball defender,11,1,9.1,1.6,37.7,9.1,3,official,9.1
+P087,Player 087,Team N,,BD,Ball defender,10,1,10.0,1.8,40.4,9.1,2,official,9.6
+P032,Player 032,Team O,,BD,Ball defender,9,1,11.1,2.0,43.5,9.1,2,indicative,10.1
+P007,Player 007,Team N,,BD,Ball defender,8,1,12.5,2.2,47.1,9.1,2,indicative,10.6
+P048,Player 048,Team P,,BD,Ball defender,8,1,12.5,2.2,47.1,9.1,2,indicative,10.6
+P057,Player 057,Team C,,BD,Ball defender,8,1,12.5,2.2,47.1,9.1,2,indicative,10.6
+P106,Player 106,Team E,,BD,Ball defender,7,1,14.3,2.6,51.3,9.1,2,indicative,11.2
+P006,Player 006,Team G,,BD,Ball defender,6,1,16.7,3.0,56.4,9.1,2,indicative,11.9
+P019,Player 019,Team C,,BD,Ball defender,6,1,16.7,3.0,56.4,9.1,2,indicative,11.9
+P030,Player 030,Team J,,BD,Ball defender,6,1,16.7,3.0,56.4,9.1,2,indicative,11.9
+P047,Player 047,Team I,,BD,Ball defender,6,1,16.7,3.0,56.4,9.1,2,indicative,11.9
+P122,Player 122,Team A,,BD,Ball defender,6,1,16.7,3.0,56.4,9.1,2,indicative,11.9
+P133,Player 133,Team A,,BD,Ball defender,6,1,16.7,3.0,56.4,9.1,2,indicative,11.9
+P063,Player 063,Team L,,BD,Ball defender,29,4,13.8,5.5,30.6,9.1,2,official,12.6
+P046,Player 046,Team M,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P072,Player 072,Team I,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P095,Player 095,Team P,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P098,Player 098,Team F,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P104,Player 104,Team E,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P128,Player 128,Team H,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P137,Player 137,Team N,,BD,Ball defender,5,1,20.0,3.6,62.4,9.1,1,indicative,12.7
+P101,Player 101,Team Q,,BD,Ball defender,20,3,15.0,5.2,36.0,9.1,1,official,13.0
+P003,Player 003,Team K,,BD,Ball defender,12,2,16.7,4.7,44.8,9.1,1,official,13.2
+P008,Player 008,Team Q,,BD,Ball defender,10,2,20.0,5.7,51.0,9.1,1,official,14.6
+P024,Player 024,Team F,,BD,Ball defender,7,2,28.6,8.2,64.1,9.1,1,indicative,17.1
+P038,Player 038,Team L,,BD,Ball defender,7,2,28.6,8.2,64.1,9.1,1,indicative,17.1
+P124,Player 124,Team D,,BD,Ball defender,7,2,28.6,8.2,64.1,9.1,1,indicative,17.1
+P037,Player 037,Team D,,BD,Ball defender,6,2,33.3,9.7,70.0,9.1,1,indicative,18.2
+P113,Player 113,Team B,,BD,Ball defender,6,2,33.3,9.7,70.0,9.1,1,indicative,18.2
+P039,Player 039,Team I,,BD,Ball defender,5,2,40.0,11.8,76.9,9.1,1,indicative,19.4
+P110,Player 110,Team K,,BD,Ball defender,9,3,33.3,12.1,64.6,9.1,1,indicative,20.6
+P078,Player 078,Team L,,GK,Goalkeeper,23,0,0.0,0.0,14.3,5.9,5,official,1.8
+P100,Player 100,Team Q,,GK,Goalkeeper,16,0,0.0,0.0,19.4,5.9,5,official,2.3
+P053,Player 053,Team H,,GK,Goalkeeper,14,0,0.0,0.0,21.5,5.9,4,official,2.5
+P064,Player 064,Team L,,GK,Goalkeeper,14,0,0.0,0.0,21.5,5.9,4,official,2.5
+P125,Player 125,Team D,,GK,Goalkeeper,10,0,0.0,0.0,27.8,5.9,3,official,2.9
+P027,Player 027,Team Q,,GK,Goalkeeper,9,0,0.0,0.0,29.9,5.9,3,indicative,3.1
+P056,Player 056,Team K,,GK,Goalkeeper,9,0,0.0,0.0,29.9,5.9,3,indicative,3.1
+P023,Player 023,Team N,,GK,Goalkeeper,8,0,0.0,0.0,32.4,5.9,3,indicative,3.3
+P094,Player 094,Team P,,GK,Goalkeeper,8,0,0.0,0.0,32.4,5.9,3,indicative,3.3
+P001,Player 001,Team Q,,GK,Goalkeeper,7,0,0.0,0.0,35.4,5.9,3,indicative,3.5
+P051,Player 051,Team F,,GK,Goalkeeper,7,0,0.0,0.0,35.4,5.9,3,indicative,3.5
+P054,Player 054,Team N,,GK,Goalkeeper,7,0,0.0,0.0,35.4,5.9,3,indicative,3.5
+P099,Player 099,Team Q,,GK,Goalkeeper,7,0,0.0,0.0,35.4,5.9,3,indicative,3.5
+P038,Player 038,Team L,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P043,Player 043,Team K,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P068,Player 068,Team G,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P072,Player 072,Team I,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P082,Player 082,Team M,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P092,Player 092,Team P,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P114,Player 114,Team B,,GK,Goalkeeper,6,0,0.0,0.0,39.0,5.9,3,indicative,3.7
+P012,Player 012,Team A,,GK,Goalkeeper,5,0,0.0,0.0,43.4,5.9,3,indicative,3.9
+P013,Player 013,Team B,,GK,Goalkeeper,5,0,0.0,0.0,43.4,5.9,3,indicative,3.9
+P016,Player 016,Team F,,GK,Goalkeeper,5,0,0.0,0.0,43.4,5.9,3,indicative,3.9
+P045,Player 045,Team O,,GK,Goalkeeper,5,0,0.0,0.0,43.4,5.9,3,indicative,3.9
+P058,Player 058,Team A,,GK,Goalkeeper,5,0,0.0,0.0,43.4,5.9,3,indicative,3.9
+P128,Player 128,Team H,,GK,Goalkeeper,21,1,4.8,0.8,22.7,5.9,3,official,5.1
+P002,Player 002,Team C,,GK,Goalkeeper,11,1,9.1,1.6,37.7,5.9,2,official,7.6
+P079,Player 079,Team L,,GK,Goalkeeper,11,1,9.1,1.6,37.7,5.9,2,official,7.6
+P089,Player 089,Team N,,GK,Goalkeeper,10,1,10.0,1.8,40.4,5.9,1,official,7.9
+P011,Player 011,Team P,,GK,Goalkeeper,8,1,12.5,2.2,47.1,5.9,1,indicative,8.8
+P123,Player 123,Team D,,GK,Goalkeeper,8,1,12.5,2.2,47.1,5.9,1,indicative,8.8
+P126,Player 126,Team D,,GK,Goalkeeper,8,1,12.5,2.2,47.1,5.9,1,indicative,8.8
+P108,Player 108,Team K,,GK,Goalkeeper,7,1,14.3,2.6,51.3,5.9,1,indicative,9.4
+P052,Player 052,Team J,,GK,Goalkeeper,6,1,16.7,3.0,56.4,5.9,1,indicative,9.9
+P033,Player 033,Team O,,GK,Goalkeeper,5,1,20.0,3.6,62.4,5.9,1,indicative,10.6
+P062,Player 062,Team D,,GK,Goalkeeper,5,1,20.0,3.6,62.4,5.9,1,indicative,10.6
+P113,Player 113,Team B,,GK,Goalkeeper,5,1,20.0,3.6,62.4,5.9,1,indicative,10.6
+P118,Player 118,Team O,,GK,Goalkeeper,5,1,20.0,3.6,62.4,5.9,1,indicative,10.6
+P076,Player 076,Team L,,GK,Goalkeeper,10,2,20.0,5.7,51.0,5.9,1,official,13.0
+P134,Player 134,Team J,,GK,Goalkeeper,6,2,33.3,9.7,70.0,5.9,1,indicative,16.2
+P038,Player 038,Team L,,L,Last,16,0,0.0,0.0,19.4,6.4,5,official,2.5
+P128,Player 128,Team H,,L,Last,16,0,0.0,0.0,19.4,6.4,5,official,2.5
+P064,Player 064,Team L,,L,Last,13,0,0.0,0.0,22.8,6.4,4,official,2.8
+P079,Player 079,Team L,,L,Last,11,0,0.0,0.0,25.9,6.4,4,official,3.0
+P123,Player 123,Team D,,L,Last,11,0,0.0,0.0,25.9,6.4,4,official,3.0
+P078,Player 078,Team L,,L,Last,10,0,0.0,0.0,27.8,6.4,2,official,3.2
+P056,Player 056,Team K,,L,Last,9,0,0.0,0.0,29.9,6.4,2,indicative,3.4
+P028,Player 028,Team P,,L,Last,8,0,0.0,0.0,32.4,6.4,2,indicative,3.6
+P068,Player 068,Team G,,L,Last,8,0,0.0,0.0,32.4,6.4,2,indicative,3.6
+P081,Player 081,Team M,,L,Last,8,0,0.0,0.0,32.4,6.4,2,indicative,3.6
+P103,Player 103,Team Q,,L,Last,8,0,0.0,0.0,32.4,6.4,2,indicative,3.6
+P017,Player 017,Team N,,L,Last,7,0,0.0,0.0,35.4,6.4,2,indicative,3.8
+P020,Player 020,Team P,,L,Last,7,0,0.0,0.0,35.4,6.4,2,indicative,3.8
+P027,Player 027,Team Q,,L,Last,7,0,0.0,0.0,35.4,6.4,2,indicative,3.8
+P089,Player 089,Team N,,L,Last,7,0,0.0,0.0,35.4,6.4,2,indicative,3.8
+P125,Player 125,Team D,,L,Last,7,0,0.0,0.0,35.4,6.4,2,indicative,3.8
+P129,Player 129,Team H,,L,Last,7,0,0.0,0.0,35.4,6.4,2,indicative,3.8
+P005,Player 005,Team C,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P010,Player 010,Team B,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P021,Player 021,Team E,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P063,Player 063,Team L,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P101,Player 101,Team Q,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P110,Player 110,Team K,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P130,Player 130,Team H,,L,Last,6,0,0.0,0.0,39.0,6.4,2,indicative,4.0
+P019,Player 019,Team C,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P032,Player 032,Team O,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P036,Player 036,Team D,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P037,Player 037,Team D,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P040,Player 040,Team Q,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P043,Player 043,Team K,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P054,Player 054,Team N,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P055,Player 055,Team E,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P071,Player 071,Team I,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P114,Player 114,Team B,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P120,Player 120,Team A,,L,Last,5,0,0.0,0.0,43.4,6.4,2,indicative,4.3
+P099,Player 099,Team Q,,L,Last,10,1,10.0,1.8,40.4,6.4,2,official,8.2
+P058,Player 058,Team A,,L,Last,9,1,11.1,2.0,43.5,6.4,2,indicative,8.6
+P076,Player 076,Team L,,L,Last,8,1,12.5,2.2,47.1,6.4,2,indicative,9.1
+P003,Player 003,Team K,,L,Last,6,1,16.7,3.0,56.4,6.4,1,indicative,10.2
+P025,Player 025,Team L,,L,Last,6,1,16.7,3.0,56.4,6.4,1,indicative,10.2
+P084,Player 084,Team M,,L,Last,6,1,16.7,3.0,56.4,6.4,1,indicative,10.2
+P122,Player 122,Team A,,L,Last,6,1,16.7,3.0,56.4,6.4,1,indicative,10.2
+P124,Player 124,Team D,,L,Last,6,1,16.7,3.0,56.4,6.4,1,indicative,10.2
+P134,Player 134,Team J,,L,Last,6,1,16.7,3.0,56.4,6.4,1,indicative,10.2
+P023,Player 023,Team N,,L,Last,5,1,20.0,3.6,62.4,6.4,1,indicative,10.9
+P029,Player 029,Team F,,L,Last,5,1,20.0,3.6,62.4,6.4,1,indicative,10.9
+P111,Player 111,Team B,,L,Last,5,1,20.0,3.6,62.4,6.4,1,indicative,10.9
+P052,Player 052,Team J,,L,Last,10,2,20.0,5.7,51.0,6.4,1,official,13.2
+P057,Player 057,Team C,,L,Last,7,2,28.6,8.2,64.1,6.4,1,indicative,15.5
+P069,Player 069,Team G,,L,Last,6,2,33.3,9.7,70.0,6.4,1,indicative,16.5
+P053,Player 053,Team H,,L,Last,17,4,23.5,9.6,47.3,6.4,1,official,17.2
+P087,Player 087,Team N,,N,Next,7,0,0.0,0.0,35.4,7.1,5,indicative,4.2
+P129,Player 129,Team H,,N,Next,7,0,0.0,0.0,35.4,7.1,5,indicative,4.2
+P011,Player 011,Team P,,N,Next,6,0,0.0,0.0,39.0,7.1,5,indicative,4.4
+P078,Player 078,Team L,,N,Next,6,0,0.0,0.0,39.0,7.1,5,indicative,4.4
+P094,Player 094,Team P,,N,Next,6,0,0.0,0.0,39.0,7.1,5,indicative,4.4
+P138,Player 138,Team B,,N,Next,6,0,0.0,0.0,39.0,7.1,5,indicative,4.4
+P001,Player 001,Team Q,,N,Next,5,0,0.0,0.0,43.4,7.1,4,indicative,4.7
+P042,Player 042,Team H,,N,Next,5,0,0.0,0.0,43.4,7.1,4,indicative,4.7
+P053,Player 053,Team H,,N,Next,5,0,0.0,0.0,43.4,7.1,4,indicative,4.7
+P102,Player 102,Team Q,,N,Next,5,0,0.0,0.0,43.4,7.1,4,indicative,4.7
+P130,Player 130,Team H,,N,Next,5,0,0.0,0.0,43.4,7.1,4,indicative,4.7
+P103,Player 103,Team Q,,N,Next,10,1,10.0,1.8,40.4,7.1,2,official,8.5
+P038,Player 038,Team L,,N,Next,9,1,11.1,2.0,43.5,7.1,2,indicative,9.0
+P108,Player 108,Team K,,N,Next,6,1,16.7,3.0,56.4,7.1,2,indicative,10.7
+P064,Player 064,Team L,,N,Next,14,2,14.3,4.0,39.9,7.1,1,official,11.3
+P036,Player 036,Team D,,N,Next,5,1,20.0,3.6,62.4,7.1,1,indicative,11.4
+P075,Player 075,Team L,,N,Next,5,1,20.0,3.6,62.4,7.1,1,indicative,11.4
+P125,Player 125,Team D,,N,Next,5,1,20.0,3.6,62.4,7.1,1,indicative,11.4
+P026,Player 026,Team F,,SD,Screener defender,8,0,0.0,0.0,32.4,17.4,5,indicative,9.7
+P102,Player 102,Team Q,,SD,Screener defender,18,1,5.6,1.0,25.8,17.4,5,official,9.8
+P105,Player 105,Team E,,SD,Screener defender,7,0,0.0,0.0,35.4,17.4,5,indicative,10.2
+P059,Player 059,Team E,,SD,Screener defender,6,0,0.0,0.0,39.0,17.4,5,indicative,10.9
+P134,Player 134,Team J,,SD,Screener defender,6,0,0.0,0.0,39.0,17.4,5,indicative,10.9
+P115,Player 115,Team B,,SD,Screener defender,15,1,6.7,1.2,29.8,17.4,5,official,11.0
+P054,Player 054,Team N,,SD,Screener defender,5,0,0.0,0.0,43.4,17.4,5,indicative,11.6
+P015,Player 015,Team K,,SD,Screener defender,22,2,9.1,2.5,27.8,17.4,5,official,11.7
+P034,Player 034,Team P,,SD,Screener defender,12,1,8.3,1.5,35.4,17.4,5,official,12.5
+P127,Player 127,Team H,,SD,Screener defender,28,3,10.7,3.7,27.2,17.4,5,official,12.5
+P091,Player 091,Team N,,SD,Screener defender,19,2,10.5,2.9,31.4,17.4,4,official,12.9
+P093,Player 093,Team P,,SD,Screener defender,11,1,9.1,1.6,37.7,17.4,4,official,13.0
+P097,Player 097,Team F,,SD,Screener defender,11,1,9.1,1.6,37.7,17.4,4,official,13.0
+P009,Player 009,Team A,,SD,Screener defender,10,1,10.0,1.8,40.4,17.4,4,official,13.7
+P120,Player 120,Team A,,SD,Screener defender,10,1,10.0,1.8,40.4,17.4,4,official,13.7
+P086,Player 086,Team M,,SD,Screener defender,9,1,11.1,2.0,43.5,17.4,3,indicative,14.4
+P088,Player 088,Team N,,SD,Screener defender,8,1,12.5,2.2,47.1,17.4,3,indicative,15.2
+P117,Player 117,Team C,,SD,Screener defender,8,1,12.5,2.2,47.1,17.4,3,indicative,15.2
+P022,Player 022,Team H,,SD,Screener defender,7,1,14.3,2.6,51.3,17.4,3,indicative,16.1
+P049,Player 049,Team B,,SD,Screener defender,7,1,14.3,2.6,51.3,17.4,3,indicative,16.1
+P073,Player 073,Team I,,SD,Screener defender,7,1,14.3,2.6,51.3,17.4,3,indicative,16.1
+P119,Player 119,Team A,,SD,Screener defender,6,1,16.7,3.0,56.4,17.4,3,indicative,17.1
+P109,Player 109,Team K,,SD,Screener defender,11,2,18.2,5.1,47.7,17.4,3,official,17.8
+P061,Player 061,Team H,,SD,Screener defender,16,3,18.8,6.6,43.0,17.4,3,official,18.2
+P067,Player 067,Team G,,SD,Screener defender,5,1,20.0,3.6,62.4,17.4,3,indicative,18.3
+P060,Player 060,Team O,,SD,Screener defender,10,2,20.0,5.7,51.0,17.4,3,official,18.7
+P085,Player 085,Team M,,SD,Screener defender,10,2,20.0,5.7,51.0,17.4,3,official,18.7
+P090,Player 090,Team N,,SD,Screener defender,9,2,22.2,6.3,54.7,17.4,2,indicative,19.7
+P014,Player 014,Team D,,SD,Screener defender,19,4,21.1,8.5,43.3,17.4,2,official,19.8
+P074,Player 074,Team L,,SD,Screener defender,33,7,21.2,10.7,37.8,17.4,2,official,20.3
+P035,Player 035,Team J,,SD,Screener defender,8,2,25.0,7.1,59.1,17.4,2,indicative,20.8
+P053,Player 053,Team H,,SD,Screener defender,8,2,25.0,7.1,59.1,17.4,2,indicative,20.8
+P066,Player 066,Team G,,SD,Screener defender,8,2,25.0,7.1,59.1,17.4,2,indicative,20.8
+P019,Player 019,Team C,,SD,Screener defender,7,2,28.6,8.2,64.1,17.4,2,indicative,22.0
+P100,Player 100,Team Q,,SD,Screener defender,7,2,28.6,8.2,64.1,17.4,2,indicative,22.0
+P077,Player 077,Team L,,SD,Screener defender,20,5,25.0,11.2,46.9,17.4,2,official,22.5
+P070,Player 070,Team I,,SD,Screener defender,10,3,30.0,10.8,60.3,17.4,1,official,23.7
+P031,Player 031,Team J,,SD,Screener defender,5,2,40.0,11.8,76.9,17.4,1,indicative,24.9
+P080,Player 080,Team L,,SD,Screener defender,17,5,29.4,13.3,53.1,17.4,1,official,25.0
+P131,Player 131,Team C,,SD,Screener defender,8,3,37.5,13.7,69.4,17.4,1,indicative,26.3
+P018,Player 018,Team Q,,SD,Screener defender,15,5,33.3,15.2,58.3,17.4,1,official,27.0
+P044,Player 044,Team O,,SD,Screener defender,5,3,60.0,23.1,88.2,17.4,1,indicative,31.6
+P041,Player 041,Team D,,SD,Screener defender,19,9,47.4,27.3,68.3,17.4,1,official,37.0
+P108,Player 108,Team K,,SD,Screener defender,8,5,62.5,30.6,86.3,17.4,1,indicative,37.4

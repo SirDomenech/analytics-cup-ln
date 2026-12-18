@@ -1,0 +1,1798 @@
+playerId,role,game,pick,first_failure,motive,outcome
+P076,BD,191313,pick-191313-1-0,no,,shot made
+P074,SD,191313,pick-191313-1-0,no,,shot made
+P064,GK,191313,pick-191313-1-0,no,,shot made
+P078,L,191313,pick-191313-1-0,no,,shot made
+P042,BD,191313,pick-191313-1-2,no,,no final result
+P061,SD,191313,pick-191313-1-2,no,,no final result
+P053,GK,191313,pick-191313-1-2,no,,no final result
+P063,BD,191313,pick-191313-1-8,yes,Phase 1: clean pass to the screener,shot made
+P074,SD,191313,pick-191313-1-8,no,,shot made
+P064,GK,191313,pick-191313-1-8,no,,shot made
+P076,L,191313,pick-191313-1-8,no,,shot made
+P063,BD,191313,pick-191313-1-10,no,,no final result
+P074,SD,191313,pick-191313-1-10,no,,no final result
+P064,N,191313,pick-191313-1-10,yes,Phase 1: direct pass to the corner,no final result
+P078,GK,191313,pick-191313-1-10,no,,no final result
+P076,L,191313,pick-191313-1-10,no,,no final result
+P076,BD,191313,pick-191313-1-12,no,,no final result
+P074,SD,191313,pick-191313-1-12,no,,no final result
+P079,GK,191313,pick-191313-1-12,no,,no final result
+P078,L,191313,pick-191313-1-12,no,,no final result
+P075,BD,191313,pick-191313-1-17,no,,no final result
+P080,SD,191313,pick-191313-1-17,yes,Phase 2: screener receives alone,no final result
+P038,N,191313,pick-191313-1-17,no,,no final result
+P078,GK,191313,pick-191313-1-17,no,,no final result
+P079,L,191313,pick-191313-1-17,no,,no final result
+P128,BD,191313,pick-191313-1-21,yes,Phase 1: clean pass to the screener,shot made
+P127,SD,191313,pick-191313-1-21,no,,shot made
+P053,GK,191313,pick-191313-1-21,no,,shot made
+P130,L,191313,pick-191313-1-21,no,,shot made
+P038,BD,191313,pick-191313-1-27,no,,shot made
+P080,SD,191313,pick-191313-1-27,no,,shot made
+P079,GK,191313,pick-191313-1-27,no,,shot made
+P075,BD,191313,pick-191313-1-28,no,,no final result
+P080,SD,191313,pick-191313-1-28,no,,no final result
+P079,GK,191313,pick-191313-1-28,no,,no final result
+P080,SD,191313,pick-191313-1-30,yes,Closing Phase 1: triangle with the screener,no final result
+P075,N,191313,pick-191313-1-30,no,,no final result
+P079,GK,191313,pick-191313-1-30,no,,no final result
+P038,L,191313,pick-191313-1-30,no,,no final result
+P061,SD,191313,pick-191313-2-34,no,,no final result
+P130,N,191313,pick-191313-2-34,no,,no final result
+P053,GK,191313,pick-191313-2-34,no,,no final result
+P128,L,191313,pick-191313-2-34,no,,no final result
+P038,BD,191313,pick-191313-2-36,no,,shot made
+P080,SD,191313,pick-191313-2-36,no,,shot made
+P075,N,191313,pick-191313-2-36,no,,shot made
+P079,L,191313,pick-191313-2-36,no,,shot made
+P061,SD,191313,pick-191313-2-37,no,,no final result
+P053,N,191313,pick-191313-2-37,no,,no final result
+P128,GK,191313,pick-191313-2-37,no,,no final result
+P130,L,191313,pick-191313-2-37,no,,no final result
+P076,BD,191313,pick-191313-2-46,no,,no final result
+P074,SD,191313,pick-191313-2-46,no,,no final result
+P038,L,191313,pick-191313-2-46,no,,no final result
+P130,BD,191313,pick-191313-2-47,no,,no final result
+P053,SD,191313,pick-191313-2-47,no,,no final result
+P128,L,191313,pick-191313-2-47,no,,no final result
+P076,BD,191313,pick-191313-2-50,no,,no final result
+P074,SD,191313,pick-191313-2-50,no,,no final result
+P078,GK,191313,pick-191313-2-50,no,,no final result
+P079,L,191313,pick-191313-2-50,no,,no final result
+P076,BD,191313,pick-191313-2-52,no,,offensive rebound
+P074,SD,191313,pick-191313-2-52,no,,offensive rebound
+P079,GK,191313,pick-191313-2-52,no,,offensive rebound
+P078,L,191313,pick-191313-2-52,no,,offensive rebound
+P080,SD,191313,pick-191313-2-56,no,,foul on the shot
+P079,L,191313,pick-191313-2-56,no,,foul on the shot
+P127,SD,191313,pick-191313-2-68,no,,no final result
+P130,N,191313,pick-191313-2-68,no,,no final result
+P128,GK,191313,pick-191313-2-68,no,,no final result
+P129,L,191313,pick-191313-2-68,no,,no final result
+P130,BD,191313,pick-191313-2-69,no,,defensive rebound
+P128,GK,191313,pick-191313-2-69,no,,defensive rebound
+P061,SD,191313,pick-191313-3-72,no,,defensive rebound
+P128,GK,191313,pick-191313-3-72,no,,defensive rebound
+P053,L,191313,pick-191313-3-72,no,,defensive rebound
+P074,SD,191313,pick-191313-3-73,no,,shot made
+P076,GK,191313,pick-191313-3-73,yes,Closing Phase 1: pass to the corner with no Next,shot made
+P064,L,191313,pick-191313-3-73,no,,shot made
+P063,BD,191313,pick-191313-3-78,no,,shot made
+P074,SD,191313,pick-191313-3-78,yes,Closing Phase 1: triangle with the screener,shot made
+P064,GK,191313,pick-191313-3-78,no,,shot made
+P078,L,191313,pick-191313-3-78,no,,shot made
+P128,BD,191313,pick-191313-3-80,no,,no final result
+P053,SD,191313,pick-191313-3-80,no,,no final result
+P063,BD,191313,pick-191313-3-83,no,,shot made
+P074,SD,191313,pick-191313-3-83,yes,Phase 1: ball handler turns the corner and attacks,shot made
+P038,N,191313,pick-191313-3-83,no,,shot made
+P064,GK,191313,pick-191313-3-83,no,,shot made
+P076,L,191313,pick-191313-3-83,no,,shot made
+P042,BD,191313,pick-191313-3-84,no,,no final result
+P061,SD,191313,pick-191313-3-84,no,,no final result
+P053,N,191313,pick-191313-3-84,no,,no final result
+P128,L,191313,pick-191313-3-84,no,,no final result
+P042,BD,191313,pick-191313-3-85,no,,no final result
+P061,SD,191313,pick-191313-3-85,no,,no final result
+P128,L,191313,pick-191313-3-85,no,,no final result
+P063,BD,191313,pick-191313-3-87,no,,no final result
+P074,SD,191313,pick-191313-3-87,no,,no final result
+P064,GK,191313,pick-191313-3-87,no,,no final result
+P038,L,191313,pick-191313-3-87,no,,no final result
+P063,BD,191313,pick-191313-3-88,yes,Phase 1: clean pass to the screener,defensive rebound
+P074,SD,191313,pick-191313-3-88,no,,defensive rebound
+P038,GK,191313,pick-191313-3-88,no,,defensive rebound
+P064,L,191313,pick-191313-3-88,no,,defensive rebound
+P080,SD,191313,pick-191313-3-89,no,,no final result
+P075,N,191313,pick-191313-3-89,no,,no final result
+P064,GK,191313,pick-191313-3-89,no,,no final result
+P038,L,191313,pick-191313-3-89,no,,no final result
+P130,BD,191313,pick-191313-3-93,yes,Phase 1: clean pass to the screener,shot made
+P127,SD,191313,pick-191313-3-93,no,,shot made
+P129,N,191313,pick-191313-3-93,no,,shot made
+P128,GK,191313,pick-191313-3-93,no,,shot made
+P130,BD,191313,pick-191313-3-95,no,,no final result
+P127,SD,191313,pick-191313-3-95,no,,no final result
+P130,BD,191313,pick-191313-3-96,no,,shot made
+P127,SD,191313,pick-191313-3-96,no,,shot made
+P129,N,191313,pick-191313-3-96,no,,shot made
+P080,SD,191313,pick-191313-3-99,no,,no final result
+P075,N,191313,pick-191313-3-99,no,,no final result
+P038,GK,191313,pick-191313-3-99,no,,no final result
+P079,L,191313,pick-191313-3-99,no,,no final result
+P130,BD,191313,pick-191313-3-102,no,,shot made
+P127,SD,191313,pick-191313-3-102,no,,shot made
+P075,BD,191313,pick-191313-3-103,yes,Phase 1: clean pass to the screener,shot made
+P074,SD,191313,pick-191313-3-103,no,,shot made
+P079,GK,191313,pick-191313-3-103,no,,shot made
+P038,L,191313,pick-191313-3-103,no,,shot made
+P061,SD,191313,pick-191313-4-105,no,,no final result
+P130,N,191313,pick-191313-4-105,no,,no final result
+P053,L,191313,pick-191313-4-105,yes,Closing Phase 1: pass-behind receiver shoots,no final result
+P075,BD,191313,pick-191313-4-107,no,,shot made
+P074,SD,191313,pick-191313-4-107,no,,shot made
+P038,GK,191313,pick-191313-4-107,no,,shot made
+P064,L,191313,pick-191313-4-107,no,,shot made
+P074,SD,191313,pick-191313-4-109,no,,foul on the shot
+P075,N,191313,pick-191313-4-109,yes,"Phase 2: loses the 1-on-1, his man touches the paint",foul on the shot
+P064,GK,191313,pick-191313-4-109,no,,foul on the shot
+P038,L,191313,pick-191313-4-109,no,,foul on the shot
+P075,BD,191313,pick-191313-4-112,no,,shot made
+P074,SD,191313,pick-191313-4-112,no,,shot made
+P064,N,191313,pick-191313-4-112,yes,"Phase 2: loses the 1-on-1, his man touches the paint",shot made
+P078,GK,191313,pick-191313-4-112,no,,shot made
+P038,L,191313,pick-191313-4-112,no,,shot made
+P061,SD,191313,pick-191313-4-114,no,,shot made
+P129,N,191313,pick-191313-4-114,no,,shot made
+P130,L,191313,pick-191313-4-114,no,,shot made
+P061,SD,191313,pick-191313-4-116,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P129,N,191313,pick-191313-4-116,no,,defensive rebound
+P053,GK,191313,pick-191313-4-116,no,,defensive rebound
+P130,L,191313,pick-191313-4-116,no,,defensive rebound
+P075,BD,191313,pick-191313-4-117,no,,no final result
+P080,SD,191313,pick-191313-4-117,no,,no final result
+P038,N,191313,pick-191313-4-117,no,,no final result
+P064,GK,191313,pick-191313-4-117,no,,no final result
+P078,L,191313,pick-191313-4-117,no,,no final result
+P042,BD,191313,pick-191313-4-119,no,,offensive rebound
+P061,SD,191313,pick-191313-4-119,yes,"Closing Phase 1: screen broken, ball handler shoots",offensive rebound
+P053,L,191313,pick-191313-4-119,no,,offensive rebound
+P042,BD,191313,pick-191313-4-121,no,,shot made
+P053,SD,191313,pick-191313-4-121,yes,Phase 2: screener's defender does not recover in time,shot made
+P128,L,191313,pick-191313-4-121,no,,shot made
+P063,BD,191313,pick-191313-4-122,no,,no final result
+P080,SD,191313,pick-191313-4-122,no,,no final result
+P078,GK,191313,pick-191313-4-122,no,,no final result
+P064,L,191313,pick-191313-4-122,no,,no final result
+P042,BD,191313,pick-191313-4-124,no,,no final result
+P053,SD,191313,pick-191313-4-124,no,,no final result
+P128,L,191313,pick-191313-4-124,no,,no final result
+P128,BD,191313,pick-191313-4-130,no,,shot made
+P061,SD,191313,pick-191313-4-130,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P042,N,191313,pick-191313-4-130,no,,shot made
+P053,L,191313,pick-191313-4-130,no,,shot made
+P063,BD,191313,pick-191313-4-131,no,,no final result
+P038,N,191313,pick-191313-4-131,no,,no final result
+P078,L,191313,pick-191313-4-131,no,,no final result
+P063,BD,191313,pick-191313-4-132,no,,no final result
+P074,SD,191313,pick-191313-4-132,yes,Closing Phase 1: triangle with the screener,no final result
+P064,N,191313,pick-191313-4-132,no,,no final result
+P078,GK,191313,pick-191313-4-132,no,,no final result
+P038,L,191313,pick-191313-4-132,no,,no final result
+P038,BD,191313,pick-191313-4-133,yes,Phase 1: clean pass to the screener,shot made
+P074,SD,191313,pick-191313-4-133,no,,shot made
+P064,N,191313,pick-191313-4-133,no,,shot made
+P078,GK,191313,pick-191313-4-133,no,,shot made
+P063,L,191313,pick-191313-4-133,no,,shot made
+P042,BD,191313,pick-191313-4-134,no,,no final result
+P061,SD,191313,pick-191313-4-134,no,,no final result
+P053,N,191313,pick-191313-4-134,no,,no final result
+P128,L,191313,pick-191313-4-134,no,,no final result
+P130,BD,191313,pick-191313-4-135,no,,no final result
+P061,SD,191313,pick-191313-4-135,no,,no final result
+P042,N,191313,pick-191313-4-135,no,,no final result
+P053,GK,191313,pick-191313-4-135,no,,no final result
+P128,L,191313,pick-191313-4-135,no,,no final result
+P063,BD,191313,pick-191313-4-136,no,,no rebound recorded
+P074,SD,191313,pick-191313-4-136,yes,Phase 2: screener receives alone,no rebound recorded
+P038,N,191313,pick-191313-4-136,no,,no rebound recorded
+P078,GK,191313,pick-191313-4-136,no,,no rebound recorded
+P064,L,191313,pick-191313-4-136,no,,no rebound recorded
+P042,BD,191313,pick-191313-4-137,no,,no final result
+P061,SD,191313,pick-191313-4-137,no,,no final result
+P053,N,191313,pick-191313-4-137,no,,no final result
+P128,L,191313,pick-191313-4-137,no,,no final result
+P038,BD,191313,pick-191313-4-140,no,,shot made
+P074,SD,191313,pick-191313-4-140,yes,Phase 2: screener rolls after his defender recovers,shot made
+P078,GK,191313,pick-191313-4-140,no,,shot made
+P063,L,191313,pick-191313-4-140,no,,shot made
+P042,BD,191313,pick-191313-4-141,no,,no final result
+P061,SD,191313,pick-191313-4-141,no,,no final result
+P053,GK,191313,pick-191313-4-141,no,,no final result
+P130,L,191313,pick-191313-4-141,no,,no final result
+P042,BD,191313,pick-191313-4-142,no,,defensive rebound
+P061,SD,191313,pick-191313-4-142,no,,defensive rebound
+P053,L,191313,pick-191313-4-142,no,,defensive rebound
+P038,BD,191313,pick-191313-4-143,yes,Phase 1: clean pass to the screener,no final result
+P080,SD,191313,pick-191313-4-143,no,,no final result
+P078,N,191313,pick-191313-4-143,no,,no final result
+P064,GK,191313,pick-191313-4-143,no,,no final result
+P063,L,191313,pick-191313-4-143,no,,no final result
+P110,BD,114086,pick-114086-1-0,yes,Phase 1: clean pass to the screener,offensive rebound
+P109,SD,114086,pick-114086-1-0,no,,offensive rebound
+P056,L,114086,pick-114086-1-0,no,,offensive rebound
+P024,BD,114086,pick-114086-1-2,no,,no final result
+P097,SD,114086,pick-114086-1-2,yes,Closing Phase 1: triangle with the screener,no final result
+P097,SD,114086,pick-114086-1-3,no,,defensive rebound
+P003,BD,114086,pick-114086-1-5,no,,defensive rebound
+P109,SD,114086,pick-114086-1-5,yes,Phase 2: screener receives alone,defensive rebound
+P056,GK,114086,pick-114086-1-5,no,,defensive rebound
+P110,L,114086,pick-114086-1-5,no,,defensive rebound
+P097,SD,114086,pick-114086-1-6,no,,defensive rebound
+P003,BD,114086,pick-114086-1-8,yes,Phase 1: clean pass to the screener,foul on the shot
+P109,SD,114086,pick-114086-1-8,no,,foul on the shot
+P110,L,114086,pick-114086-1-8,no,,foul on the shot
+P024,BD,114086,pick-114086-1-10,yes,Phase 1: clean pass to the screener,no final result
+P097,SD,114086,pick-114086-1-10,no,,no final result
+P029,L,114086,pick-114086-1-10,no,,no final result
+P107,BD,114086,pick-114086-1-13,no,,offensive rebound
+P003,L,114086,pick-114086-1-13,no,,offensive rebound
+P003,BD,114086,pick-114086-1-16,no,,foul on the shot
+P015,SD,114086,pick-114086-1-16,no,,foul on the shot
+P107,BD,114086,pick-114086-1-19,no,,shot made
+P015,SD,114086,pick-114086-1-19,no,,shot made
+P056,GK,114086,pick-114086-1-19,no,,shot made
+P107,BD,114086,pick-114086-1-22,no,,defensive rebound
+P108,SD,114086,pick-114086-1-22,no,,defensive rebound
+P043,L,114086,pick-114086-1-22,no,,defensive rebound
+P098,BD,114086,pick-114086-1-25,yes,Phase 1: clean pass to the screener,no final result
+P026,SD,114086,pick-114086-1-25,no,,no final result
+P016,GK,114086,pick-114086-1-25,no,,no final result
+P026,SD,114086,pick-114086-1-26,no,,no final result
+P016,GK,114086,pick-114086-1-26,no,,no final result
+P108,SD,114086,pick-114086-1-28,yes,Phase 2: screener's defender does not recover in time,no final result
+P043,L,114086,pick-114086-1-28,no,,no final result
+P043,BD,114086,pick-114086-1-29,no,,shot made
+P015,SD,114086,pick-114086-1-29,no,,shot made
+P108,N,114086,pick-114086-1-29,no,,shot made
+P098,BD,114086,pick-114086-1-33,no,,no final result
+P026,SD,114086,pick-114086-1-33,no,,no final result
+P051,GK,114086,pick-114086-1-33,no,,no final result
+P096,BD,114086,pick-114086-1-34,no,,no final result
+P026,SD,114086,pick-114086-1-34,no,,no final result
+P051,GK,114086,pick-114086-1-34,no,,no final result
+P096,BD,114086,pick-114086-1-36,no,,shot made
+P026,SD,114086,pick-114086-1-36,no,,shot made
+P051,GK,114086,pick-114086-1-36,no,,shot made
+P098,BD,114086,pick-114086-1-41,no,,no final result
+P051,GK,114086,pick-114086-1-41,no,,no final result
+P043,BD,114086,pick-114086-2-44,no,,offensive rebound
+P015,SD,114086,pick-114086-2-44,no,,offensive rebound
+P056,GK,114086,pick-114086-2-44,no,,offensive rebound
+P029,L,114086,pick-114086-2-45,no,,shot made
+P139,BD,114086,pick-114086-2-46,no,,shot made
+P015,SD,114086,pick-114086-2-46,yes,Phase 2: screener receives alone,shot made
+P043,GK,114086,pick-114086-2-46,no,,shot made
+P139,BD,114086,pick-114086-2-48,no,,no final result
+P015,SD,114086,pick-114086-2-48,no,,no final result
+P056,GK,114086,pick-114086-2-48,no,,no final result
+P043,L,114086,pick-114086-2-48,no,,no final result
+P043,BD,114086,pick-114086-2-49,no,,no final result
+P015,SD,114086,pick-114086-2-49,no,,no final result
+P056,L,114086,pick-114086-2-49,no,,no final result
+P003,BD,114086,pick-114086-2-51,no,,defensive rebound
+P015,SD,114086,pick-114086-2-51,no,,defensive rebound
+P056,GK,114086,pick-114086-2-51,no,,defensive rebound
+P096,BD,114086,pick-114086-2-55,no,,no final result
+P097,SD,114086,pick-114086-2-55,no,,no final result
+P016,GK,114086,pick-114086-2-55,no,,no final result
+P024,BD,114086,pick-114086-2-57,yes,Phase 1: clean pass to the screener,defensive rebound
+P097,SD,114086,pick-114086-2-57,no,,defensive rebound
+P051,GK,114086,pick-114086-2-57,no,,defensive rebound
+P015,SD,114086,pick-114086-2-58,no,,no final result
+P108,GK,114086,pick-114086-2-58,no,,no final result
+P003,L,114086,pick-114086-2-58,no,,no final result
+P015,SD,114086,pick-114086-2-59,no,,defensive rebound
+P043,BD,114086,pick-114086-2-61,no,,foul on the shot
+P109,SD,114086,pick-114086-2-61,no,,foul on the shot
+P096,BD,114086,pick-114086-2-62,no,,defensive rebound
+P026,SD,114086,pick-114086-2-62,no,,defensive rebound
+P003,BD,114086,pick-114086-2-63,no,,no final result
+P108,SD,114086,pick-114086-2-63,yes,Phase 2: screener receives alone,no final result
+P043,GK,114086,pick-114086-2-63,no,,no final result
+P110,L,114086,pick-114086-2-63,no,,no final result
+P003,BD,114086,pick-114086-2-64,no,,defensive rebound
+P108,SD,114086,pick-114086-2-64,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P043,L,114086,pick-114086-2-64,no,,defensive rebound
+P110,BD,114086,pick-114086-2-68,no,,no final result
+P015,SD,114086,pick-114086-2-68,no,,no final result
+P108,GK,114086,pick-114086-2-68,no,,no final result
+P003,L,114086,pick-114086-2-68,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P043,BD,114086,pick-114086-2-72,no,,no final result
+P108,SD,114086,pick-114086-2-72,no,,no final result
+P110,BD,114086,pick-114086-2-73,no,,no final result
+P015,SD,114086,pick-114086-2-73,no,,no final result
+P108,GK,114086,pick-114086-2-73,no,,no final result
+P003,L,114086,pick-114086-2-73,no,,no final result
+P098,BD,114086,pick-114086-2-75,no,,defensive rebound
+P026,SD,114086,pick-114086-2-75,no,,defensive rebound
+P110,BD,114086,pick-114086-2-76,no,,no final result
+P015,SD,114086,pick-114086-2-76,no,,no final result
+P043,GK,114086,pick-114086-2-76,no,,no final result
+P003,BD,114086,pick-114086-2-77,no,,shot made
+P015,SD,114086,pick-114086-2-77,yes,Phase 2: screener receives alone,shot made
+P056,L,114086,pick-114086-2-77,no,,shot made
+P110,BD,114086,pick-114086-3-78,yes,Phase 1: clean pass to the screener,shot made
+P015,SD,114086,pick-114086-3-78,no,,shot made
+P108,GK,114086,pick-114086-3-78,no,,shot made
+P056,L,114086,pick-114086-3-78,no,,shot made
+P024,BD,114086,pick-114086-3-79,no,,no final result
+P097,SD,114086,pick-114086-3-79,no,,no final result
+P029,L,114086,pick-114086-3-79,no,,no final result
+P024,BD,114086,pick-114086-3-80,no,,shot made
+P097,SD,114086,pick-114086-3-80,no,,shot made
+P029,L,114086,pick-114086-3-80,yes,"Phase 2: loses the 1-on-1, his man touches the paint",shot made
+P110,BD,114086,pick-114086-3-83,yes,Phase 1: clean pass to the screener,shot made
+P015,SD,114086,pick-114086-3-83,no,,shot made
+P108,GK,114086,pick-114086-3-83,no,,shot made
+P003,L,114086,pick-114086-3-83,no,,shot made
+P024,BD,114086,pick-114086-3-84,no,,shot made
+P003,BD,114086,pick-114086-3-85,no,,foul on the shot
+P015,SD,114086,pick-114086-3-85,no,,foul on the shot
+P108,N,114086,pick-114086-3-85,yes,"Phase 2: loses the 1-on-1, his man touches the paint",foul on the shot
+P056,GK,114086,pick-114086-3-85,no,,foul on the shot
+P110,L,114086,pick-114086-3-85,no,,foul on the shot
+P029,L,114086,pick-114086-3-87,no,,shot made
+P003,BD,114086,pick-114086-3-89,yes,Phase 1: clean pass to the screener,offensive rebound
+P015,SD,114086,pick-114086-3-89,no,,offensive rebound
+P056,L,114086,pick-114086-3-89,no,,offensive rebound
+P003,BD,114086,pick-114086-3-90,no,,shot made
+P015,SD,114086,pick-114086-3-90,no,,shot made
+P096,BD,114086,pick-114086-3-93,no,,offensive rebound
+P026,SD,114086,pick-114086-3-93,no,,offensive rebound
+P051,GK,114086,pick-114086-3-93,no,,offensive rebound
+P107,BD,114086,pick-114086-3-94,no,,shot made
+P015,SD,114086,pick-114086-3-94,no,,shot made
+P043,GK,114086,pick-114086-3-94,no,,shot made
+P107,BD,114086,pick-114086-3-100,no,,shot made
+P109,SD,114086,pick-114086-3-100,no,,shot made
+P043,GK,114086,pick-114086-3-100,no,,shot made
+P043,BD,114086,pick-114086-3-104,no,,no final result
+P108,SD,114086,pick-114086-3-104,yes,Phase 2: screener's defender does not recover in time,no final result
+P110,L,114086,pick-114086-3-104,no,,no final result
+P043,BD,114086,pick-114086-3-105,no,,shot made
+P108,SD,114086,pick-114086-3-105,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P110,BD,114086,pick-114086-3-108,no,,shot made
+P109,SD,114086,pick-114086-3-108,no,,shot made
+P108,N,114086,pick-114086-3-108,no,,shot made
+P043,L,114086,pick-114086-3-108,no,,shot made
+P016,GK,114086,pick-114086-4-111,no,,no final result
+P016,GK,114086,pick-114086-4-121,no,,no final result
+P110,BD,114086,pick-114086-4-124,no,,shot made
+P015,SD,114086,pick-114086-4-124,no,,shot made
+P108,N,114086,pick-114086-4-124,no,,shot made
+P056,GK,114086,pick-114086-4-124,no,,shot made
+P003,L,114086,pick-114086-4-124,no,,shot made
+P003,BD,114086,pick-114086-4-131,no,,defensive rebound
+P015,SD,114086,pick-114086-4-131,no,,defensive rebound
+P056,L,114086,pick-114086-4-131,no,,defensive rebound
+P024,BD,114086,pick-114086-4-136,no,,no final result
+P097,SD,114086,pick-114086-4-136,no,,no final result
+P051,GK,114086,pick-114086-4-136,no,,no final result
+P098,BD,114086,pick-114086-4-141,no,,defensive rebound
+P097,SD,114086,pick-114086-4-141,no,,defensive rebound
+P096,BD,114086,pick-114086-4-143,no,,shot made
+P097,SD,114086,pick-114086-4-143,no,,shot made
+P020,BD,114099,pick-114099-1-0,no,,no final result
+P034,SD,114099,pick-114099-1-0,no,,no final result
+P094,GK,114099,pick-114099-1-0,no,,no final result
+P028,L,114099,pick-114099-1-0,no,,no final result
+P020,BD,114099,pick-114099-1-1,no,,no final result
+P034,SD,114099,pick-114099-1-1,no,,no final result
+P094,N,114099,pick-114099-1-1,no,,no final result
+P020,BD,114099,pick-114099-1-3,no,,no final result
+P034,SD,114099,pick-114099-1-3,no,,no final result
+P094,N,114099,pick-114099-1-3,no,,no final result
+P011,GK,114099,pick-114099-1-3,no,,no final result
+P028,L,114099,pick-114099-1-3,no,,no final result
+P020,BD,114099,pick-114099-1-4,no,,no final result
+P034,SD,114099,pick-114099-1-4,no,,no final result
+P094,GK,114099,pick-114099-1-4,no,,no final result
+P020,BD,114099,pick-114099-1-5,no,,no final result
+P094,GK,114099,pick-114099-1-5,no,,no final result
+P020,BD,114099,pick-114099-1-7,no,,no final result
+P034,SD,114099,pick-114099-1-7,no,,no final result
+P011,GK,114099,pick-114099-1-7,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P028,L,114099,pick-114099-1-7,no,,no final result
+P028,BD,114099,pick-114099-1-9,no,,no final result
+P034,SD,114099,pick-114099-1-9,no,,no final result
+P094,GK,114099,pick-114099-1-9,no,,no final result
+P028,BD,114099,pick-114099-1-10,no,,shot made
+P034,SD,114099,pick-114099-1-10,no,,shot made
+P011,N,114099,pick-114099-1-10,no,,shot made
+P094,GK,114099,pick-114099-1-10,no,,shot made
+P020,L,114099,pick-114099-1-10,no,,shot made
+P036,BD,114099,pick-114099-1-11,no,,defensive rebound
+P041,SD,114099,pick-114099-1-11,no,,defensive rebound
+P125,N,114099,pick-114099-1-11,no,,defensive rebound
+P123,GK,114099,pick-114099-1-11,no,,defensive rebound
+P028,BD,114099,pick-114099-1-13,no,,shot made
+P034,SD,114099,pick-114099-1-13,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P094,N,114099,pick-114099-1-13,no,,shot made
+P011,GK,114099,pick-114099-1-13,no,,shot made
+P020,L,114099,pick-114099-1-13,no,,shot made
+P062,BD,114099,pick-114099-1-14,no,,shot made
+P014,SD,114099,pick-114099-1-14,yes,Phase 2: screener receives alone,shot made
+P125,GK,114099,pick-114099-1-14,no,,shot made
+P123,L,114099,pick-114099-1-14,no,,shot made
+P062,BD,114099,pick-114099-1-15,no,,defensive rebound
+P125,L,114099,pick-114099-1-15,no,,defensive rebound
+P020,BD,114099,pick-114099-1-17,no,,no final result
+P034,SD,114099,pick-114099-1-17,no,,no final result
+P094,N,114099,pick-114099-1-17,no,,no final result
+P011,GK,114099,pick-114099-1-17,no,,no final result
+P028,L,114099,pick-114099-1-17,no,,no final result
+P048,BD,114099,pick-114099-1-18,no,,no final result
+P093,SD,114099,pick-114099-1-18,no,,no final result
+P011,N,114099,pick-114099-1-18,no,,no final result
+P094,GK,114099,pick-114099-1-18,no,,no final result
+P020,L,114099,pick-114099-1-18,no,,no final result
+P036,BD,114099,pick-114099-1-20,no,,no final result
+P125,L,114099,pick-114099-1-20,no,,no final result
+P048,BD,114099,pick-114099-1-21,no,,no final result
+P093,SD,114099,pick-114099-1-21,no,,no final result
+P011,N,114099,pick-114099-1-21,no,,no final result
+P094,GK,114099,pick-114099-1-21,no,,no final result
+P020,L,114099,pick-114099-1-21,no,,no final result
+P037,BD,114099,pick-114099-1-23,no,,no final result
+P014,SD,114099,pick-114099-1-23,no,,no final result
+P125,N,114099,pick-114099-1-23,no,,no final result
+P124,L,114099,pick-114099-1-23,no,,no final result
+P036,BD,114099,pick-114099-1-24,no,,offensive rebound
+P014,SD,114099,pick-114099-1-24,no,,offensive rebound
+P125,GK,114099,pick-114099-1-24,no,,offensive rebound
+P124,L,114099,pick-114099-1-24,no,,offensive rebound
+P036,BD,114099,pick-114099-1-25,no,,defensive rebound
+P014,SD,114099,pick-114099-1-25,no,,defensive rebound
+P125,GK,114099,pick-114099-1-25,no,,defensive rebound
+P124,L,114099,pick-114099-1-25,yes,Phase 2: screener rolls before his defender recovers,defensive rebound
+P048,BD,114099,pick-114099-1-27,no,,shot made
+P093,SD,114099,pick-114099-1-27,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P011,N,114099,pick-114099-1-27,no,,shot made
+P094,GK,114099,pick-114099-1-27,no,,shot made
+P020,L,114099,pick-114099-1-27,no,,shot made
+P041,SD,114099,pick-114099-1-28,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P124,L,114099,pick-114099-1-28,no,,shot made
+P041,SD,114099,pick-114099-1-31,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P126,GK,114099,pick-114099-1-31,no,,shot made
+P123,L,114099,pick-114099-1-31,no,,shot made
+P037,BD,114099,pick-114099-1-32,no,,no final result
+P014,SD,114099,pick-114099-1-32,yes,Phase 1: ball handler turns the corner and attacks,no final result
+P126,GK,114099,pick-114099-1-32,no,,no final result
+P123,L,114099,pick-114099-1-32,no,,no final result
+P014,SD,114099,pick-114099-1-33,no,,shot made
+P126,GK,114099,pick-114099-1-33,no,,shot made
+P123,L,114099,pick-114099-1-33,no,,shot made
+P095,BD,114099,pick-114099-1-35,no,,foul on the shot
+P093,SD,114099,pick-114099-1-35,no,,foul on the shot
+P092,GK,114099,pick-114099-1-35,no,,foul on the shot
+P048,BD,114099,pick-114099-2-38,no,,ball out (defence)
+P093,SD,114099,pick-114099-2-38,no,,ball out (defence)
+P092,GK,114099,pick-114099-2-38,no,,ball out (defence)
+P037,BD,114099,pick-114099-2-39,yes,Phase 1: clean pass to the screener,defensive rebound
+P014,SD,114099,pick-114099-2-39,no,,defensive rebound
+P126,GK,114099,pick-114099-2-39,no,,defensive rebound
+P036,L,114099,pick-114099-2-39,no,,defensive rebound
+P036,BD,114099,pick-114099-2-43,no,,offensive rebound
+P014,SD,114099,pick-114099-2-43,no,,offensive rebound
+P123,L,114099,pick-114099-2-43,no,,offensive rebound
+P062,BD,114099,pick-114099-2-46,yes,Phase 1: clean pass to the screener,shot made
+P014,SD,114099,pick-114099-2-46,no,,shot made
+P123,GK,114099,pick-114099-2-46,no,,shot made
+P036,L,114099,pick-114099-2-46,no,,shot made
+P062,BD,114099,pick-114099-2-48,no,,offensive rebound
+P041,SD,114099,pick-114099-2-48,yes,Phase 1: ball handler turns the corner and attacks,offensive rebound
+P125,L,114099,pick-114099-2-48,no,,offensive rebound
+P062,BD,114099,pick-114099-2-50,no,,defensive rebound
+P041,SD,114099,pick-114099-2-50,no,,defensive rebound
+P036,N,114099,pick-114099-2-50,no,,defensive rebound
+P123,GK,114099,pick-114099-2-50,yes,Phase 2: open shot for his man,defensive rebound
+P125,L,114099,pick-114099-2-50,no,,defensive rebound
+P095,BD,114099,pick-114099-2-51,no,,no final result
+P093,SD,114099,pick-114099-2-51,no,,no final result
+P011,N,114099,pick-114099-2-51,no,,no final result
+P095,BD,114099,pick-114099-2-52,yes,Phase 1: clean pass to the screener,defensive rebound
+P093,SD,114099,pick-114099-2-52,no,,defensive rebound
+P092,GK,114099,pick-114099-2-52,no,,defensive rebound
+P028,L,114099,pick-114099-2-52,no,,defensive rebound
+P062,BD,114099,pick-114099-2-53,no,,defensive rebound
+P041,SD,114099,pick-114099-2-53,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P125,N,114099,pick-114099-2-53,no,,defensive rebound
+P123,L,114099,pick-114099-2-53,no,,defensive rebound
+P036,BD,114099,pick-114099-2-54,no,,defensive rebound
+P041,SD,114099,pick-114099-2-54,yes,Phase 2: screener receives alone,defensive rebound
+P125,GK,114099,pick-114099-2-54,no,,defensive rebound
+P020,BD,114099,pick-114099-2-55,no,,no final result
+P011,GK,114099,pick-114099-2-55,no,,no final result
+P028,BD,114099,pick-114099-2-56,no,,no final result
+P011,N,114099,pick-114099-2-56,no,,no final result
+P092,GK,114099,pick-114099-2-56,no,,no final result
+P020,L,114099,pick-114099-2-56,no,,no final result
+P062,BD,114099,pick-114099-2-60,no,,defensive rebound
+P041,SD,114099,pick-114099-2-60,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P036,N,114099,pick-114099-2-60,no,,defensive rebound
+P125,GK,114099,pick-114099-2-60,no,,defensive rebound
+P123,L,114099,pick-114099-2-60,no,,defensive rebound
+P020,BD,114099,pick-114099-2-62,no,,ball out (defence)
+P011,GK,114099,pick-114099-2-62,no,,ball out (defence)
+P062,BD,114099,pick-114099-2-63,no,,offensive rebound
+P124,L,114099,pick-114099-2-63,no,,offensive rebound
+P020,BD,114099,pick-114099-2-67,no,,no final result
+P011,GK,114099,pick-114099-2-67,no,,no final result
+P037,BD,114099,pick-114099-2-71,no,,shot made
+P014,SD,114099,pick-114099-2-71,no,,shot made
+P123,L,114099,pick-114099-2-71,no,,shot made
+P036,BD,114099,pick-114099-3-74,no,,no final result
+P123,GK,114099,pick-114099-3-74,no,,no final result
+P036,BD,114099,pick-114099-3-75,no,,shot made
+P041,SD,114099,pick-114099-3-75,yes,Phase 2: screener's defender does not recover in time,shot made
+P125,GK,114099,pick-114099-3-75,no,,shot made
+P123,L,114099,pick-114099-3-75,no,,shot made
+P048,BD,114099,pick-114099-3-76,yes,Phase 1: clean pass to the screener,shot made
+P034,SD,114099,pick-114099-3-76,no,,shot made
+P094,N,114099,pick-114099-3-76,no,,shot made
+P011,GK,114099,pick-114099-3-76,no,,shot made
+P020,L,114099,pick-114099-3-76,no,,shot made
+P048,BD,114099,pick-114099-3-78,no,,defensive rebound
+P034,SD,114099,pick-114099-3-78,no,,defensive rebound
+P094,N,114099,pick-114099-3-78,no,,defensive rebound
+P036,BD,114099,pick-114099-3-79,no,,defensive rebound
+P041,SD,114099,pick-114099-3-79,no,,defensive rebound
+P125,GK,114099,pick-114099-3-79,no,,defensive rebound
+P123,L,114099,pick-114099-3-79,no,,defensive rebound
+P062,BD,114099,pick-114099-3-85,no,,defensive rebound
+P041,SD,114099,pick-114099-3-85,no,,defensive rebound
+P125,GK,114099,pick-114099-3-85,no,,defensive rebound
+P123,L,114099,pick-114099-3-85,no,,defensive rebound
+P036,BD,114099,pick-114099-3-88,no,,defensive rebound
+P014,SD,114099,pick-114099-3-88,no,,defensive rebound
+P037,L,114099,pick-114099-3-88,no,,defensive rebound
+P124,BD,114099,pick-114099-3-90,yes,Phase 2: ball handler assists from the paint,shot made
+P014,SD,114099,pick-114099-3-90,no,,shot made
+P126,GK,114099,pick-114099-3-90,no,,shot made
+P037,L,114099,pick-114099-3-90,no,,shot made
+P014,SD,114099,pick-114099-3-94,no,,defensive rebound
+P126,GK,114099,pick-114099-3-94,no,,defensive rebound
+P037,L,114099,pick-114099-3-94,no,,defensive rebound
+P037,BD,114099,pick-114099-3-96,no,,offensive rebound
+P014,SD,114099,pick-114099-3-96,yes,Phase 2: screener's defender does not recover in time,offensive rebound
+P095,BD,114099,pick-114099-3-99,no,,no final result
+P034,SD,114099,pick-114099-3-99,no,,no final result
+P028,L,114099,pick-114099-3-99,no,,no final result
+P124,BD,114099,pick-114099-3-101,no,,shot made
+P014,SD,114099,pick-114099-3-101,no,,shot made
+P126,GK,114099,pick-114099-3-101,yes,Phase 2: open shot for his man,shot made
+P037,L,114099,pick-114099-3-101,no,,shot made
+P062,BD,114099,pick-114099-3-106,no,,offensive rebound
+P041,SD,114099,pick-114099-3-106,no,,offensive rebound
+P126,GK,114099,pick-114099-3-106,no,,offensive rebound
+P028,BD,114099,pick-114099-4-111,no,,no final result
+P093,SD,114099,pick-114099-4-111,no,,no final result
+P092,GK,114099,pick-114099-4-111,no,,no final result
+P048,BD,114099,pick-114099-4-114,no,,defensive rebound
+P093,SD,114099,pick-114099-4-114,no,,defensive rebound
+P028,L,114099,pick-114099-4-114,no,,defensive rebound
+P095,BD,114099,pick-114099-4-116,no,,shot made
+P093,SD,114099,pick-114099-4-116,no,,shot made
+P041,SD,114099,pick-114099-4-117,no,,no final result
+P036,N,114099,pick-114099-4-117,no,,no final result
+P062,GK,114099,pick-114099-4-117,no,,no final result
+P125,L,114099,pick-114099-4-117,no,,no final result
+P041,SD,114099,pick-114099-4-118,yes,Phase 2: screener's defender does not recover in time,shot made
+P125,N,114099,pick-114099-4-118,no,,shot made
+P062,GK,114099,pick-114099-4-118,no,,shot made
+P036,L,114099,pick-114099-4-118,no,,shot made
+P048,BD,114099,pick-114099-4-119,no,,shot made
+P093,SD,114099,pick-114099-4-119,no,,shot made
+P092,GK,114099,pick-114099-4-119,no,,shot made
+P028,L,114099,pick-114099-4-119,no,,shot made
+P041,SD,114099,pick-114099-4-120,no,,shot made
+P125,N,114099,pick-114099-4-120,yes,Phase 2: open shot for his man,shot made
+P062,GK,114099,pick-114099-4-120,no,,shot made
+P036,L,114099,pick-114099-4-120,no,,shot made
+P041,SD,114099,pick-114099-4-122,yes,"Closing Phase 1: screen broken, ball handler shoots",ball out (defence)
+P036,N,114099,pick-114099-4-122,no,,ball out (defence)
+P062,GK,114099,pick-114099-4-122,no,,ball out (defence)
+P125,L,114099,pick-114099-4-122,no,,ball out (defence)
+P062,BD,114099,pick-114099-4-123,no,,offensive rebound
+P014,SD,114099,pick-114099-4-123,yes,Phase 1: ball handler turns the corner and attacks,offensive rebound
+P125,GK,114099,pick-114099-4-123,no,,offensive rebound
+P124,L,114099,pick-114099-4-123,no,,offensive rebound
+P124,BD,114099,pick-114099-4-124,no,,shot made
+P014,SD,114099,pick-114099-4-124,no,,shot made
+P062,GK,114099,pick-114099-4-124,yes,Phase 2: loses the 1-on-1 in the corner,shot made
+P125,L,114099,pick-114099-4-124,no,,shot made
+P124,BD,114099,pick-114099-4-127,no,,ball out (attack)
+P014,SD,114099,pick-114099-4-127,no,,ball out (attack)
+P125,GK,114099,pick-114099-4-127,no,,ball out (attack)
+P124,BD,114099,pick-114099-4-128,yes,Phase 1: clean pass to the screener,ball out (attack)
+P014,SD,114099,pick-114099-4-128,no,,ball out (attack)
+P123,GK,114099,pick-114099-4-128,no,,ball out (attack)
+P037,BD,114099,pick-114099-4-132,yes,Phase 1: clean pass to the screener,shot made
+P041,SD,114099,pick-114099-4-132,no,,shot made
+P123,GK,114099,pick-114099-4-132,no,,shot made
+P124,BD,114099,pick-114099-4-136,no,,defensive rebound
+P041,SD,114099,pick-114099-4-136,no,,defensive rebound
+P036,N,114099,pick-114099-4-136,yes,"Phase 2: loses the 1-on-1, his man touches the paint",defensive rebound
+P123,GK,114099,pick-114099-4-136,no,,defensive rebound
+P037,L,114099,pick-114099-4-136,no,,defensive rebound
+P124,BD,114099,pick-114099-4-138,no,,defensive rebound
+P041,SD,114099,pick-114099-4-138,no,,defensive rebound
+P123,GK,114099,pick-114099-4-138,no,,defensive rebound
+P036,L,114099,pick-114099-4-138,no,,defensive rebound
+P006,BD,114169,pick-114169-1-2,no,,defensive rebound
+P069,L,114169,pick-114169-1-2,yes,Phase 2: screener rolls before his defender recovers,defensive rebound
+P073,SD,114169,pick-114169-1-18,no,,no final result
+P072,BD,114169,pick-114169-1-19,no,,defensive rebound
+P073,SD,114169,pick-114169-1-19,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P065,BD,114169,pick-114169-1-20,no,,ball out (defence)
+P066,SD,114169,pick-114169-1-20,yes,Phase 2: screener's defender does not recover in time,ball out (defence)
+P072,BD,114169,pick-114169-1-24,no,,defensive rebound
+P073,SD,114169,pick-114169-1-24,no,,defensive rebound
+P071,L,114169,pick-114169-1-24,no,,defensive rebound
+P047,BD,114169,pick-114169-1-34,no,,ball out (attack)
+P071,L,114169,pick-114169-1-34,no,,ball out (attack)
+P039,BD,114169,pick-114169-2-47,yes,Phase 1: clean pass to the screener,defensive rebound
+P073,SD,114169,pick-114169-2-47,no,,defensive rebound
+P072,GK,114169,pick-114169-2-47,no,,defensive rebound
+P006,BD,114169,pick-114169-2-55,no,,no final result
+P069,L,114169,pick-114169-2-55,no,,no final result
+P072,BD,114169,pick-114169-2-58,no,,defensive rebound
+P073,SD,114169,pick-114169-2-58,no,,defensive rebound
+P070,SD,114169,pick-114169-2-66,no,,no final result
+P068,L,114169,pick-114169-2-68,no,,no final result
+P047,BD,114169,pick-114169-2-71,no,,no final result
+P070,SD,114169,pick-114169-2-71,no,,no final result
+P006,BD,114169,pick-114169-2-74,yes,Phase 1: clean pass to the screener,shot made
+P068,GK,114169,pick-114169-2-74,no,,shot made
+P072,BD,114169,pick-114169-2-82,yes,Phase 1: clean pass to the screener,defensive rebound
+P070,SD,114169,pick-114169-2-89,no,,shot made
+P072,GK,114169,pick-114169-2-89,no,,shot made
+P047,BD,114169,pick-114169-3-96,no,,no final result
+P070,SD,114169,pick-114169-3-96,yes,Phase 2: screener's defender does not recover in time,no final result
+P047,BD,114169,pick-114169-3-97,no,,shot made
+P070,SD,114169,pick-114169-3-97,no,,shot made
+P068,GK,114169,pick-114169-3-100,no,,defensive rebound
+P006,BD,114169,pick-114169-3-106,no,,foul on the shot
+P069,L,114169,pick-114169-3-106,yes,Phase 1: pass behind the defence,foul on the shot
+P039,BD,114169,pick-114169-3-108,yes,"Phase 2: loses the 1-on-1, his man touches the paint",shot made
+P073,SD,114169,pick-114169-3-108,no,,shot made
+P065,BD,114169,pick-114169-3-109,no,,no final result
+P065,BD,114169,pick-114169-3-111,no,,defensive rebound
+P066,SD,114169,pick-114169-3-111,no,,defensive rebound
+P006,BD,114169,pick-114169-3-112,no,,defensive rebound
+P068,L,114169,pick-114169-3-112,no,,defensive rebound
+P073,SD,114169,pick-114169-3-114,no,,no final result
+P072,GK,114169,pick-114169-3-114,no,,no final result
+P004,BD,114169,pick-114169-3-116,no,,shot made
+P066,SD,114169,pick-114169-3-116,no,,shot made
+P068,L,114169,pick-114169-3-116,no,,shot made
+P004,BD,114169,pick-114169-3-119,no,,no final result
+P066,SD,114169,pick-114169-3-119,no,,no final result
+P068,GK,114169,pick-114169-3-119,no,,no final result
+P069,L,114169,pick-114169-3-119,no,,no final result
+P039,BD,114169,pick-114169-3-122,no,,no final result
+P047,BD,114169,pick-114169-3-126,no,,no final result
+P070,SD,114169,pick-114169-3-126,no,,no final result
+P072,GK,114169,pick-114169-3-126,no,,no final result
+P071,L,114169,pick-114169-3-126,no,,no final result
+P004,BD,114169,pick-114169-3-129,no,,shot made
+P066,SD,114169,pick-114169-3-129,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P065,BD,114169,pick-114169-3-131,no,,no final result
+P066,SD,114169,pick-114169-3-131,no,,no final result
+P047,BD,114169,pick-114169-3-132,yes,Phase 1: clean pass to the screener,defensive rebound
+P070,SD,114169,pick-114169-3-132,no,,defensive rebound
+P072,GK,114169,pick-114169-3-132,no,,defensive rebound
+P071,L,114169,pick-114169-3-132,no,,defensive rebound
+P065,BD,114169,pick-114169-3-134,no,,no final result
+P066,SD,114169,pick-114169-3-134,no,,no final result
+P004,BD,114169,pick-114169-4-135,no,,no final result
+P068,L,114169,pick-114169-4-135,no,,no final result
+P066,SD,114169,pick-114169-4-136,no,,no final result
+P068,L,114169,pick-114169-4-136,no,,no final result
+P068,GK,114169,pick-114169-4-139,no,,no final result
+P004,BD,114169,pick-114169-4-147,no,,defensive rebound
+P067,SD,114169,pick-114169-4-147,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P068,L,114169,pick-114169-4-147,no,,defensive rebound
+P039,BD,114169,pick-114169-4-148,no,,defensive rebound
+P068,GK,114169,pick-114169-4-154,no,,ball out (attack)
+P069,L,114169,pick-114169-4-154,no,,ball out (attack)
+P067,SD,114169,pick-114169-4-160,no,,ball out (defence)
+P068,L,114169,pick-114169-4-160,no,,ball out (defence)
+P065,BD,114169,pick-114169-4-162,no,,offensive rebound
+P067,SD,114169,pick-114169-4-162,no,,offensive rebound
+P068,GK,114169,pick-114169-4-162,no,,offensive rebound
+P069,L,114169,pick-114169-4-162,no,,offensive rebound
+P072,BD,114169,pick-114169-4-164,no,,defensive rebound
+P070,SD,114169,pick-114169-4-164,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P071,L,114169,pick-114169-4-164,no,,defensive rebound
+P039,BD,114169,pick-114169-4-165,no,,offensive rebound
+P070,SD,114169,pick-114169-4-165,yes,Phase 2: screener's defender does not recover in time,offensive rebound
+P072,GK,114169,pick-114169-4-165,no,,offensive rebound
+P067,SD,114169,pick-114169-4-166,no,,shot made
+P006,BD,114169,pick-114169-4-167,no,,no final result
+P067,SD,114169,pick-114169-4-167,no,,no final result
+P068,L,114169,pick-114169-4-167,no,,no final result
+P070,SD,114169,pick-114169-4-174,no,,ball out (attack)
+P076,BD,114234,pick-114234-1-1,yes,Phase 2: ball handler assists from the paint,defensive rebound
+P077,SD,114234,pick-114234-1-1,no,,defensive rebound
+P064,GK,114234,pick-114234-1-1,no,,defensive rebound
+P025,L,114234,pick-114234-1-1,no,,defensive rebound
+P063,BD,114234,pick-114234-1-3,no,,no final result
+P077,SD,114234,pick-114234-1-3,no,,no final result
+P064,GK,114234,pick-114234-1-3,no,,no final result
+P025,L,114234,pick-114234-1-3,no,,no final result
+P076,BD,114234,pick-114234-1-8,no,,shot made
+P077,SD,114234,pick-114234-1-8,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P064,N,114234,pick-114234-1-8,no,,shot made
+P063,L,114234,pick-114234-1-8,no,,shot made
+P042,BD,114234,pick-114234-1-11,no,,no final result
+P127,SD,114234,pick-114234-1-11,no,,no final result
+P128,GK,114234,pick-114234-1-11,no,,no final result
+P042,BD,114234,pick-114234-1-12,no,,no final result
+P127,SD,114234,pick-114234-1-12,no,,no final result
+P128,GK,114234,pick-114234-1-12,no,,no final result
+P076,BD,114234,pick-114234-1-14,no,,defensive rebound
+P077,SD,114234,pick-114234-1-14,no,,defensive rebound
+P064,GK,114234,pick-114234-1-14,no,,defensive rebound
+P063,L,114234,pick-114234-1-14,no,,defensive rebound
+P042,BD,114234,pick-114234-1-15,no,,defensive rebound
+P127,SD,114234,pick-114234-1-15,yes,Phase 1: ball handler turns the corner and attacks,defensive rebound
+P053,N,114234,pick-114234-1-15,no,,defensive rebound
+P128,GK,114234,pick-114234-1-15,no,,defensive rebound
+P063,BD,114234,pick-114234-1-16,no,,foul on the shot
+P077,SD,114234,pick-114234-1-16,no,,foul on the shot
+P064,N,114234,pick-114234-1-16,no,,foul on the shot
+P076,GK,114234,pick-114234-1-16,no,,foul on the shot
+P025,L,114234,pick-114234-1-16,no,,foul on the shot
+P042,BD,114234,pick-114234-1-19,no,,no final result
+P127,SD,114234,pick-114234-1-19,no,,no final result
+P053,GK,114234,pick-114234-1-19,no,,no final result
+P128,L,114234,pick-114234-1-19,no,,no final result
+P128,BD,114234,pick-114234-1-22,no,,defensive rebound
+P127,SD,114234,pick-114234-1-22,no,,defensive rebound
+P042,N,114234,pick-114234-1-22,no,,defensive rebound
+P053,GK,114234,pick-114234-1-22,no,,defensive rebound
+P042,BD,114234,pick-114234-1-24,no,,no final result
+P127,SD,114234,pick-114234-1-24,no,,no final result
+P053,GK,114234,pick-114234-1-24,no,,no final result
+P128,L,114234,pick-114234-1-24,no,,no final result
+P080,SD,114234,pick-114234-1-26,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P025,L,114234,pick-114234-1-26,no,,defensive rebound
+P080,SD,114234,pick-114234-1-28,no,,no final result
+P038,GK,114234,pick-114234-1-28,no,,no final result
+P130,BD,114234,pick-114234-1-33,no,,defensive rebound
+P075,BD,114234,pick-114234-1-34,no,,offensive rebound
+P074,SD,114234,pick-114234-1-34,no,,offensive rebound
+P038,N,114234,pick-114234-1-34,yes,"Phase 2: loses the 1-on-1, his man touches the paint",offensive rebound
+P078,GK,114234,pick-114234-1-34,no,,offensive rebound
+P079,L,114234,pick-114234-1-34,no,,offensive rebound
+P038,BD,114234,pick-114234-1-36,no,,no final result
+P074,SD,114234,pick-114234-1-36,no,,no final result
+P078,N,114234,pick-114234-1-36,no,,no final result
+P079,GK,114234,pick-114234-1-36,no,,no final result
+P038,BD,114234,pick-114234-1-37,no,,no final result
+P074,SD,114234,pick-114234-1-37,no,,no final result
+P078,N,114234,pick-114234-1-37,no,,no final result
+P079,L,114234,pick-114234-1-37,no,,no final result
+P075,BD,114234,pick-114234-2-40,no,,shot made
+P074,SD,114234,pick-114234-2-40,no,,shot made
+P078,GK,114234,pick-114234-2-40,no,,shot made
+P079,L,114234,pick-114234-2-40,no,,shot made
+P130,BD,114234,pick-114234-2-41,no,,defensive rebound
+P022,SD,114234,pick-114234-2-41,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P063,BD,114234,pick-114234-2-42,no,,shot made
+P074,SD,114234,pick-114234-2-42,no,,shot made
+P078,GK,114234,pick-114234-2-42,no,,shot made
+P038,L,114234,pick-114234-2-42,no,,shot made
+P129,L,114234,pick-114234-2-44,no,,shot made
+P063,BD,114234,pick-114234-2-45,no,,defensive rebound
+P074,SD,114234,pick-114234-2-45,no,,defensive rebound
+P038,N,114234,pick-114234-2-45,no,,defensive rebound
+P078,GK,114234,pick-114234-2-45,no,,defensive rebound
+P064,L,114234,pick-114234-2-45,no,,defensive rebound
+P042,BD,114234,pick-114234-2-47,no,,defensive rebound
+P022,SD,114234,pick-114234-2-47,no,,defensive rebound
+P129,N,114234,pick-114234-2-47,no,,defensive rebound
+P063,BD,114234,pick-114234-2-50,no,,no final result
+P074,SD,114234,pick-114234-2-50,no,,no final result
+P064,N,114234,pick-114234-2-50,no,,no final result
+P078,GK,114234,pick-114234-2-50,no,,no final result
+P038,L,114234,pick-114234-2-50,no,,no final result
+P076,BD,114234,pick-114234-2-53,no,,defensive rebound
+P077,SD,114234,pick-114234-2-53,no,,defensive rebound
+P064,N,114234,pick-114234-2-53,no,,defensive rebound
+P078,L,114234,pick-114234-2-53,no,,defensive rebound
+P063,BD,114234,pick-114234-2-55,no,,ball out (attack)
+P077,SD,114234,pick-114234-2-55,yes,"Closing Phase 1: screen broken, ball handler shoots",ball out (attack)
+P076,GK,114234,pick-114234-2-55,no,,ball out (attack)
+P064,L,114234,pick-114234-2-55,no,,ball out (attack)
+P053,SD,114234,pick-114234-2-57,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P128,L,114234,pick-114234-2-57,no,,shot made
+P076,BD,114234,pick-114234-2-59,no,,foul on the shot
+P077,SD,114234,pick-114234-2-59,no,,foul on the shot
+P064,N,114234,pick-114234-2-59,no,,foul on the shot
+P078,GK,114234,pick-114234-2-59,no,,foul on the shot
+P063,L,114234,pick-114234-2-59,no,,foul on the shot
+P042,BD,114234,pick-114234-2-62,no,,no final result
+P127,SD,114234,pick-114234-2-62,no,,no final result
+P053,GK,114234,pick-114234-2-62,no,,no final result
+P075,BD,114234,pick-114234-2-63,no,,shot made
+P080,SD,114234,pick-114234-2-63,yes,Phase 1: ball handler turns the corner and attacks,shot made
+P064,GK,114234,pick-114234-2-63,no,,shot made
+P078,L,114234,pick-114234-2-63,no,,shot made
+P075,BD,114234,pick-114234-2-66,no,,shot made
+P080,SD,114234,pick-114234-2-66,yes,Closing Phase 1: triangle with the screener,shot made
+P078,GK,114234,pick-114234-2-66,no,,shot made
+P076,L,114234,pick-114234-2-66,no,,shot made
+P080,SD,114234,pick-114234-2-67,no,,no final result
+P076,GK,114234,pick-114234-2-67,no,,no final result
+P064,L,114234,pick-114234-2-67,no,,no final result
+P042,BD,114234,pick-114234-3-71,no,,shot made
+P127,SD,114234,pick-114234-3-71,no,,shot made
+P128,GK,114234,pick-114234-3-71,no,,shot made
+P053,L,114234,pick-114234-3-71,yes,Phase 2: open shot for his man,shot made
+P063,BD,114234,pick-114234-3-72,no,,no final result
+P077,SD,114234,pick-114234-3-72,no,,no final result
+P076,GK,114234,pick-114234-3-72,no,,no final result
+P064,L,114234,pick-114234-3-72,no,,no final result
+P063,BD,114234,pick-114234-3-73,yes,Phase 1: clean pass to the screener,offensive rebound
+P077,SD,114234,pick-114234-3-73,no,,offensive rebound
+P076,GK,114234,pick-114234-3-73,no,,offensive rebound
+P064,L,114234,pick-114234-3-73,no,,offensive rebound
+P063,BD,114234,pick-114234-3-74,no,,shot made
+P077,SD,114234,pick-114234-3-74,no,,shot made
+P076,GK,114234,pick-114234-3-74,yes,Closing Phase 1: pass to the corner with no Next,shot made
+P064,L,114234,pick-114234-3-74,no,,shot made
+P077,SD,114234,pick-114234-3-76,yes,Phase 2: screener receives alone,foul on the shot
+P064,GK,114234,pick-114234-3-76,no,,foul on the shot
+P076,L,114234,pick-114234-3-76,no,,foul on the shot
+P042,BD,114234,pick-114234-3-77,no,,shot made
+P127,SD,114234,pick-114234-3-77,no,,shot made
+P128,GK,114234,pick-114234-3-77,no,,shot made
+P053,L,114234,pick-114234-3-77,no,,shot made
+P076,BD,114234,pick-114234-3-78,no,,ball out (attack)
+P080,SD,114234,pick-114234-3-78,no,,ball out (attack)
+P064,L,114234,pick-114234-3-78,no,,ball out (attack)
+P042,BD,114234,pick-114234-3-79,no,,no final result
+P127,SD,114234,pick-114234-3-79,no,,no final result
+P128,GK,114234,pick-114234-3-79,no,,no final result
+P053,L,114234,pick-114234-3-79,no,,no final result
+P042,BD,114234,pick-114234-3-80,no,,no final result
+P127,SD,114234,pick-114234-3-80,no,,no final result
+P128,GK,114234,pick-114234-3-80,no,,no final result
+P053,L,114234,pick-114234-3-80,yes,Closing Phase 1: pass-behind receiver shoots,no final result
+P127,SD,114234,pick-114234-3-81,no,,no final result
+P042,N,114234,pick-114234-3-81,no,,no final result
+P128,GK,114234,pick-114234-3-81,no,,no final result
+P053,L,114234,pick-114234-3-81,no,,no final result
+P127,SD,114234,pick-114234-3-82,no,,no final result
+P128,GK,114234,pick-114234-3-82,no,,no final result
+P053,L,114234,pick-114234-3-82,no,,no final result
+P063,BD,114234,pick-114234-3-84,no,,ball out (attack)
+P076,GK,114234,pick-114234-3-84,no,,ball out (attack)
+P025,L,114234,pick-114234-3-84,no,,ball out (attack)
+P075,BD,114234,pick-114234-3-85,no,,shot made
+P064,N,114234,pick-114234-3-85,no,,shot made
+P025,L,114234,pick-114234-3-85,yes,Phase 1: pass behind the defence,shot made
+P130,BD,114234,pick-114234-3-87,no,,no final result
+P127,SD,114234,pick-114234-3-87,no,,no final result
+P129,N,114234,pick-114234-3-87,no,,no final result
+P053,GK,114234,pick-114234-3-87,no,,no final result
+P128,L,114234,pick-114234-3-87,no,,no final result
+P075,BD,114234,pick-114234-3-89,no,,shot made
+P074,SD,114234,pick-114234-3-89,no,,shot made
+P064,N,114234,pick-114234-3-89,no,,shot made
+P076,L,114234,pick-114234-3-89,yes,"Phase 2: loses the 1-on-1, his man touches the paint",shot made
+P128,BD,114234,pick-114234-3-91,no,,ball out (defence)
+P127,SD,114234,pick-114234-3-91,yes,"Closing Phase 1: screen broken, ball handler shoots",ball out (defence)
+P130,N,114234,pick-114234-3-91,no,,ball out (defence)
+P053,L,114234,pick-114234-3-91,no,,ball out (defence)
+P075,BD,114234,pick-114234-3-92,no,,no final result
+P074,SD,114234,pick-114234-3-92,no,,no final result
+P064,N,114234,pick-114234-3-92,no,,no final result
+P076,GK,114234,pick-114234-3-92,no,,no final result
+P078,L,114234,pick-114234-3-92,no,,no final result
+P075,BD,114234,pick-114234-3-93,no,,defensive rebound
+P074,SD,114234,pick-114234-3-93,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P076,GK,114234,pick-114234-3-93,no,,defensive rebound
+P064,L,114234,pick-114234-3-93,no,,defensive rebound
+P075,BD,114234,pick-114234-3-95,no,,no final result
+P074,SD,114234,pick-114234-3-95,no,,no final result
+P064,N,114234,pick-114234-3-95,no,,no final result
+P078,GK,114234,pick-114234-3-95,no,,no final result
+P076,L,114234,pick-114234-3-95,no,,no final result
+P022,SD,114234,pick-114234-3-96,no,,shot made
+P130,L,114234,pick-114234-3-96,no,,shot made
+P075,BD,114234,pick-114234-3-101,no,,no final result
+P074,SD,114234,pick-114234-3-101,no,,no final result
+P078,N,114234,pick-114234-3-101,no,,no final result
+P079,GK,114234,pick-114234-3-101,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P038,L,114234,pick-114234-3-101,no,,no final result
+P075,BD,114234,pick-114234-3-104,no,,shot made
+P074,SD,114234,pick-114234-3-104,yes,Closing Phase 1: triangle with the screener,shot made
+P078,N,114234,pick-114234-3-104,no,,shot made
+P079,GK,114234,pick-114234-3-104,no,,shot made
+P038,L,114234,pick-114234-3-104,no,,shot made
+P022,SD,114234,pick-114234-3-105,no,,defensive rebound
+P130,N,114234,pick-114234-3-105,no,,defensive rebound
+P129,L,114234,pick-114234-3-105,no,,defensive rebound
+P130,BD,114234,pick-114234-3-107,no,,no final result
+P129,L,114234,pick-114234-3-107,no,,no final result
+P063,BD,114234,pick-114234-4-110,no,,no final result
+P077,SD,114234,pick-114234-4-110,no,,no final result
+P078,GK,114234,pick-114234-4-110,no,,no final result
+P038,L,114234,pick-114234-4-110,no,,no final result
+P063,BD,114234,pick-114234-4-111,no,,defensive rebound
+P077,SD,114234,pick-114234-4-111,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P079,GK,114234,pick-114234-4-111,no,,defensive rebound
+P038,L,114234,pick-114234-4-111,no,,defensive rebound
+P063,BD,114234,pick-114234-4-113,yes,Phase 1: clean pass to the screener,offensive rebound
+P077,SD,114234,pick-114234-4-113,no,,offensive rebound
+P038,N,114234,pick-114234-4-113,no,,offensive rebound
+P078,GK,114234,pick-114234-4-113,no,,offensive rebound
+P079,L,114234,pick-114234-4-113,no,,offensive rebound
+P063,BD,114234,pick-114234-4-114,no,,defensive rebound
+P077,SD,114234,pick-114234-4-114,no,,defensive rebound
+P078,N,114234,pick-114234-4-114,no,,defensive rebound
+P079,GK,114234,pick-114234-4-114,no,,defensive rebound
+P038,L,114234,pick-114234-4-114,no,,defensive rebound
+P042,BD,114234,pick-114234-4-115,no,,no final result
+P053,SD,114234,pick-114234-4-115,no,,no final result
+P128,GK,114234,pick-114234-4-115,no,,no final result
+P042,BD,114234,pick-114234-4-116,no,,no final result
+P127,SD,114234,pick-114234-4-116,no,,no final result
+P053,GK,114234,pick-114234-4-116,no,,no final result
+P042,BD,114234,pick-114234-4-118,no,,no final result
+P127,SD,114234,pick-114234-4-118,no,,no final result
+P128,L,114234,pick-114234-4-118,no,,no final result
+P042,BD,114234,pick-114234-4-119,no,,shot made
+P127,SD,114234,pick-114234-4-119,no,,shot made
+P128,GK,114234,pick-114234-4-119,yes,Closing Phase 1: shot after the screener's roll,shot made
+P053,L,114234,pick-114234-4-119,no,,shot made
+P078,GK,114234,pick-114234-4-121,no,,shot made
+P127,SD,114234,pick-114234-4-122,no,,foul on the shot
+P042,N,114234,pick-114234-4-122,no,,foul on the shot
+P128,GK,114234,pick-114234-4-122,no,,foul on the shot
+P053,L,114234,pick-114234-4-122,no,,foul on the shot
+P042,BD,114234,pick-114234-4-124,no,,defensive rebound
+P127,SD,114234,pick-114234-4-124,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P128,GK,114234,pick-114234-4-124,no,,defensive rebound
+P053,L,114234,pick-114234-4-124,no,,defensive rebound
+P063,BD,114234,pick-114234-4-125,no,,no final result
+P038,GK,114234,pick-114234-4-125,no,,no final result
+P078,L,114234,pick-114234-4-125,no,,no final result
+P063,BD,114234,pick-114234-4-126,no,,no final result
+P077,SD,114234,pick-114234-4-126,no,,no final result
+P038,N,114234,pick-114234-4-126,no,,no final result
+P078,GK,114234,pick-114234-4-126,no,,no final result
+P079,L,114234,pick-114234-4-126,no,,no final result
+P063,BD,114234,pick-114234-4-127,no,,no final result
+P077,SD,114234,pick-114234-4-127,no,,no final result
+P078,GK,114234,pick-114234-4-127,no,,no final result
+P079,L,114234,pick-114234-4-127,no,,no final result
+P127,SD,114234,pick-114234-4-129,no,,no final result
+P053,L,114234,pick-114234-4-129,yes,Closing Phase 1: pass to the corner with no Next,no final result
+P042,BD,114234,pick-114234-4-130,no,,shot made
+P127,SD,114234,pick-114234-4-130,no,,shot made
+P128,GK,114234,pick-114234-4-130,no,,shot made
+P053,L,114234,pick-114234-4-130,no,,shot made
+P063,BD,114234,pick-114234-4-131,no,,foul on the shot
+P077,SD,114234,pick-114234-4-131,no,,foul on the shot
+P078,GK,114234,pick-114234-4-131,no,,foul on the shot
+P038,L,114234,pick-114234-4-131,no,,foul on the shot
+P042,BD,114234,pick-114234-4-132,no,,defensive rebound
+P022,SD,114234,pick-114234-4-132,no,,defensive rebound
+P129,N,114234,pick-114234-4-132,no,,defensive rebound
+P053,GK,114234,pick-114234-4-132,no,,defensive rebound
+P128,L,114234,pick-114234-4-132,no,,defensive rebound
+P042,BD,114234,pick-114234-4-135,no,,no final result
+P053,SD,114234,pick-114234-4-135,no,,no final result
+P128,GK,114234,pick-114234-4-135,no,,no final result
+P129,L,114234,pick-114234-4-135,no,,no final result
+P042,BD,114234,pick-114234-4-136,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P022,SD,114234,pick-114234-4-136,no,,no final result
+P053,GK,114234,pick-114234-4-136,no,,no final result
+P128,L,114234,pick-114234-4-136,no,,no final result
+P042,BD,114234,pick-114234-4-137,no,,offensive rebound
+P022,SD,114234,pick-114234-4-137,no,,offensive rebound
+P128,GK,114234,pick-114234-4-137,no,,offensive rebound
+P129,L,114234,pick-114234-4-137,no,,offensive rebound
+P063,BD,114234,pick-114234-4-140,no,,offensive rebound
+P077,SD,114234,pick-114234-4-140,yes,Phase 2: screener receives alone,offensive rebound
+P064,N,114234,pick-114234-4-140,no,,offensive rebound
+P038,GK,114234,pick-114234-4-140,no,,offensive rebound
+P076,L,114234,pick-114234-4-140,no,,offensive rebound
+P042,BD,114234,pick-114234-4-142,no,,defensive rebound
+P053,SD,114234,pick-114234-4-142,no,,defensive rebound
+P129,L,114234,pick-114234-4-142,no,,defensive rebound
+P030,BD,114243,pick-114243-1-1,no,,no final result
+P134,SD,114243,pick-114243-1-1,no,,no final result
+P052,GK,114243,pick-114243-1-1,no,,no final result
+P030,BD,114243,pick-114243-1-2,no,,shot made
+P035,SD,114243,pick-114243-1-2,no,,shot made
+P052,GK,114243,pick-114243-1-2,no,,shot made
+P134,L,114243,pick-114243-1-2,yes,Phase 2: open shot for his man,shot made
+P030,BD,114243,pick-114243-1-4,no,,shot made
+P035,SD,114243,pick-114243-1-4,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P052,GK,114243,pick-114243-1-4,no,,shot made
+P134,L,114243,pick-114243-1-4,no,,shot made
+P134,SD,114243,pick-114243-1-6,no,,defensive rebound
+P052,L,114243,pick-114243-1-6,yes,Phase 2: open shot for his man,defensive rebound
+P136,BD,114243,pick-114243-1-11,no,,shot made
+P035,SD,114243,pick-114243-1-11,no,,shot made
+P134,GK,114243,pick-114243-1-11,no,,shot made
+P052,L,114243,pick-114243-1-11,no,,shot made
+P122,BD,114243,pick-114243-1-17,no,,no final result
+P009,SD,114243,pick-114243-1-17,no,,no final result
+P122,BD,114243,pick-114243-1-21,no,,ball out (attack)
+P009,SD,114243,pick-114243-1-21,no,,ball out (attack)
+P121,BD,114243,pick-114243-1-26,no,,no final result
+P120,L,114243,pick-114243-1-26,no,,no final result
+P121,BD,114243,pick-114243-1-27,no,,no final result
+P120,SD,114243,pick-114243-1-27,no,,no final result
+P122,L,114243,pick-114243-1-27,no,,no final result
+P135,BD,114243,pick-114243-1-30,no,,no final result
+P135,BD,114243,pick-114243-1-31,no,,defensive rebound
+P121,BD,114243,pick-114243-1-32,no,,no final result
+P120,L,114243,pick-114243-1-32,no,,no final result
+P134,SD,114243,pick-114243-2-34,no,,no final result
+P052,GK,114243,pick-114243-2-34,no,,no final result
+P136,BD,114243,pick-114243-2-39,no,,shot made
+P035,SD,114243,pick-114243-2-39,yes,Phase 2: screener receives alone,shot made
+P134,GK,114243,pick-114243-2-39,no,,shot made
+P052,L,114243,pick-114243-2-39,no,,shot made
+P133,BD,114243,pick-114243-2-40,no,,offensive rebound
+P120,SD,114243,pick-114243-2-40,no,,offensive rebound
+P012,GK,114243,pick-114243-2-40,no,,offensive rebound
+P058,L,114243,pick-114243-2-40,no,,offensive rebound
+P133,BD,114243,pick-114243-2-41,no,,defensive rebound
+P120,SD,114243,pick-114243-2-41,no,,defensive rebound
+P012,GK,114243,pick-114243-2-41,no,,defensive rebound
+P058,L,114243,pick-114243-2-41,yes,Phase 2: open shot for his man,defensive rebound
+P136,BD,114243,pick-114243-2-44,no,,defensive rebound
+P031,SD,114243,pick-114243-2-44,no,,defensive rebound
+P052,GK,114243,pick-114243-2-44,yes,Phase 2: loses the 1-on-1 in the corner,defensive rebound
+P134,L,114243,pick-114243-2-44,no,,defensive rebound
+P136,BD,114243,pick-114243-2-46,no,,offensive rebound
+P031,SD,114243,pick-114243-2-46,no,,offensive rebound
+P134,GK,114243,pick-114243-2-46,yes,Phase 2: open shot for his man,offensive rebound
+P134,SD,114243,pick-114243-2-48,no,,no final result
+P136,BD,114243,pick-114243-2-49,no,,foul on the shot
+P031,SD,114243,pick-114243-2-49,yes,Phase 1: ball handler turns the corner and attacks,foul on the shot
+P134,GK,114243,pick-114243-2-49,no,,foul on the shot
+P052,L,114243,pick-114243-2-49,no,,foul on the shot
+P009,SD,114243,pick-114243-2-50,no,,offensive rebound
+P122,L,114243,pick-114243-2-50,no,,offensive rebound
+P122,BD,114243,pick-114243-2-52,no,,no final result
+P119,SD,114243,pick-114243-2-52,no,,no final result
+P058,GK,114243,pick-114243-2-52,no,,no final result
+P121,BD,114243,pick-114243-2-57,no,,shot made
+P009,SD,114243,pick-114243-2-57,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P120,L,114243,pick-114243-2-57,no,,shot made
+P121,BD,114243,pick-114243-2-61,no,,defensive rebound
+P120,SD,114243,pick-114243-2-61,no,,defensive rebound
+P122,L,114243,pick-114243-2-61,no,,defensive rebound
+P135,BD,114243,pick-114243-3-67,no,,defensive rebound
+P134,SD,114243,pick-114243-3-67,no,,defensive rebound
+P052,L,114243,pick-114243-3-67,no,,defensive rebound
+P135,BD,114243,pick-114243-3-70,no,,shot made
+P134,SD,114243,pick-114243-3-70,no,,shot made
+P052,L,114243,pick-114243-3-70,no,,shot made
+P133,BD,114243,pick-114243-3-72,no,,shot made
+P058,L,114243,pick-114243-3-72,no,,shot made
+P121,BD,114243,pick-114243-3-75,no,,defensive rebound
+P058,L,114243,pick-114243-3-75,no,,defensive rebound
+P121,BD,114243,pick-114243-3-78,no,,shot made
+P120,SD,114243,pick-114243-3-78,no,,shot made
+P012,GK,114243,pick-114243-3-78,no,,shot made
+P058,L,114243,pick-114243-3-78,no,,shot made
+P030,BD,114243,pick-114243-3-79,no,,foul on the shot
+P035,SD,114243,pick-114243-3-79,no,,foul on the shot
+P134,L,114243,pick-114243-3-79,no,,foul on the shot
+P135,BD,114243,pick-114243-3-80,no,,no final result
+P035,SD,114243,pick-114243-3-80,no,,no final result
+P134,GK,114243,pick-114243-3-80,no,,no final result
+P136,BD,114243,pick-114243-3-83,no,,shot made
+P134,GK,114243,pick-114243-3-83,yes,Phase 2: open shot for his man,shot made
+P052,L,114243,pick-114243-3-83,no,,shot made
+P136,BD,114243,pick-114243-3-89,no,,shot made
+P052,L,114243,pick-114243-3-89,yes,"Phase 2: loses the 1-on-1, his man touches the paint",shot made
+P133,BD,114243,pick-114243-3-92,yes,Phase 1: clean pass to the screener,no final result
+P119,SD,114243,pick-114243-3-92,no,,no final result
+P122,L,114243,pick-114243-3-92,no,,no final result
+P122,BD,114243,pick-114243-3-95,yes,Phase 1: clean pass to the screener,no final result
+P119,SD,114243,pick-114243-3-95,no,,no final result
+P012,GK,114243,pick-114243-3-95,no,,no final result
+P133,BD,114243,pick-114243-3-96,no,,shot made
+P119,SD,114243,pick-114243-3-96,no,,shot made
+P122,L,114243,pick-114243-3-96,no,,shot made
+P135,BD,114243,pick-114243-4-98,no,,no final result
+P035,SD,114243,pick-114243-4-98,no,,no final result
+P052,L,114243,pick-114243-4-98,no,,no final result
+P133,BD,114243,pick-114243-4-100,no,,defensive rebound
+P120,SD,114243,pick-114243-4-100,no,,defensive rebound
+P009,SD,114243,pick-114243-4-102,no,,shot made
+P120,L,114243,pick-114243-4-102,no,,shot made
+P120,SD,114243,pick-114243-4-108,no,,no final result
+P009,SD,114243,pick-114243-4-109,no,,offensive rebound
+P030,BD,114243,pick-114243-4-110,no,,defensive rebound
+P035,SD,114243,pick-114243-4-110,no,,defensive rebound
+P134,L,114243,pick-114243-4-110,no,,defensive rebound
+P121,BD,114243,pick-114243-4-112,no,,no final result
+P119,SD,114243,pick-114243-4-112,yes,Closing Phase 1: triangle with the screener,no final result
+P119,SD,114243,pick-114243-4-113,no,,ball out (attack)
+P121,BD,114243,pick-114243-4-116,no,,ball out (attack)
+P009,SD,114243,pick-114243-4-116,no,,ball out (attack)
+P058,L,114243,pick-114243-4-116,no,,ball out (attack)
+P121,BD,114243,pick-114243-4-118,no,,offensive rebound
+P009,SD,114243,pick-114243-4-118,no,,offensive rebound
+P058,L,114243,pick-114243-4-118,no,,offensive rebound
+P121,BD,114243,pick-114243-4-121,no,,no final result
+P009,SD,114243,pick-114243-4-121,no,,no final result
+P058,GK,114243,pick-114243-4-121,no,,no final result
+P122,L,114243,pick-114243-4-121,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P122,BD,114243,pick-114243-4-122,no,,offensive rebound
+P009,SD,114243,pick-114243-4-122,no,,offensive rebound
+P121,BD,114243,pick-114243-4-123,no,,no final result
+P058,GK,114243,pick-114243-4-123,no,,no final result
+P120,L,114243,pick-114243-4-123,no,,no final result
+P122,BD,114243,pick-114243-4-124,no,,no final result
+P120,SD,114243,pick-114243-4-124,no,,no final result
+P012,GK,114243,pick-114243-4-124,no,,no final result
+P058,L,114243,pick-114243-4-124,no,,no final result
+P030,BD,114243,pick-114243-4-126,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P031,SD,114243,pick-114243-4-126,no,,no final result
+P052,GK,114243,pick-114243-4-126,no,,no final result
+P134,L,114243,pick-114243-4-126,no,,no final result
+P135,BD,114243,pick-114243-4-127,no,,shot made
+P031,SD,114243,pick-114243-4-127,yes,Phase 1: ball handler turns the corner and attacks,shot made
+P052,L,114243,pick-114243-4-127,no,,shot made
+P058,GK,114243,pick-114243-4-129,no,,shot made
+P120,SD,114243,pick-114243-4-132,yes,Phase 2: screener's defender does not recover in time,shot made
+P058,GK,114243,pick-114243-4-132,no,,shot made
+P135,BD,114243,pick-114243-4-133,no,,defensive rebound
+P120,SD,114243,pick-114243-4-134,no,,defensive rebound
+P058,L,114243,pick-114243-4-135,no,,foul on the shot
+P005,BD,178442,pick-178442-1-1,no,,defensive rebound
+P019,SD,178442,pick-178442-1-1,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P117,SD,178442,pick-178442-1-6,no,,foul on the shot
+P019,L,178442,pick-178442-1-6,no,,foul on the shot
+P117,SD,178442,pick-178442-1-9,no,,no final result
+P057,L,178442,pick-178442-1-9,no,,no final result
+P117,SD,178442,pick-178442-1-13,no,,shot made
+P019,L,178442,pick-178442-1-13,no,,shot made
+P019,SD,178442,pick-178442-1-15,no,,no final result
+P019,SD,178442,pick-178442-1-18,no,,no final result
+P117,SD,178442,pick-178442-1-20,no,,shot made
+P019,L,178442,pick-178442-1-20,no,,shot made
+P116,BD,178442,pick-178442-1-22,no,,shot made
+P117,SD,178442,pick-178442-1-22,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P019,L,178442,pick-178442-1-22,no,,shot made
+P116,BD,178442,pick-178442-1-31,no,,defensive rebound
+P005,L,178442,pick-178442-1-31,no,,defensive rebound
+P106,BD,178442,pick-178442-1-32,no,,shot made
+P059,SD,178442,pick-178442-1-32,no,,shot made
+P005,BD,178442,pick-178442-2-35,no,,shot made
+P002,GK,178442,pick-178442-2-35,yes,"Phase 2: loses the 1-on-1, his man touches the paint",shot made
+P106,BD,178442,pick-178442-2-38,no,,shot made
+P021,L,178442,pick-178442-2-38,no,,shot made
+P057,BD,178442,pick-178442-2-44,no,,no final result
+P131,SD,178442,pick-178442-2-44,no,,no final result
+P002,GK,178442,pick-178442-2-44,no,,no final result
+P005,BD,178442,pick-178442-2-45,no,,no final result
+P131,SD,178442,pick-178442-2-45,no,,no final result
+P002,GK,178442,pick-178442-2-45,no,,no final result
+P057,BD,178442,pick-178442-2-48,no,,no final result
+P019,SD,178442,pick-178442-2-48,no,,no final result
+P002,GK,178442,pick-178442-2-48,no,,no final result
+P005,L,178442,pick-178442-2-48,no,,no final result
+P019,BD,178442,pick-178442-2-50,no,,shot made
+P131,SD,178442,pick-178442-2-50,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P019,BD,178442,pick-178442-2-54,no,,no final result
+P131,SD,178442,pick-178442-2-54,no,,no final result
+P002,GK,178442,pick-178442-2-54,no,,no final result
+P057,L,178442,pick-178442-2-54,no,,no final result
+P019,BD,178442,pick-178442-2-55,yes,Phase 1: clean pass to the screener,shot made
+P002,GK,178442,pick-178442-2-55,no,,shot made
+P057,L,178442,pick-178442-2-55,no,,shot made
+P019,BD,178442,pick-178442-2-60,no,,ball out (attack)
+P131,SD,178442,pick-178442-2-60,no,,ball out (attack)
+P002,GK,178442,pick-178442-2-60,no,,ball out (attack)
+P104,BD,178442,pick-178442-2-63,yes,Phase 1: clean pass to the screener,shot made
+P105,SD,178442,pick-178442-2-63,no,,shot made
+P005,BD,178442,pick-178442-2-68,no,,defensive rebound
+P117,SD,178442,pick-178442-2-68,no,,defensive rebound
+P104,BD,178442,pick-178442-2-70,no,,no final result
+P059,SD,178442,pick-178442-2-70,no,,no final result
+P055,L,178442,pick-178442-2-70,no,,no final result
+P104,BD,178442,pick-178442-2-71,no,,no final result
+P059,SD,178442,pick-178442-2-71,no,,no final result
+P055,L,178442,pick-178442-2-71,no,,no final result
+P116,BD,178442,pick-178442-2-73,no,,shot made
+P131,SD,178442,pick-178442-2-73,yes,Phase 2: screener's defender does not recover in time,shot made
+P002,GK,178442,pick-178442-2-73,no,,shot made
+P106,BD,178442,pick-178442-3-75,no,,no final result
+P105,SD,178442,pick-178442-3-75,no,,no final result
+P021,L,178442,pick-178442-3-75,no,,no final result
+P105,SD,178442,pick-178442-3-77,no,,no final result
+P055,L,178442,pick-178442-3-77,no,,no final result
+P105,SD,178442,pick-178442-3-79,no,,no final result
+P055,L,178442,pick-178442-3-79,no,,no final result
+P105,SD,178442,pick-178442-3-80,no,,shot made
+P021,L,178442,pick-178442-3-80,no,,shot made
+P057,BD,178442,pick-178442-3-81,no,,no final result
+P019,SD,178442,pick-178442-3-81,no,,no final result
+P005,L,178442,pick-178442-3-81,no,,no final result
+P057,BD,178442,pick-178442-3-82,no,,shot made
+P019,L,178442,pick-178442-3-82,no,,shot made
+P057,BD,178442,pick-178442-3-84,no,,offensive rebound
+P019,SD,178442,pick-178442-3-84,yes,"Closing Phase 1: screen broken, ball handler shoots",offensive rebound
+P005,L,178442,pick-178442-3-84,no,,offensive rebound
+P106,BD,178442,pick-178442-3-87,no,,defensive rebound
+P105,SD,178442,pick-178442-3-87,no,,defensive rebound
+P116,BD,178442,pick-178442-3-93,no,,no final result
+P059,SD,178442,pick-178442-3-104,no,,shot made
+P021,L,178442,pick-178442-4-109,no,,foul on the shot
+P005,BD,178442,pick-178442-4-112,no,,no final result
+P057,L,178442,pick-178442-4-112,yes,Phase 1: pass behind the defence,no final result
+P116,BD,178442,pick-178442-4-113,no,,offensive rebound
+P057,L,178442,pick-178442-4-113,no,,offensive rebound
+P106,BD,178442,pick-178442-4-116,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P021,L,178442,pick-178442-4-116,no,,no final result
+P106,BD,178442,pick-178442-4-122,no,,no final result
+P059,SD,178442,pick-178442-4-122,no,,no final result
+P021,L,178442,pick-178442-4-122,no,,no final result
+P019,BD,178442,pick-178442-4-132,no,,no final result
+P019,BD,178442,pick-178442-4-135,no,,offensive rebound
+P117,SD,178442,pick-178442-4-135,no,,offensive rebound
+P002,GK,178442,pick-178442-4-135,no,,offensive rebound
+P057,L,178442,pick-178442-4-135,no,,offensive rebound
+P106,BD,178442,pick-178442-4-137,no,,no final result
+P055,L,178442,pick-178442-4-137,no,,no final result
+P117,SD,178442,pick-178442-4-139,no,,defensive rebound
+P005,L,178442,pick-178442-4-139,no,,defensive rebound
+P105,SD,178442,pick-178442-4-140,no,,shot made
+P057,BD,178442,pick-178442-4-147,no,,ball out (defence)
+P131,SD,178442,pick-178442-4-147,yes,"Closing Phase 1: screen broken, ball handler shoots",ball out (defence)
+P002,GK,178442,pick-178442-4-147,no,,ball out (defence)
+P005,L,178442,pick-178442-4-147,no,,ball out (defence)
+P005,BD,178442,pick-178442-5-148,no,,shot made
+P057,BD,178442,pick-178442-5-153,yes,Phase 1: clean pass to the screener,shot made
+P005,BD,178442,pick-178442-5-157,no,,offensive rebound
+P131,SD,178442,pick-178442-5-157,no,,offensive rebound
+P002,GK,178442,pick-178442-5-157,no,,offensive rebound
+P057,L,178442,pick-178442-5-157,yes,"Phase 2: loses the 1-on-1, his man touches the paint",offensive rebound
+P057,BD,178442,pick-178442-5-159,no,,no final result
+P019,SD,178442,pick-178442-5-159,no,,no final result
+P104,BD,178442,pick-178442-5-163,no,,shot made
+P104,BD,178442,pick-178442-5-166,no,,no rebound recorded
+P059,SD,178442,pick-178442-5-166,no,,no rebound recorded
+P137,BD,179612,pick-179612-1-0,no,,foul on the shot
+P054,SD,179612,pick-179612-1-0,no,,foul on the shot
+P102,SD,179612,pick-179612-1-2,yes,Phase 2: screener receives alone,no final result
+P001,N,179612,pick-179612-1-2,no,,no final result
+P100,GK,179612,pick-179612-1-2,no,,no final result
+P101,L,179612,pick-179612-1-2,no,,no final result
+P101,BD,179612,pick-179612-1-5,no,,defensive rebound
+P100,SD,179612,pick-179612-1-5,no,,defensive rebound
+P102,N,179612,pick-179612-1-5,no,,defensive rebound
+P001,GK,179612,pick-179612-1-5,no,,defensive rebound
+P040,L,179612,pick-179612-1-5,no,,defensive rebound
+P101,BD,179612,pick-179612-1-7,no,,shot made
+P100,GK,179612,pick-179612-1-7,no,,shot made
+P007,BD,179612,pick-179612-1-8,no,,defensive rebound
+P091,SD,179612,pick-179612-1-8,no,,defensive rebound
+P054,L,179612,pick-179612-1-8,no,,defensive rebound
+P007,BD,179612,pick-179612-1-11,yes,Phase 1: clean pass to the screener,offensive rebound
+P091,SD,179612,pick-179612-1-11,no,,offensive rebound
+P054,GK,179612,pick-179612-1-11,no,,offensive rebound
+P101,BD,179612,pick-179612-1-13,no,,no final result
+P102,SD,179612,pick-179612-1-13,no,,no final result
+P100,GK,179612,pick-179612-1-13,no,,no final result
+P040,L,179612,pick-179612-1-13,no,,no final result
+P101,BD,179612,pick-179612-1-14,no,,ball out (attack)
+P102,SD,179612,pick-179612-1-14,no,,ball out (attack)
+P001,N,179612,pick-179612-1-14,no,,ball out (attack)
+P100,GK,179612,pick-179612-1-14,no,,ball out (attack)
+P040,L,179612,pick-179612-1-14,no,,ball out (attack)
+P132,BD,179612,pick-179612-1-16,no,,offensive rebound
+P091,SD,179612,pick-179612-1-16,no,,offensive rebound
+P089,GK,179612,pick-179612-1-16,no,,offensive rebound
+P017,BD,179612,pick-179612-1-18,no,,no final result
+P089,GK,179612,pick-179612-1-18,no,,no final result
+P008,BD,179612,pick-179612-1-21,no,,shot made
+P018,SD,179612,pick-179612-1-21,no,,shot made
+P103,N,179612,pick-179612-1-21,no,,shot made
+P027,GK,179612,pick-179612-1-21,no,,shot made
+P099,L,179612,pick-179612-1-21,no,,shot made
+P099,GK,179612,pick-179612-1-22,no,,no final result
+P103,L,179612,pick-179612-1-22,no,,no final result
+P008,BD,179612,pick-179612-1-23,no,,defensive rebound
+P018,SD,179612,pick-179612-1-23,yes,Phase 2: screener receives alone,defensive rebound
+P103,N,179612,pick-179612-1-23,no,,defensive rebound
+P099,GK,179612,pick-179612-1-23,no,,defensive rebound
+P027,L,179612,pick-179612-1-23,no,,defensive rebound
+P087,BD,179612,pick-179612-1-24,no,,defensive rebound
+P088,SD,179612,pick-179612-1-24,no,,defensive rebound
+P089,GK,179612,pick-179612-1-24,no,,defensive rebound
+P023,L,179612,pick-179612-1-24,no,,defensive rebound
+P101,BD,179612,pick-179612-1-25,no,,no final result
+P027,GK,179612,pick-179612-1-25,no,,no final result
+P099,L,179612,pick-179612-1-25,no,,no final result
+P101,BD,179612,pick-179612-1-26,no,,no final result
+P103,N,179612,pick-179612-1-26,yes,Phase 1: his man catches and shoots or gets past him,no final result
+P027,GK,179612,pick-179612-1-26,no,,no final result
+P099,L,179612,pick-179612-1-26,no,,no final result
+P103,BD,179612,pick-179612-1-27,no,,shot made
+P027,GK,179612,pick-179612-1-27,no,,shot made
+P099,L,179612,pick-179612-1-27,no,,shot made
+P090,SD,179612,pick-179612-1-28,no,,no final result
+P017,L,179612,pick-179612-1-28,no,,no final result
+P017,BD,179612,pick-179612-1-30,no,,no final result
+P090,SD,179612,pick-179612-1-30,no,,no final result
+P087,N,179612,pick-179612-1-30,no,,no final result
+P023,GK,179612,pick-179612-1-30,no,,no final result
+P089,L,179612,pick-179612-1-30,no,,no final result
+P008,BD,179612,pick-179612-2-31,no,,no final result
+P102,SD,179612,pick-179612-2-31,no,,no final result
+P100,GK,179612,pick-179612-2-31,no,,no final result
+P040,L,179612,pick-179612-2-31,no,,no final result
+P017,BD,179612,pick-179612-2-32,no,,no final result
+P087,N,179612,pick-179612-2-32,no,,no final result
+P089,GK,179612,pick-179612-2-32,no,,no final result
+P087,BD,179612,pick-179612-2-33,no,,shot made
+P090,SD,179612,pick-179612-2-33,yes,Phase 2: screener's defender does not recover in time,shot made
+P023,GK,179612,pick-179612-2-33,no,,shot made
+P089,L,179612,pick-179612-2-33,no,,shot made
+P008,BD,179612,pick-179612-2-34,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P102,SD,179612,pick-179612-2-34,no,,no final result
+P008,BD,179612,pick-179612-2-35,no,,shot made
+P100,SD,179612,pick-179612-2-35,no,,shot made
+P102,N,179612,pick-179612-2-35,no,,shot made
+P087,BD,179612,pick-179612-2-36,no,,no final result
+P090,SD,179612,pick-179612-2-36,no,,no final result
+P089,L,179612,pick-179612-2-36,no,,no final result
+P008,BD,179612,pick-179612-2-39,no,,shot made
+P100,SD,179612,pick-179612-2-39,no,,shot made
+P090,SD,179612,pick-179612-2-40,no,,no final result
+P023,GK,179612,pick-179612-2-40,no,,no final result
+P090,SD,179612,pick-179612-2-41,no,,no final result
+P087,N,179612,pick-179612-2-41,no,,no final result
+P023,GK,179612,pick-179612-2-41,no,,no final result
+P089,L,179612,pick-179612-2-41,no,,no final result
+P087,BD,179612,pick-179612-2-42,no,,ball out (defence)
+P090,SD,179612,pick-179612-2-42,yes,Phase 2: screener receives alone,ball out (defence)
+P089,GK,179612,pick-179612-2-42,no,,ball out (defence)
+P023,L,179612,pick-179612-2-42,no,,ball out (defence)
+P103,BD,179612,pick-179612-2-43,no,,no final result
+P087,BD,179612,pick-179612-2-45,no,,offensive rebound
+P090,SD,179612,pick-179612-2-45,no,,offensive rebound
+P023,L,179612,pick-179612-2-45,yes,Closing Phase 1: pass-behind receiver shoots,offensive rebound
+P087,BD,179612,pick-179612-2-46,no,,no final result
+P090,SD,179612,pick-179612-2-46,no,,no final result
+P023,L,179612,pick-179612-2-46,no,,no final result
+P102,SD,179612,pick-179612-2-48,no,,shot made
+P027,GK,179612,pick-179612-2-48,no,,shot made
+P103,BD,179612,pick-179612-2-51,no,,no final result
+P001,N,179612,pick-179612-2-51,no,,no final result
+P101,L,179612,pick-179612-2-51,no,,no final result
+P103,BD,179612,pick-179612-2-52,no,,no final result
+P018,SD,179612,pick-179612-2-52,no,,no final result
+P001,N,179612,pick-179612-2-52,no,,no final result
+P027,GK,179612,pick-179612-2-52,no,,no final result
+P101,L,179612,pick-179612-2-52,no,,no final result
+P101,BD,179612,pick-179612-2-53,no,,no final result
+P018,SD,179612,pick-179612-2-53,no,,no final result
+P103,N,179612,pick-179612-2-53,no,,no final result
+P001,GK,179612,pick-179612-2-53,no,,no final result
+P027,L,179612,pick-179612-2-53,no,,no final result
+P101,BD,179612,pick-179612-2-54,no,,shot made
+P018,SD,179612,pick-179612-2-54,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P027,GK,179612,pick-179612-2-54,no,,shot made
+P137,BD,179612,pick-179612-2-55,no,,no final result
+P054,SD,179612,pick-179612-2-55,no,,no final result
+P091,SD,179612,pick-179612-2-56,no,,shot made
+P054,GK,179612,pick-179612-2-56,no,,shot made
+P132,BD,179612,pick-179612-2-60,no,,no final result
+P054,SD,179612,pick-179612-2-60,no,,no final result
+P137,BD,179612,pick-179612-2-63,no,,defensive rebound
+P091,SD,179612,pick-179612-2-63,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P089,GK,179612,pick-179612-2-63,no,,defensive rebound
+P101,BD,179612,pick-179612-2-64,no,,no final result
+P018,SD,179612,pick-179612-2-64,yes,Phase 2: screener's defender does not recover in time,no final result
+P001,GK,179612,pick-179612-2-64,no,,no final result
+P103,L,179612,pick-179612-2-64,no,,no final result
+P137,BD,179612,pick-179612-2-65,no,,no final result
+P091,SD,179612,pick-179612-2-65,no,,no final result
+P089,GK,179612,pick-179612-2-65,no,,no final result
+P103,BD,179612,pick-179612-2-68,no,,no final result
+P027,L,179612,pick-179612-2-71,no,,defensive rebound
+P017,BD,179612,pick-179612-2-72,no,,shot made
+P088,SD,179612,pick-179612-2-72,no,,shot made
+P087,BD,179612,pick-179612-2-77,no,,no final result
+P088,SD,179612,pick-179612-2-77,no,,no final result
+P017,L,179612,pick-179612-2-77,no,,no final result
+P087,BD,179612,pick-179612-2-78,no,,shot made
+P088,SD,179612,pick-179612-2-78,no,,shot made
+P017,L,179612,pick-179612-2-78,no,,shot made
+P137,BD,179612,pick-179612-3-81,yes,Phase 1: clean pass to the screener,shot made
+P088,SD,179612,pick-179612-3-81,no,,shot made
+P089,GK,179612,pick-179612-3-81,no,,shot made
+P023,L,179612,pick-179612-3-81,no,,shot made
+P103,BD,179612,pick-179612-3-82,no,,offensive rebound
+P102,SD,179612,pick-179612-3-82,no,,offensive rebound
+P100,GK,179612,pick-179612-3-82,no,,offensive rebound
+P099,L,179612,pick-179612-3-82,yes,Closing Phase 1: pass-behind receiver shoots,offensive rebound
+P101,BD,179612,pick-179612-3-83,no,,no final result
+P102,SD,179612,pick-179612-3-83,no,,no final result
+P103,N,179612,pick-179612-3-83,no,,no final result
+P100,GK,179612,pick-179612-3-83,no,,no final result
+P099,L,179612,pick-179612-3-83,no,,no final result
+P101,BD,179612,pick-179612-3-84,yes,Phase 1: clean pass to the screener,shot made
+P102,SD,179612,pick-179612-3-84,no,,shot made
+P100,GK,179612,pick-179612-3-84,no,,shot made
+P103,L,179612,pick-179612-3-84,no,,shot made
+P103,BD,179612,pick-179612-3-86,no,,no final result
+P102,SD,179612,pick-179612-3-86,no,,no final result
+P100,GK,179612,pick-179612-3-86,no,,no final result
+P101,L,179612,pick-179612-3-86,no,,no final result
+P102,SD,179612,pick-179612-3-87,no,,defensive rebound
+P103,N,179612,pick-179612-3-87,no,,defensive rebound
+P100,GK,179612,pick-179612-3-87,no,,defensive rebound
+P101,L,179612,pick-179612-3-87,no,,defensive rebound
+P101,BD,179612,pick-179612-3-89,no,,no final result
+P100,SD,179612,pick-179612-3-89,no,,no final result
+P103,N,179612,pick-179612-3-89,no,,no final result
+P099,L,179612,pick-179612-3-89,no,,no final result
+P100,SD,179612,pick-179612-3-90,no,,no final result
+P102,N,179612,pick-179612-3-90,no,,no final result
+P101,L,179612,pick-179612-3-90,no,,no final result
+P101,BD,179612,pick-179612-3-91,no,,shot made
+P102,SD,179612,pick-179612-3-91,no,,shot made
+P100,GK,179612,pick-179612-3-91,no,,shot made
+P103,L,179612,pick-179612-3-91,no,,shot made
+P132,BD,179612,pick-179612-3-92,no,,shot made
+P088,SD,179612,pick-179612-3-92,yes,Phase 1: ball handler turns the corner and attacks,shot made
+P089,GK,179612,pick-179612-3-92,no,,shot made
+P101,BD,179612,pick-179612-3-93,no,,defensive rebound
+P100,SD,179612,pick-179612-3-93,yes,Phase 2: screener's defender does not recover in time,defensive rebound
+P102,N,179612,pick-179612-3-93,no,,defensive rebound
+P099,GK,179612,pick-179612-3-93,no,,defensive rebound
+P103,L,179612,pick-179612-3-93,no,,defensive rebound
+P101,BD,179612,pick-179612-3-95,yes,Phase 1: clean pass to the screener,no final result
+P102,SD,179612,pick-179612-3-95,no,,no final result
+P100,GK,179612,pick-179612-3-95,no,,no final result
+P103,L,179612,pick-179612-3-95,no,,no final result
+P103,BD,179612,pick-179612-3-96,no,,shot made
+P102,SD,179612,pick-179612-3-96,no,,shot made
+P100,GK,179612,pick-179612-3-96,no,,shot made
+P099,L,179612,pick-179612-3-96,no,,shot made
+P132,BD,179612,pick-179612-3-97,no,,no final result
+P091,SD,179612,pick-179612-3-97,no,,no final result
+P023,GK,179612,pick-179612-3-97,no,,no final result
+P089,L,179612,pick-179612-3-97,no,,no final result
+P007,BD,179612,pick-179612-3-100,no,,defensive rebound
+P091,SD,179612,pick-179612-3-100,no,,defensive rebound
+P054,GK,179612,pick-179612-3-100,no,,defensive rebound
+P089,L,179612,pick-179612-3-100,no,,defensive rebound
+P101,BD,179612,pick-179612-3-101,no,,ball out (defence)
+P018,SD,179612,pick-179612-3-101,no,,ball out (defence)
+P103,N,179612,pick-179612-3-101,no,,ball out (defence)
+P027,GK,179612,pick-179612-3-101,no,,ball out (defence)
+P099,L,179612,pick-179612-3-101,no,,ball out (defence)
+P017,BD,179612,pick-179612-3-102,no,,foul on the shot
+P091,SD,179612,pick-179612-3-102,no,,foul on the shot
+P087,N,179612,pick-179612-3-102,no,,foul on the shot
+P054,GK,179612,pick-179612-3-102,no,,foul on the shot
+P018,SD,179612,pick-179612-3-103,no,,shot made
+P027,GK,179612,pick-179612-3-103,no,,shot made
+P040,L,179612,pick-179612-3-103,no,,shot made
+P007,BD,179612,pick-179612-3-104,no,,no final result
+P091,SD,179612,pick-179612-3-104,no,,no final result
+P017,L,179612,pick-179612-3-104,no,,no final result
+P087,BD,179612,pick-179612-3-107,yes,Phase 1: clean pass to the screener,defensive rebound
+P091,SD,179612,pick-179612-3-107,no,,defensive rebound
+P054,L,179612,pick-179612-3-107,no,,defensive rebound
+P008,BD,179612,pick-179612-3-108,yes,Phase 1: clean pass to the screener,shot made
+P018,SD,179612,pick-179612-3-108,no,,shot made
+P001,GK,179612,pick-179612-3-108,no,,shot made
+P027,L,179612,pick-179612-3-108,no,,shot made
+P007,BD,179612,pick-179612-3-110,no,,no final result
+P054,SD,179612,pick-179612-3-110,no,,no final result
+P087,N,179612,pick-179612-3-110,no,,no final result
+P087,BD,179612,pick-179612-3-113,no,,offensive rebound
+P091,SD,179612,pick-179612-3-113,no,,offensive rebound
+P017,L,179612,pick-179612-3-113,no,,offensive rebound
+P101,BD,179612,pick-179612-3-115,yes,Phase 1: clean pass to the screener,shot made
+P001,GK,179612,pick-179612-3-115,no,,shot made
+P027,L,179612,pick-179612-3-115,no,,shot made
+P007,BD,179612,pick-179612-3-117,no,,foul on the shot
+P054,SD,179612,pick-179612-3-117,no,,foul on the shot
+P087,N,179612,pick-179612-3-117,no,,foul on the shot
+P017,L,179612,pick-179612-3-117,no,,foul on the shot
+P091,SD,179612,pick-179612-3-119,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P017,L,179612,pick-179612-3-119,no,,shot made
+P017,BD,179612,pick-179612-4-127,no,,shot made
+P091,SD,179612,pick-179612-4-127,no,,shot made
+P023,GK,179612,pick-179612-4-127,no,,shot made
+P008,BD,179612,pick-179612-4-128,no,,shot made
+P018,SD,179612,pick-179612-4-128,yes,Phase 2: screener's defender does not recover in time,shot made
+P099,GK,179612,pick-179612-4-128,no,,shot made
+P103,L,179612,pick-179612-4-128,no,,shot made
+P017,BD,179612,pick-179612-4-129,no,,foul on the shot
+P091,SD,179612,pick-179612-4-129,no,,foul on the shot
+P023,GK,179612,pick-179612-4-129,no,,foul on the shot
+P008,BD,179612,pick-179612-4-130,no,,offensive rebound
+P018,SD,179612,pick-179612-4-130,no,,offensive rebound
+P103,N,179612,pick-179612-4-130,no,,offensive rebound
+P099,GK,179612,pick-179612-4-130,no,,offensive rebound
+P008,BD,179612,pick-179612-4-131,no,,no final result
+P018,SD,179612,pick-179612-4-131,no,,no final result
+P099,GK,179612,pick-179612-4-131,no,,no final result
+P103,L,179612,pick-179612-4-131,no,,no final result
+P103,BD,179612,pick-179612-4-132,no,,no final result
+P018,SD,179612,pick-179612-4-132,no,,no final result
+P100,GK,179612,pick-179612-4-132,no,,no final result
+P100,SD,179612,pick-179612-4-133,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P102,N,179612,pick-179612-4-133,no,,defensive rebound
+P099,GK,179612,pick-179612-4-133,no,,defensive rebound
+P102,SD,179612,pick-179612-4-135,no,,no final result
+P100,GK,179612,pick-179612-4-135,no,,no final result
+P099,L,179612,pick-179612-4-135,no,,no final result
+P102,SD,179612,pick-179612-4-136,no,,defensive rebound
+P132,BD,179612,pick-179612-4-139,no,,no final result
+P088,SD,179612,pick-179612-4-139,no,,no final result
+P054,GK,179612,pick-179612-4-139,no,,no final result
+P088,SD,179612,pick-179612-4-140,no,,no final result
+P054,GK,179612,pick-179612-4-140,no,,no final result
+P101,BD,179612,pick-179612-4-141,no,,foul on the shot
+P102,SD,179612,pick-179612-4-141,no,,foul on the shot
+P001,GK,179612,pick-179612-4-141,no,,foul on the shot
+P101,BD,179612,pick-179612-4-142,no,,defensive rebound
+P102,SD,179612,pick-179612-4-142,no,,defensive rebound
+P001,N,179612,pick-179612-4-142,no,,defensive rebound
+P027,L,179612,pick-179612-4-142,no,,defensive rebound
+P007,BD,179612,pick-179612-4-144,no,,defensive rebound
+P091,SD,179612,pick-179612-4-144,no,,defensive rebound
+P054,L,179612,pick-179612-4-144,no,,defensive rebound
+P007,BD,179612,pick-179612-4-145,no,,no final result
+P091,SD,179612,pick-179612-4-145,no,,no final result
+P054,GK,179612,pick-179612-4-145,no,,no final result
+P089,L,179612,pick-179612-4-145,no,,no final result
+P132,BD,179612,pick-179612-4-148,no,,shot made
+P091,SD,179612,pick-179612-4-148,no,,shot made
+P089,GK,179612,pick-179612-4-148,yes,Closing Phase 1: shot after the screener's roll,shot made
+P054,L,179612,pick-179612-4-148,no,,shot made
+P017,BD,179612,pick-179612-4-149,no,,shot made
+P091,SD,179612,pick-179612-4-149,no,,shot made
+P087,N,179612,pick-179612-4-149,no,,shot made
+P023,GK,179612,pick-179612-4-149,no,,shot made
+P054,L,179612,pick-179612-4-149,no,,shot made
+P101,BD,179612,pick-179612-4-150,no,,offensive rebound
+P018,SD,179612,pick-179612-4-150,yes,"Closing Phase 1: screen broken, ball handler shoots",offensive rebound
+P103,N,179612,pick-179612-4-150,no,,offensive rebound
+P001,GK,179612,pick-179612-4-150,no,,offensive rebound
+P027,L,179612,pick-179612-4-150,no,,offensive rebound
+P103,BD,179612,pick-179612-4-152,no,,defensive rebound
+P018,SD,179612,pick-179612-4-152,no,,defensive rebound
+P100,GK,179612,pick-179612-4-152,no,,defensive rebound
+P050,BD,184439,pick-184439-1-2,no,,no final result
+P050,BD,184439,pick-184439-1-3,no,,no final result
+P033,GK,184439,pick-184439-1-3,no,,no final result
+P050,BD,184439,pick-184439-1-13,no,,no final result
+P060,SD,184439,pick-184439-1-13,no,,no final result
+P033,GK,184439,pick-184439-1-13,no,,no final result
+P060,SD,184439,pick-184439-1-18,no,,shot made
+P033,GK,184439,pick-184439-1-18,yes,Closing Phase 1: shot after the screener's roll,shot made
+P085,SD,184439,pick-184439-1-20,yes,Closing Phase 1: triangle with the screener,shot made
+P082,GK,184439,pick-184439-1-20,no,,shot made
+P083,BD,184439,pick-184439-1-23,no,,no final result
+P085,SD,184439,pick-184439-1-23,yes,Phase 2: screener's defender does not recover in time,no final result
+P083,BD,184439,pick-184439-1-29,no,,no final result
+P085,SD,184439,pick-184439-1-29,no,,no final result
+P082,GK,184439,pick-184439-1-29,no,,no final result
+P081,L,184439,pick-184439-1-29,no,,no final result
+P083,BD,184439,pick-184439-1-30,no,,shot made
+P086,SD,184439,pick-184439-1-33,no,,no final result
+P082,GK,184439,pick-184439-1-33,no,,no final result
+P044,SD,184439,pick-184439-1-34,yes,Phase 1: ball handler turns the corner and attacks,offensive rebound
+P045,GK,184439,pick-184439-1-34,no,,offensive rebound
+P032,L,184439,pick-184439-1-34,no,,offensive rebound
+P086,SD,184439,pick-184439-1-36,no,,defensive rebound
+P081,L,184439,pick-184439-1-36,no,,defensive rebound
+P081,L,184439,pick-184439-2-37,no,,no final result
+P050,BD,184439,pick-184439-2-48,no,,shot made
+P044,SD,184439,pick-184439-2-48,yes,Phase 2: screener receives alone,shot made
+P045,GK,184439,pick-184439-2-48,no,,shot made
+P044,SD,184439,pick-184439-2-57,yes,Closing Phase 1: triangle with the screener,no final result
+P086,SD,184439,pick-184439-2-59,no,,offensive rebound
+P032,BD,184439,pick-184439-2-62,no,,no final result
+P044,SD,184439,pick-184439-2-62,no,,no final result
+P032,BD,184439,pick-184439-2-63,yes,Phase 2: ball handler assists from the paint,shot made
+P044,SD,184439,pick-184439-2-63,no,,shot made
+P086,SD,184439,pick-184439-2-65,no,,no final result
+P084,L,184439,pick-184439-2-65,no,,no final result
+P086,SD,184439,pick-184439-2-66,no,,offensive rebound
+P081,L,184439,pick-184439-2-66,no,,offensive rebound
+P046,BD,184439,pick-184439-2-67,no,,offensive rebound
+P085,SD,184439,pick-184439-2-67,no,,offensive rebound
+P050,BD,184439,pick-184439-2-69,no,,defensive rebound
+P060,SD,184439,pick-184439-2-69,yes,"Closing Phase 1: screen broken, ball handler shoots",defensive rebound
+P033,GK,184439,pick-184439-2-69,no,,defensive rebound
+P046,BD,184439,pick-184439-2-78,no,,no final result
+P084,L,184439,pick-184439-2-78,no,,no final result
+P085,SD,184439,pick-184439-3-86,no,,no final result
+P083,BD,184439,pick-184439-3-87,no,,no final result
+P085,SD,184439,pick-184439-3-87,no,,no final result
+P081,L,184439,pick-184439-3-87,no,,no final result
+P082,GK,184439,pick-184439-3-89,no,,no final result
+P083,BD,184439,pick-184439-3-95,no,,shot made
+P085,SD,184439,pick-184439-3-95,no,,shot made
+P082,GK,184439,pick-184439-3-95,no,,shot made
+P081,L,184439,pick-184439-3-95,no,,shot made
+P086,SD,184439,pick-184439-3-101,yes,Closing Phase 1: triangle with the screener,no final result
+P082,GK,184439,pick-184439-3-101,no,,no final result
+P081,L,184439,pick-184439-3-101,no,,no final result
+P083,BD,184439,pick-184439-3-102,no,,offensive rebound
+P086,SD,184439,pick-184439-3-102,no,,offensive rebound
+P060,SD,184439,pick-184439-3-112,no,,shot made
+P045,GK,184439,pick-184439-3-112,no,,shot made
+P032,BD,184439,pick-184439-3-117,no,,no final result
+P060,SD,184439,pick-184439-3-119,no,,defensive rebound
+P118,GK,184439,pick-184439-3-119,no,,defensive rebound
+P032,BD,184439,pick-184439-3-125,no,,foul on the shot
+P118,GK,184439,pick-184439-3-125,yes,Closing Phase 1: shot after the screener's roll,foul on the shot
+P046,BD,184439,pick-184439-3-126,yes,Phase 1: clean pass to the screener,ball out (defence)
+P086,SD,184439,pick-184439-3-126,no,,ball out (defence)
+P084,L,184439,pick-184439-3-126,no,,ball out (defence)
+P032,BD,184439,pick-184439-3-127,no,,no final result
+P033,GK,184439,pick-184439-3-127,no,,no final result
+P032,BD,184439,pick-184439-3-128,no,,no final result
+P118,GK,184439,pick-184439-3-128,no,,no final result
+P032,BD,184439,pick-184439-3-129,no,,shot made
+P118,GK,184439,pick-184439-3-129,no,,shot made
+P032,BD,184439,pick-184439-3-134,no,,no final result
+P118,GK,184439,pick-184439-3-134,no,,no final result
+P083,BD,184439,pick-184439-4-142,no,,shot made
+P085,SD,184439,pick-184439-4-142,no,,shot made
+P084,L,184439,pick-184439-4-142,yes,Phase 2: open shot for his man,shot made
+P046,BD,184439,pick-184439-4-144,no,,no final result
+P081,L,184439,pick-184439-4-144,no,,no final result
+P046,BD,184439,pick-184439-4-148,no,,defensive rebound
+P085,SD,184439,pick-184439-4-155,no,,no final result
+P084,L,184439,pick-184439-4-155,no,,no final result
+P085,SD,184439,pick-184439-4-156,no,,shot made
+P084,L,184439,pick-184439-4-156,no,,shot made
+P050,BD,184439,pick-184439-4-159,no,,no final result
+P060,SD,184439,pick-184439-4-161,no,,defensive rebound
+P032,L,184439,pick-184439-4-161,no,,defensive rebound
+P050,BD,184439,pick-184439-4-162,no,,no final result
+P032,L,184439,pick-184439-4-162,no,,no final result
+P050,BD,184439,pick-184439-4-165,no,,no final result
+P060,SD,184439,pick-184439-4-165,no,,no final result
+P045,GK,184439,pick-184439-4-165,no,,no final result
+P032,L,184439,pick-184439-4-165,no,,no final result
+P050,BD,184439,pick-184439-4-166,no,,shot made
+P060,SD,184439,pick-184439-4-166,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P086,SD,184439,pick-184439-4-167,no,,no final result
+P060,SD,184439,pick-184439-4-170,no,,no final result
+P045,GK,184439,pick-184439-4-170,no,,no final result
+P032,L,184439,pick-184439-4-170,no,,no final result
+P032,BD,184439,pick-184439-4-174,no,,defensive rebound
+P060,SD,184439,pick-184439-4-174,no,,defensive rebound
+P050,BD,184439,pick-184439-4-176,no,,no final result
+P112,BD,188630,pick-188630-1-1,no,,no final result
+P115,SD,188630,pick-188630-1-1,no,,no final result
+P114,GK,188630,pick-188630-1-1,no,,no final result
+P113,GK,188630,pick-188630-1-2,no,,defensive rebound
+P113,BD,188630,pick-188630-1-5,no,,no final result
+P115,SD,188630,pick-188630-1-5,no,,no final result
+P111,L,188630,pick-188630-1-5,no,,no final result
+P112,BD,188630,pick-188630-1-7,no,,shot made
+P115,SD,188630,pick-188630-1-7,no,,shot made
+P113,GK,188630,pick-188630-1-7,yes,Phase 2: open shot for his man,shot made
+P114,L,188630,pick-188630-1-7,no,,shot made
+P112,BD,188630,pick-188630-1-8,no,,no final result
+P115,SD,188630,pick-188630-1-8,no,,no final result
+P113,GK,188630,pick-188630-1-8,no,,no final result
+P111,L,188630,pick-188630-1-8,yes,"Phase 2: loses the 1-on-1, his man touches the paint",no final result
+P113,BD,188630,pick-188630-1-9,yes,Phase 1: clean pass to the screener,shot made
+P115,SD,188630,pick-188630-1-9,no,,shot made
+P114,GK,188630,pick-188630-1-9,no,,shot made
+P111,L,188630,pick-188630-1-9,no,,shot made
+P138,BD,188630,pick-188630-1-20,no,,no final result
+P049,SD,188630,pick-188630-1-20,no,,no final result
+P049,SD,188630,pick-188630-1-22,no,,no final result
+P138,N,188630,pick-188630-1-22,no,,no final result
+P013,GK,188630,pick-188630-1-22,no,,no final result
+P010,L,188630,pick-188630-1-22,no,,no final result
+P138,N,188630,pick-188630-1-24,no,,no final result
+P010,L,188630,pick-188630-1-24,no,,no final result
+P049,SD,188630,pick-188630-1-25,no,,defensive rebound
+P138,BD,188630,pick-188630-1-29,no,,shot made
+P049,SD,188630,pick-188630-1-29,no,,shot made
+P013,GK,188630,pick-188630-1-29,no,,shot made
+P138,N,188630,pick-188630-2-36,no,,no final result
+P013,GK,188630,pick-188630-2-36,no,,no final result
+P043,BD,188630,pick-188630-2-44,no,,shot made
+P113,BD,188630,pick-188630-2-45,yes,Phase 1: clean pass to the screener,no final result
+P138,N,188630,pick-188630-2-45,no,,no final result
+P013,GK,188630,pick-188630-2-45,no,,no final result
+P010,L,188630,pick-188630-2-45,no,,no final result
+P113,BD,188630,pick-188630-2-54,no,,ball out (defence)
+P115,SD,188630,pick-188630-2-54,no,,ball out (defence)
+P113,BD,188630,pick-188630-2-56,no,,defensive rebound
+P115,SD,188630,pick-188630-2-56,no,,defensive rebound
+P111,L,188630,pick-188630-2-56,no,,defensive rebound
+P112,BD,188630,pick-188630-2-57,no,,no final result
+P115,SD,188630,pick-188630-2-57,no,,no final result
+P113,GK,188630,pick-188630-2-57,no,,no final result
+P108,SD,188630,pick-188630-3-59,no,,no final result
+P003,BD,188630,pick-188630-3-62,no,,no final result
+P108,N,188630,pick-188630-3-62,no,,no final result
+P056,GK,188630,pick-188630-3-62,no,,no final result
+P112,BD,188630,pick-188630-3-65,no,,offensive rebound
+P049,SD,188630,pick-188630-3-65,no,,offensive rebound
+P049,SD,188630,pick-188630-3-66,yes,Phase 1: ball handler turns the corner and attacks,defensive rebound
+P113,GK,188630,pick-188630-3-67,no,,defensive rebound
+P043,BD,188630,pick-188630-3-74,no,,no final result
+P109,SD,188630,pick-188630-3-74,no,,no final result
+P113,BD,188630,pick-188630-3-77,no,,no final result
+P049,SD,188630,pick-188630-3-77,no,,no final result
+P013,GK,188630,pick-188630-3-77,no,,no final result
+P111,L,188630,pick-188630-3-77,no,,no final result
+P139,BD,188630,pick-188630-3-82,no,,offensive rebound
+P109,SD,188630,pick-188630-3-82,no,,offensive rebound
+P056,GK,188630,pick-188630-3-82,no,,offensive rebound
+P108,GK,188630,pick-188630-3-83,yes,Closing Phase 1: shot after the screener's roll,offensive rebound
+P138,BD,188630,pick-188630-3-89,no,,foul on the shot
+P115,SD,188630,pick-188630-3-89,no,,foul on the shot
+P114,GK,188630,pick-188630-3-89,no,,foul on the shot
+P010,L,188630,pick-188630-3-89,no,,foul on the shot
+P043,BD,188630,pick-188630-3-90,no,,defensive rebound
+P109,SD,188630,pick-188630-3-90,no,,defensive rebound
+P108,N,188630,pick-188630-3-90,no,,defensive rebound
+P056,L,188630,pick-188630-3-90,no,,defensive rebound
+P138,BD,188630,pick-188630-3-91,no,,no final result
+P115,SD,188630,pick-188630-3-91,no,,no final result
+P114,L,188630,pick-188630-3-91,no,,no final result
+P138,BD,188630,pick-188630-3-92,no,,defensive rebound
+P115,SD,188630,pick-188630-3-92,no,,defensive rebound
+P114,L,188630,pick-188630-3-92,no,,defensive rebound
+P139,BD,188630,pick-188630-3-93,no,,ball out (attack)
+P109,SD,188630,pick-188630-3-93,yes,"Closing Phase 1: screen broken, ball handler shoots",ball out (attack)
+P108,GK,188630,pick-188630-3-93,no,,ball out (attack)
+P056,L,188630,pick-188630-3-93,no,,ball out (attack)
+P139,BD,188630,pick-188630-4-94,no,,offensive rebound
+P109,SD,188630,pick-188630-4-94,no,,offensive rebound
+P043,GK,188630,pick-188630-4-94,no,,offensive rebound
+P056,L,188630,pick-188630-4-94,no,,offensive rebound
+P138,BD,188630,pick-188630-4-99,no,,shot made
+P115,SD,188630,pick-188630-4-99,yes,"Closing Phase 1: screen broken, ball handler shoots",shot made
+P114,L,188630,pick-188630-4-99,no,,shot made
+P115,SD,188630,pick-188630-4-105,no,,no final result
+P138,N,188630,pick-188630-4-105,no,,no final result
+P115,SD,188630,pick-188630-4-112,no,,defensive rebound
+P138,N,188630,pick-188630-4-112,no,,defensive rebound
+P010,L,188630,pick-188630-4-112,no,,defensive rebound
+P110,BD,188630,pick-188630-4-120,no,,no final result
+P115,SD,188630,pick-188630-4-122,no,,defensive rebound
+P114,GK,188630,pick-188630-4-122,no,,defensive rebound
+P010,L,188630,pick-188630-4-122,no,,defensive rebound
+P138,BD,188630,pick-188630-4-125,no,,offensive rebound
+P114,L,188630,pick-188630-4-125,no,,offensive rebound
+P114,GK,188630,pick-188630-4-128,no,,no final result
+P114,GK,188630,pick-188630-4-129,no,,shot made
+P110,L,188630,pick-188630-4-135,no,,no final result

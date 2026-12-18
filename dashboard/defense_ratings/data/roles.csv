@@ -1,0 +1,6 @@
+role,role_name,actions,first_failures,rate,share
+BD,Ball defender,615,56,9.1,21.1
+GK,Goalkeeper,608,36,5.9,13.5
+L,Last,608,39,6.4,14.7
+N,Next,394,28,7.1,10.5
+SD,Screener defender,615,107,17.4,40.2

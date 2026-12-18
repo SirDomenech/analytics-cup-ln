@@ -1,0 +1,68 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-16T10:00:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Defending the show pick-and-roll",
+ "order": [
+  "cover",
+  "question",
+  "show",
+  "roles",
+  "phases",
+  "pipeline",
+  "method",
+  "method_poa",
+  "snowball",
+  "roles_fail",
+  "v_bd",
+  "v_sd",
+  "v_last",
+  "v_gk",
+  "v_next",
+  "v_nr",
+  "done_right",
+  "idea",
+  "dashboard",
+  "limits",
+  "conclusions",
+  "close"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Question and show",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Roles, phases and method",
+   "start": "roles"
+  },
+  "s3": {
+   "description": "Snowball and who fails",
+   "start": "snowball"
+  },
+  "s4": {
+   "description": "Video cases by role",
+   "start": "v_bd"
+  },
+  "s5": {
+   "description": "Reference, tool and close",
+   "start": "done_right"
+  }
+ },
+ "faces": {
+  "dm-sans": {
+   "family": "DM Sans",
+   "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
+  }
+ },
+ "designSystems": []
+}

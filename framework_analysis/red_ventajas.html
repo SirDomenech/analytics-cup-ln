@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red de ventajas: defensa del bloqueo con show</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-1: #ffffff; --surface-2: #f6f6f6; --border: #e2e2e2; --grid: #ececec;
+  --text-primary: #191919; --text-secondary: #666666; --node: #4a4a4a; --edge: #9a9a9a;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894;
+  --series-4: #f2a600; --series-5: #ee7fac; --series-6: #008a17; --seq: #257de0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1: #191919; --surface-2: #222222; --border: #333333; --grid: #2a2a2a;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --node: #c4c4c4; --edge: #6a6a6a;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888;
+    --series-4: #d28e05; --series-5: #e24d8b; --series-6: #0aac23; --seq: #338ced;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-1: #191919; --surface-2: #222222; --border: #333333; --grid: #2a2a2a;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --node: #c4c4c4; --edge: #6a6a6a;
+  --series-1: #338ced; --series-2: #e76624; --series-3: #00a888;
+  --series-4: #d28e05; --series-5: #e24d8b; --series-6: #0aac23; --seq: #338ced;
+}
+html, body { margin: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.viz-root { background: var(--surface-1); color: var(--text-primary); min-height: 100vh;
+  padding: 28px 32px 40px; box-sizing: border-box; }
+.eyebrow { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); margin: 0 0 4px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 220px)); gap: 12px; margin: 14px 0 18px; }
+.kpi { background: var(--surface-2); border-radius: 10px; padding: 10px 14px; }
+.kpi .v { font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.kpi .l { font-size: 12.5px; color: var(--text-secondary); margin-top: 4px; line-height: 1.35; }
+.poa .raro { font-style: italic; }
+h1 { font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+h2 { font-size: 16px; font-weight: 600; margin: 28px 0 4px; }
+.sub { color: var(--text-secondary); font-size: 14px; margin: 0 0 14px; max-width: 960px; line-height: 1.45; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; margin: 0 0 8px; align-items: center; }
+.legend button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 3px 6px; border-radius: 6px; }
+.legend button:hover, .legend button:focus-visible { background: var(--surface-2); outline: none; }
+.legend button[aria-pressed="false"] { opacity: .35; }
+.sw { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.sw.neutro { background: var(--node); border-radius: 3px; }
+svg { width: 100%; height: auto; display: block; overflow: visible; }
+.banda { fill: var(--surface-2); }
+.banda-t { font-size: 12px; font-weight: 600; fill: var(--text-secondary); text-transform: uppercase; letter-spacing: .05em; }
+.edge { fill: none; stroke: var(--edge); stroke-opacity: .28; stroke-linecap: round; transition: stroke-opacity .12s; }
+.sep { stroke: var(--edge); stroke-dasharray: 3 4; }
+.edge.dim { stroke-opacity: .04; } .edge.hot { stroke-opacity: .85; }
+.nd { stroke: var(--surface-1); stroke-width: 2px; cursor: pointer; transition: opacity .12s; }
+.nd.dim { opacity: .18; }
+.lbl { font-size: 12px; fill: var(--text-primary); paint-order: stroke; stroke: var(--surface-1); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.lbl.dim { opacity: .15; }
+.lbl .n { fill: var(--text-secondary); }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12); display: none; max-width: 340px; line-height: 1.45; z-index: 2; }
+#tip .m { color: var(--text-secondary); }
+.bars { display: grid; grid-template-columns: 90px 1fr 150px; gap: 8px 12px; align-items: center; max-width: 760px; font-size: 13px; margin-top: 10px; }
+#barsPoa { grid-template-columns: 170px 1fr 170px; }
+.bar-bg { position: relative; height: 22px; }
+.bar { position: absolute; left: 0; top: 3px; height: 16px; background: var(--seq); border-radius: 0 4px 4px 0; }
+.media { position: absolute; top: -4px; bottom: -4px; border-left: 2px dashed var(--text-secondary); }
+.media-t { position: absolute; top: 0; transform: translateX(-50%); font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
+.poa { width: 100%; max-width: 900px; display: block; margin-top: 8px; }
+.poa .rej { stroke: var(--edge); stroke-opacity: .4; } .poa .cero { stroke: var(--text-secondary); stroke-width: 1.5; }
+.poa .ic { stroke: var(--text-secondary); stroke-width: 1.5; } .poa .eje { font-size: 11px; fill: var(--text-secondary); }
+.lbl2 { font-size: 12.5px; fill: var(--text-primary); } .lbl2 .m, .poa .m { fill: var(--text-secondary); }
+.seg { display: flex; gap: 6px; align-items: center; font-size: 13px; margin: 4px 0 6px; }
+.seg button { all: unset; cursor: pointer; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--edge); }
+.seg button[aria-pressed="true"] { background: var(--surface-2); border-color: var(--text-secondary); }
+.bars .v { font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+.bars .k { font-variant-numeric: tabular-nums; }
+.bars .row { display: contents; }
+.bars .row:hover .bar { filter: brightness(1.1); }
+details { margin-top: 22px; font-size: 13px; }
+summary { cursor: pointer; color: var(--text-secondary); }
+table { border-collapse: collapse; margin-top: 10px; }
+th, td { text-align: left; padding: 4px 12px 4px 0; border-bottom: 1px solid var(--border); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.nota { color: var(--text-secondary); font-size: 12px; margin-top: 16px; max-width: 960px; line-height: 1.45; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <p class="eyebrow">Pick-and-roll with a show · advantage network and PoA</p>
+  <h1>The show is lost through the pass to the screener, and every advantage that chains up is paid for</h1>
+  <div class="kpis" id="kpis"></div>
+  <p class="sub" id="sub"></p>
+  <div class="legend" id="legend" role="group" aria-label="Filter by role"></div>
+  <div class="seg" id="tam" role="group" aria-label="Dot size"><span class="m">Dot size:</span>
+    <button aria-pressed="true" data-k="n">Times it happens</button><button aria-pressed="false" data-k="poa">PoA (points each time is worth)</button></div>
+  <svg id="red" role="img" aria-label="Network of offensive advantages by phase"></svg>
+
+  <h2>Expected points by the advantages the offence chains</h2>
+  <p class="sub" style="margin-bottom:0">Expected points per action (shot quality × 2 or 3, plus made free throws) by the number of advantages the offence wins. <span id="pend"></span></p>
+  <div class="bars" id="bars"></div>
+
+  <h2>PoA: how many points each advantage is worth</h2>
+  <p class="sub" style="margin-bottom:0">PoA (points of attack): the points each specific advantage adds to the action, compared with the same action without it. It is estimated with a regression on all advantages at once (ridge, validated leaving one game out). The thin line is the 95 % interval by resampling games; if it crosses zero, the effect is unclear. In italics, advantages with fewer than 15 cases. Points are expected (SkillCorner shot quality), not scored, to remove the luck of making or missing.</p>
+  <div id="poaTipo"></div>
+
+  <details>
+    <summary>View data as a table</summary>
+    <table id="tabla"><thead><tr><th>Phase</th><th>Role that fails</th><th>Offensive advantage</th><th class="num">Actions</th><th class="num">End in failure</th><th class="num">Expected points per action</th><th class="num">PoA each time</th><th class="num">Total PoA</th></tr></thead><tbody></tbody></table>
+  </details>
+  <p class="nota">Direct picks with a show, 10 ACB 2025-26 games (SkillCorner open data). Each dot is a type of advantage won by the offence: the failure of a defensive role according to the rules of marco_teorico.md (section 9, version 2). Only the advantages the offence exploits count; the shot, the paint touch and the open shot are the outcome, not an advantage. A well-defended shot in the 2-on-2 (SkillCorner contest level plus or blocked) counts as a win for the defence. Its size is the number of actions in which it appears and its colour, the role that fails. Within each phase, the dots further left tend to come first. Edges link each advantage with the next one of the same action; their thickness is the number of actions. Expected points per action: quality of the first shot after the screen (SkillCorner shotQuality) × 2 or 3, plus the made free throws of the possession; they are the same ones the PoA uses.</p>
+  <div id="tip" role="tooltip"></div>
+</div>
+<script>
+const D = {"nodos": [{"id": "des|Paint touch", "fase": "des", "rol": null, "nombre": "Paint touch", "n": 105, "rx": 0.5, "orden": 6, "puntos": 0.94}, {"id": "des|The defence wins", "fase": "des", "rol": null, "nombre": "The defence wins", "n": 327, "rx": 0.5, "orden": 0, "puntos": 0.51}, {"id": "F1|last|Pass behind", "fase": "F1", "rol": "Last", "nombre": "Pass behind", "n": 10, "rx": 0.65, "puntos": 1.9, "fracaso": 90}, {"id": "F2|last|Pass to the roll", "fase": "F2", "rol": "Last", "nombre": "Pass to the roll", "n": 11, "rx": 0.45454545454545453, "puntos": 1.0, "fracaso": 100}, {"id": "F1|bal|Clean pass to the screener", "fase": "F1", "rol": "Ball defender", "nombre": "Clean pass to the screener", "n": 80, "rx": 0.25625, "puntos": 1.15, "fracaso": 59}, {"id": "F2|bloq|Does not recover in time", "fase": "F2", "rol": "Screener's defender", "nombre": "Does not recover in time", "n": 58, "rx": 0.5258620689655172, "puntos": 0.91, "fracaso": 97}, {"id": "F1|next|Direct pass to the corner", "fase": "F1", "rol": "Next", "nombre": "Direct pass to the corner", "n": 9, "rx": 0.6666666666666666, "puntos": 1.11, "fracaso": 67}, {"id": "F2|bloq|Screener receives alone", "fase": "F2", "rol": "Screener's defender", "nombre": "Screener receives alone", "n": 31, "rx": 0.44086021505376344, "puntos": 0.71, "fracaso": 87}, {"id": "des|Triangulation", "fase": "des", "rol": null, "nombre": "Triangulation", "n": 17, "rx": 0.5, "orden": 3, "puntos": 0.59}, {"id": "F1|gk|Screener alone in the paint", "fase": "F1", "rol": "Goalkeeper", "nombre": "Screener alone in the paint", "n": 29, "rx": 0.9885057471264367, "puntos": 1.31, "fracaso": 55}, {"id": "des|Shot inside the 2-on-2", "fase": "des", "rol": null, "nombre": "Shot inside the 2-on-2", "n": 75, "rx": 0.5, "orden": 1, "puntos": 1.31}, {"id": "F1|bloq|Ball handler wins the line", "fase": "F1", "rol": "Screener's defender", "nombre": "Ball handler wins the line", "n": 60, "rx": 0.5138888888888888, "puntos": 0.77, "fracaso": 35}, {"id": "des|Open shot", "fase": "des", "rol": null, "nombre": "Open shot", "n": 69, "rx": 0.5, "orden": 7, "puntos": 1.29}, {"id": "F2|bloq|Pass to the roll", "fase": "F2", "rol": "Screener's defender", "nombre": "Pass to the roll", "n": 10, "rx": 0.7, "puntos": 1.7, "fracaso": 100}, {"id": "des|Pass-out receiver shoots", "fase": "des", "rol": null, "nombre": "Pass-out receiver shoots", "n": 12, "rx": 0.5, "orden": 2, "puntos": 0.58}, {"id": "F1|next|His attacker receives and attacks", "fase": "F1", "rol": "Next", "nombre": "His attacker receives and attacks", "n": 23, "rx": 0.5652173913043478, "puntos": 1.09, "fracaso": 83}, {"id": "F2|bloq|Forced help", "fase": "F2", "rol": "Screener's defender", "nombre": "Forced help", "n": 3, "rx": 0.3333333333333333, "puntos": 0.0, "fracaso": 100}, {"id": "F2|bloq|Ball handler assists from the paint", "fase": "F2", "rol": "Screener's defender", "nombre": "Ball handler assists from the paint", "n": 6, "rx": 0.7222222222222223, "puntos": 1.33, "fracaso": 100}, {"id": "F2|bal|Ball handler assists from the paint", "fase": "F2", "rol": "Ball defender", "nombre": "Ball handler assists from the paint", "n": 4, "rx": 0.0, "puntos": 1.5, "fracaso": 100}, {"id": "des|Pass to the corner", "fase": "des", "rol": null, "nombre": "Pass to the corner", "n": 2, "rx": 0.5, "orden": 4, "puntos": 0.5}, {"id": "des|Receiver beats his man", "fase": "des", "rol": null, "nombre": "Receiver beats his man", "n": 1, "rx": 0.5, "orden": 5, "puntos": 0.0}, {"id": "inicio", "fase": "inicio", "rol": null, "nombre": "Pick with a show", "n": 608, "rx": 0.5, "puntos": 0.77, "fracaso": 46}], "poa_rol": [], "poa_tipo": [], "enlaces": [{"de": "inicio", "a": "des|Paint touch", "n": 34}, {"de": "inicio", "a": "des|The defence wins", "n": 249}, {"de": "inicio", "a": "F1|bal|Clean pass to the screener", "n": 80}, {"de": "F1|bal|Clean pass to the screener", "a": "F1|last|Pass behind", "n": 2}, {"de": "F1|last|Pass behind", "a": "F2|last|Pass to the roll", "n": 4}, {"de": "F2|last|Pass to the roll", "a": "des|Paint touch", "n": 5}, {"de": "inicio", "a": "F1|next|Direct pass to the corner", "n": 6}, {"de": "F1|next|Direct pass to the corner", "a": "F2|bloq|Does not recover in time", "n": 2}, {"de": "F2|bloq|Does not recover in time", "a": "des|Paint touch", "n": 27}, {"de": "inicio", "a": "F2|bloq|Screener receives alone", "n": 20}, {"de": "F2|bloq|Screener receives alone", "a": "F2|bloq|Does not recover in time", "n": 7}, {"de": "F2|bloq|Does not recover in time", "a": "des|Triangulation", "n": 4}, {"de": "F1|bal|Clean pass to the screener", "a": "F1|gk|Screener alone in the paint", "n": 21}, {"de": "F1|gk|Screener alone in the paint", "a": "des|Shot inside the 2-on-2", "n": 11}, {"de": "inicio", "a": "des|Triangulation", "n": 8}, {"de": "inicio", "a": "F1|bloq|Ball handler wins the line", "n": 47}, {"de": "F1|bloq|Ball handler wins the line", "a": "des|The defence wins", "n": 36}, {"de": "F1|bal|Clean pass to the screener", "a": "des|The defence wins", "n": 17}, {"de": "F1|next|Direct pass to the corner", "a": "des|The defence wins", "n": 3}, {"de": "F1|gk|Screener alone in the paint", "a": "des|The defence wins", "n": 13}, {"de": "inicio", "a": "des|Open shot", "n": 35}, {"de": "inicio", "a": "F2|bloq|Pass to the roll", "n": 4}, {"de": "F2|bloq|Pass to the roll", "a": "des|Paint touch", "n": 9}, {"de": "F1|bloq|Ball handler wins the line", "a": "des|Shot inside the 2-on-2", "n": 8}, {"de": "F1|bal|Clean pass to the screener", "a": "des|Open shot", "n": 4}, {"de": "F1|bal|Clean pass to the screener", "a": "des|Pass-out receiver shoots", "n": 2}, {"de": "inicio", "a": "des|Pass-out receiver shoots", "n": 7}, {"de": "inicio", "a": "F1|next|His attacker receives and attacks", "n": 19}, {"de": "F1|next|His attacker receives and attacks", "a": "des|Paint touch", "n": 8}, {"de": "F1|bal|Clean pass to the screener", "a": "des|Shot inside the 2-on-2", "n": 10}, {"de": "inicio", "a": "des|Shot inside the 2-on-2", "n": 46}, {"de": "inicio", "a": "F2|bloq|Does not recover in time", "n": 41}, {"de": "F2|bloq|Does not recover in time", "a": "des|Open shot", "n": 16}, {"de": "F1|bal|Clean pass to the screener", "a": "des|Paint touch", "n": 5}, {"de": "F1|bal|Clean pass to the screener", "a": "F1|bloq|Ball handler wins the line", "n": 13}, {"de": "F1|bloq|Ball handler wins the line", "a": "F1|gk|Screener alone in the paint", "n": 8}, {"de": "F1|gk|Screener alone in the paint", "a": "F2|bloq|Forced help", "n": 2}, {"de": "F2|bloq|Forced help", "a": "des|Paint touch", "n": 1}, {"de": "F2|bloq|Forced help", "a": "F1|next|His attacker receives and attacks", "n": 1}, {"de": "F2|bloq|Screener receives alone", "a": "F2|bloq|Pass to the roll", "n": 4}, {"de": "inicio", "a": "F2|bal|Ball handler assists from the paint", "n": 4}, {"de": "F2|bal|Ball handler assists from the paint", "a": "F2|bloq|Ball handler assists from the paint", "n": 4}, {"de": "F2|bloq|Ball handler assists from the paint", "a": "des|Paint touch", "n": 3}, {"de": "F1|gk|Screener alone in the paint", "a": "des|Triangulation", "n": 1}, {"de": "F2|bloq|Does not recover in time", "a": "F2|last|Pass to the roll", "n": 2}, {"de": "F2|bloq|Does not recover in time", "a": "F2|bloq|Screener receives alone", "n": 8}, {"de": "F2|bloq|Screener receives alone", "a": "des|Open shot", "n": 1}, {"de": "F2|bloq|Screener receives alone", "a": "des|Paint touch", "n": 9}, {"de": "F1|bal|Clean pass to the screener", "a": "F2|bloq|Does not recover in time", "n": 2}, {"de": "inicio", "a": "F2|last|Pass to the roll", "n": 2}, {"de": "F2|last|Pass to the roll", "a": "F2|bloq|Does not recover in time", "n": 5}, {"de": "F1|bloq|Ball handler wins the line", "a": "F2|bloq|Ball handler assists from the paint", "n": 2}, {"de": "F2|bloq|Ball handler assists from the paint", "a": "F1|last|Pass behind", "n": 3}, {"de": "F1|last|Pass behind", "a": "des|Paint touch", "n": 2}, {"de": "F1|gk|Screener alone in the paint", "a": "des|Open shot", "n": 2}, {"de": "F2|bloq|Screener receives alone", "a": "des|Triangulation", "n": 3}, {"de": "F1|bal|Clean pass to the screener", "a": "F1|next|His attacker receives and attacks", "n": 1}, {"de": "F1|next|His attacker receives and attacks", "a": "des|Open shot", "n": 7}, {"de": "F1|next|Direct pass to the corner", "a": "des|Open shot", "n": 3}, {"de": "F1|next|His attacker receives and attacks", "a": "des|The defence wins", "n": 4}, {"de": "F1|bloq|Ball handler wins the line", "a": "des|Paint touch", "n": 1}, {"de": "F2|last|Pass to the roll", "a": "F2|bloq|Screener receives alone", "n": 1}, {"de": "inicio", "a": "F1|last|Pass behind", "n": 4}, {"de": "F1|last|Pass behind", "a": "F2|bloq|Pass to the roll", "n": 2}, {"de": "F2|bloq|Pass to the roll", "a": "F1|next|His attacker receives and attacks", "n": 1}, {"de": "F2|bloq|Screener receives alone", "a": "des|The defence wins", "n": 4}, {"de": "F2|bloq|Does not recover in time", "a": "F1|next|His attacker receives and attacks", "n": 1}, {"de": "F1|last|Pass behind", "a": "F2|bloq|Screener receives alone", "n": 1}, {"de": "F1|next|His attacker receives and attacks", "a": "des|Pass-out receiver shoots", "n": 3}, {"de": "F1|bal|Clean pass to the screener", "a": "F1|next|Direct pass to the corner", "n": 2}, {"de": "F1|next|Direct pass to the corner", "a": "des|Paint touch", "n": 1}, {"de": "F1|bloq|Ball handler wins the line", "a": "des|Open shot", "n": 1}, {"de": "F2|bloq|Screener receives alone", "a": "F2|last|Pass to the roll", "n": 3}, {"de": "F1|bloq|Ball handler wins the line", "a": "F1|last|Pass behind", "n": 1}, {"de": "F1|last|Pass behind", "a": "des|The defence wins", "n": 1}, {"de": "F1|bal|Clean pass to the screener", "a": "des|Triangulation", "n": 1}, {"de": "inicio", "a": "des|Pass to the corner", "n": 2}, {"de": "F1|bloq|Ball handler wins the line", "a": "F1|next|Direct pass to the corner", "n": 1}, {"de": "F1|next|His attacker receives and attacks", "a": "des|Receiver beats his man", "n": 1}, {"de": "F1|bloq|Ball handler wins the line", "a": "F2|bloq|Forced help", "n": 1}, {"de": "F2|bloq|Forced help", "a": "F2|bloq|Does not recover in time", "n": 1}, {"de": "F1|bloq|Ball handler wins the line", "a": "F2|bloq|Screener receives alone", "n": 1}], "barras": [{"nv": "0", "n": 381, "puntos": 0.64, "fracaso": 35}, {"nv": "1", "n": 150, "puntos": 0.91, "fracaso": 61}, {"nv": "2", "n": 53, "puntos": 1.17, "fracaso": 68}, {"nv": "3 or more", "n": 24, "puntos": 1.21, "fracaso": 92}], "n": 608, "roles": ["Screener's defender", "Ball defender", "Next", "Last", "Goalkeeper"], "media_ventajas": 0.55, "media_puntos": 0.77, "kpi": {"f1": 67, "f2": 44, "n_f2": 311, "fracaso": 46, "n_fracaso": 281, "pendiente": 0.2, "top": null, "frecuente": null}};
+const COLOR = {'Screener\'s defender':'--series-1','Ball defender':'--series-2','Next':'--series-3',
+  'Last':'--series-4','Goalkeeper':'--series-5','No role':'--series-6'};
+const activos = new Set(D.roles);
+document.getElementById('sub').textContent =
+  `${D.n} picks with a show. Each action starts at the screen, goes through the advantages the offence wins (on average, ${D.media_ventajas} per action) and ends in its outcome. Hover over a dot to see where its actions come from and where they go; click a role to isolate it.`;
+
+const lg = document.getElementById('legend');
+D.roles.forEach(r => { const b = document.createElement('button'); b.setAttribute('aria-pressed', 'true');
+  b.innerHTML = `<span class="sw" style="background:var(${COLOR[r]})"></span>${r}`;
+  b.onclick = () => { activos.has(r) ? activos.delete(r) : activos.add(r);
+    if (!activos.size) D.roles.forEach(x => activos.add(x));
+    [...lg.querySelectorAll('button')].forEach((x, i) => x.setAttribute('aria-pressed', activos.has(D.roles[i]))); aplicarFiltro(); };
+  lg.appendChild(b); });
+const neutro = document.createElement('span'); neutro.style.cssText = 'display:inline-flex;align-items:center;gap:6px;color:var(--text-secondary)';
+neutro.innerHTML = '<span class="sw neutro"></span>Screen and outcomes'; lg.appendChild(neutro);
+
+const tip = document.getElementById('tip');
+const mostrar = (e, h) => { tip.innerHTML = h; tip.style.display = 'block';
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; };
+const ocultar = () => tip.style.display = 'none';
+const fmt = x => String(x);
+
+// ---------- Layout ----------
+const W = 1280, H = 780, TOP = 56, ETQ = 5;
+const BANDAS = {inicio: [40, 40], F1: [230, 520], F2: [640, 900], des: [1040, 1040]};
+const ROLORD = Object.fromEntries(D.roles.map((r, i) => [r, i]));
+const nmax = Math.max(...D.nodos.filter(n => n.fase === 'F1' || n.fase === 'F2').map(n => n.n));
+const R = n => n.fase === 'inicio' ? 18 : n.fase === 'des' ? 5 + 13 * Math.sqrt(n.n / D.n) * 1.6 : 4 + 20 * Math.sqrt(n.n / nmax);
+D.nodos.forEach(n => { const [a, b] = BANDAS[n.fase]; n.x = a + (b - a) * n.rx; n.r = R(n); });
+// Names repeated across roles: the role is added to the label
+const CORTO = {'Screener\'s defender':'screener\'s def.','Ball defender':'ball def.','Next':'Next','Last':'Last','Goalkeeper':'Goalkeeper','No role':'no role'};
+const rep = {}; D.nodos.forEach(n => { if (n.rol) rep[n.nombre] = (rep[n.nombre] || 0) + 1; });
+D.nodos.forEach(n => { n.etq = n.rol && rep[n.nombre] > 1 ? `${n.nombre} · ${CORTO[n.rol]}` : n.nombre; });
+// y: por rol dentro de cada fase; se separan los puntos y las etiquetas que chocan
+const ancho = n => n.n >= ETQ ? n.r + 6 + 6.6 * (n.etq.length + String(n.n).length + 1) : n.r;
+['F1', 'F2'].forEach(f => {
+  const ns = D.nodos.filter(n => n.fase === f).sort((a, b) => ROLORD[a.rol] - ROLORD[b.rol] || b.n - a.n);
+  ns.forEach((n, i) => { n.y = TOP + 20 + (H - TOP - 60) * (i + .5) / ns.length; });
+  for (let it = 0; it < 400; it++) {
+    ns.forEach(a => ns.forEach(b => { if (a === b) return;
+      const solapX = (a.x - a.r < b.x + ancho(b)) && (b.x - b.r < a.x + ancho(a));
+      const dy = b.y - a.y, min = solapX ? Math.max(a.r, 8) + Math.max(b.r, 8) + 10 : a.r + b.r + 26;
+      const dist = solapX ? Math.abs(dy) : Math.hypot(b.x - a.x, dy);
+      if (dist < min) { const m = (min - dist) / 2 * (dy >= 0 ? 1 : -1); a.y -= m * .5; b.y += m * .5; } }));
+    ns.forEach(n => { n.y = Math.max(TOP + n.r + 8, Math.min(H - n.r - 10, n.y)); });
+  }
+});
+const des = D.nodos.filter(n => n.fase === 'des').sort((a, b) => a.orden - b.orden);
+// La defensa gana arriba, separada; debajo, los desenlaces en los que pierde
+const pierde = des.filter(n => n.nombre !== 'The defence wins');
+des.forEach(n => { if (n.nombre === 'The defence wins') n.y = TOP + 40; });
+pierde.forEach((n, i) => n.y = TOP + 150 + (H - TOP - 190) * i / Math.max(1, pierde.length - 1));
+D.nodos.filter(n => n.fase === 'inicio').forEach(n => n.y = TOP + (H - TOP) / 2);
+const byId = Object.fromEntries(D.nodos.map(n => [n.id, n]));
+
+// ---------- Dibujo ----------
+const svg = document.getElementById('red'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+const NS = 'http://www.w3.org/2000/svg';
+const el = (t, a, p = svg) => { const e = document.createElementNS(NS, t); Object.entries(a).forEach(([k, v]) => e.setAttribute(k, v)); p.appendChild(e); return e; };
+[['F1', 'Phase 1 · 2-on-2'], ['F2', 'Phase 2 · ball out']].forEach(([f, t]) => {
+  const [a, b] = BANDAS[f]; el('rect', {x: a - 40, y: TOP - 8, width: b - a + 80, height: H - TOP + 4, rx: 12, class: 'banda'});
+  el('text', {x: a - 40, y: TOP - 18, class: 'banda-t'}).textContent = t; });
+el('text', {x: 10, y: TOP - 18, class: 'banda-t'}).textContent = 'Start';
+el('text', {x: BANDAS.des[0] - 10, y: TOP - 18, class: 'banda-t'}).textContent = 'Outcome';
+el('text', {x: BANDAS.des[0] - 10, y: TOP + 118, class: 'banda-t'}).textContent = 'The defence loses';
+el('line', {x1: BANDAS.des[0] - 10, x2: W - 10, y1: TOP + 100, y2: TOP + 100, class: 'sep'});
+
+const gE = el('g', {}), gN = el('g', {}), gL = el('g', {});
+// Thickness scale without the direct screen → outcome edge (actions without advantages), which would flatten it
+const directa = e => byId[e.de].fase === 'inicio' && byId[e.a].fase === 'des';
+const wmax = Math.max(...D.enlaces.filter(e => !directa(e)).map(e => e.n));
+const aristas = D.enlaces.map(e => {
+  const s = byId[e.de], t = byId[e.a];
+  let d;
+  if (s.fase === t.fase) {   // misma fase: arco
+    const mx = (s.x + t.x) / 2, my = Math.min(s.y, t.y) - 30 - Math.abs(s.y - t.y) * .15;
+    d = `M${s.x},${s.y} Q${mx + (t.y - s.y) * .25},${my} ${t.x},${t.y}`;
+  } else { const c = (t.x - s.x) * .45; d = `M${s.x},${s.y} C${s.x + c},${s.y} ${t.x - c},${t.y} ${t.x},${t.y}`; }
+  const col = s.rol ? `var(${COLOR[s.rol]})` : (t.rol ? `var(${COLOR[t.rol]})` : 'var(--edge)');
+  // Las aristas llevan el color del rol que concede la ventaja de origen; las del bloqueo, gris
+  const p = el('path', {d, class: 'edge', 'stroke-width': 1 + 11 * Math.sqrt(Math.min(1, e.n / wmax)),
+    style: s.rol ? `stroke:${col}` : ''}, gE);
+  p.addEventListener('mousemove', ev => { foco(new Set([s.id, t.id]), new Set([p]), col);
+    mostrar(ev, `<b>${e.n} acciones</b><br><span class="m">${s.nombre}${s.rol ? ' (' + s.rol + ')' : ''}</span><br>→ ${t.nombre}${t.rol ? ' <span class="m">(' + t.rol + ')</span>' : ''}`); });
+  p.addEventListener('mouseleave', () => { foco(null); ocultar(); });
+  return {e, s, t, p, col, base: s.rol ? col : ''};
+});
+
+const nodosSvg = D.nodos.map(n => {
+  const fill = n.rol ? `var(${COLOR[n.rol]})` : 'var(--node)';
+  const c = n.fase === 'des' || n.fase === 'inicio'
+    ? el('rect', {x: n.x - 7, y: n.y - n.r, width: 14, height: 2 * n.r, rx: 4, class: 'nd', style: `fill:${fill}`}, gN)
+    : el('circle', {cx: n.x, cy: n.y, r: n.r, class: 'nd', style: `fill:${fill}`}, gN);
+  const etiqueta = n.fase === 'des' || n.fase === 'inicio' || n.n >= ETQ;
+  let t = null;
+  if (etiqueta) {
+    const izq = n.fase === 'inicio';
+    t = el('text', {x: n.fase === 'des' ? n.x + 14 : izq ? n.x - 4 : n.x + n.r + 6, y: izq ? n.y + n.r + 18 : n.y + 4,
+      'text-anchor': 'start', class: 'lbl'}, gL);
+    t.textContent = n.etq + ' '; const s = el('tspan', {class: 'n'}, t); s.textContent = n.n;
+  }
+  const h = ev => { const vec = new Set([n.id]), ps = new Set();
+    aristas.forEach(a => { if (a.s.id === n.id || a.t.id === n.id) { vec.add(a.s.id); vec.add(a.t.id); ps.add(a.p); } });
+    foco(vec, ps, null);
+    const fr = n.fracaso !== undefined && n.fase !== 'des' ? `<br>Acaban en fracaso: ${n.fracaso} %` : '';
+    mostrar(ev, `<b>${n.etq}</b>${n.rol ? '<br><span class="m">' + n.rol + ' · ' + (n.fase === 'F1' ? 'Phase 1' : 'Phase 2') + '</span>' : ''}<br>${n.n} actions${fr}<br>Expected points per action: ${fmt(n.puntos)}${n.poa !== undefined ? `<br><b>PoA: ${fmt((n.poa >= 0 ? '+' : '') + n.poa.toFixed(2))} pts each time</b> · ${fmt(n.poa_total.toFixed(1))} in total` : ''}`); };
+  c.addEventListener('mousemove', h); c.addEventListener('mouseleave', () => { foco(null); ocultar(); });
+  return {n, c, t};
+});
+
+function foco(vec, ps, col) {
+  aristas.forEach(a => { const on = ps && ps.has(a.p);
+    a.p.classList.toggle('dim', !!ps && !on); a.p.classList.toggle('hot', !!on);
+    a.p.style.stroke = on ? (col || a.col) : a.base; });
+  nodosSvg.forEach(({n, c, t}) => { const off = vec && !vec.has(n.id); c.classList.toggle('dim', off); if (t) t.classList.toggle('dim', off); });
+  if (!vec) aplicarFiltro();
+}
+function aplicarFiltro() {
+  const todos = activos.size === D.roles.length;
+  nodosSvg.forEach(({n, c, t}) => { const off = !todos && n.rol && !activos.has(n.rol); c.classList.toggle('dim', off); if (t) t.classList.toggle('dim', off); });
+  aristas.forEach(a => { const on = !todos && ((a.s.rol && activos.has(a.s.rol)) || (a.t.rol && activos.has(a.t.rol)));
+    a.p.classList.toggle('dim', !todos && !on); a.p.classList.toggle('hot', on); a.p.style.stroke = on ? a.col : a.base; });
+}
+
+// ---------- Bars: points by number of advantages ----------
+const bx = document.getElementById('bars'); const pmax = Math.max(...D.barras.map(b => b.puntos));
+D.barras.forEach(b => { const row = document.createElement('div'); row.className = 'row';
+  row.innerHTML = `<div class="k">${b.nv} ${b.nv === '1' ? 'ventaja' : 'ventajas'}</div>
+    <div class="bar-bg"><div class="bar" style="width:${100 * b.puntos / pmax}%"></div><div class="media" style="left:${100 * D.media_puntos / pmax}%"></div></div>
+    <div class="v">${fmt(b.puntos.toFixed(2))} pts · ${b.n} actions</div>`;
+  row.addEventListener('mousemove', e => mostrar(e, `<b>${b.nv} ${b.nv === '1' ? 'advantage' : 'advantages'}</b><br>${b.n} actions<br>Expected points per action: ${fmt(b.puntos.toFixed(2))}<br>End in failure: ${b.fracaso} %`));
+  row.addEventListener('mouseleave', ocultar); bx.appendChild(row); });
+{ const row = document.createElement('div'); row.className = 'row';
+  row.innerHTML = `<div></div><div class="bar-bg" style="height:16px"><span class="media-t" style="left:${100 * D.media_puntos / pmax}%">mean ${fmt(D.media_puntos.toFixed(2))} pts</span></div><div></div>`;
+  bx.appendChild(row); }
+
+// ---------- Tabla ----------
+const tb = document.querySelector('#tabla tbody');
+D.nodos.filter(n => n.rol).sort((a, b) => a.fase.localeCompare(b.fase) || b.n - a.n).forEach(n => {
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<td>${n.fase === 'F1' ? 'Phase 1' : 'Phase 2'}</td><td>${n.rol}</td><td>${n.nombre}</td><td class="num">${n.n}</td><td class="num">${n.fracaso} %</td><td class="num">${fmt(n.puntos.toFixed(2))}</td><td class="num">${n.poa !== undefined ? fmt((n.poa >= 0 ? '+' : '') + n.poa.toFixed(2)) : '—'}</td><td class="num">${n.poa_total !== undefined ? fmt(n.poa_total.toFixed(1)) : '—'}</td>`;
+  tb.appendChild(tr); });
+// ---------- Key figures ----------
+{ const K = D.kpi, f = x => fmt((x >= 0 ? '+' : '') + x.toFixed(2));
+  const tiles = [[`${K.f1} %`, 'of the picks: the defence wins the 2-on-2 (Phase 1)'],
+    [`${K.f2} %`, `of the ${K.n_f2} with the ball out: the defence denies paint touch and open shot (Phase 2)`],
+    [`${K.fracaso} %`, `of the actions (${K.n_fracaso}) end with a clear advantage for the offence`]];
+  if (K.frecuente) tiles.push([`${f(K.frecuente.poa)} pts`, `is each "${K.frecuente.nombre.toLowerCase()}" worth (${K.frecuente.n} times): the most frequent costly error`]);
+  document.getElementById('kpis').innerHTML = tiles.map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  document.getElementById('pend').textContent = `Each additional advantage adds about ${fmt(K.pendiente.toFixed(2))} points.`; }
+
+// ---------- PoA by specific advantage (diverging bars from 0, with interval) ----------
+{ const cont = document.getElementById('poaTipo');
+  const LW = 380, VW = 120, PW = 420, FH = 24, top = 22;
+  const lo = Math.min(-0.2, ...D.poa_tipo.map(b => b.lo)), hi = Math.max(0.2, ...D.poa_tipo.map(b => b.hi));
+  const X = v => LW + PW * (v - lo) / (hi - lo);
+  const g = document.createElementNS(NS, 'svg'); const Ht = top + FH * D.poa_tipo.length + 8;
+  g.setAttribute('viewBox', `0 0 ${LW + PW + VW + 20} ${Ht}`); g.setAttribute('class', 'poa'); g.setAttribute('role', 'img');
+  g.setAttribute('aria-label', 'PoA de cada ventaja con su intervalo'); cont.appendChild(g);
+  for (let t = Math.ceil(lo * 4) / 4; t <= hi + 1e-9; t += .25) {
+    el('line', {x1: X(t), x2: X(t), y1: top - 6, y2: Ht - 6, class: Math.abs(t) < 1e-9 ? 'cero' : 'rej'}, g);
+    el('text', {x: X(t), y: top - 10, class: 'eje', 'text-anchor': 'middle'}, g).textContent = fmt((t > 0 ? '+' : '') + t.toFixed(2)); }
+  D.poa_tipo.forEach((b, i) => { const y = top + FH * i + FH / 2; const col = `var(${COLOR[b.rol]})`;
+    const lab = el('text', {x: LW - 10, y: y + 4, 'text-anchor': 'end', class: 'lbl2' + (b.n < 15 ? ' raro' : '')}, g);
+    lab.textContent = b.nombre + ' '; const sp = el('tspan', {class: 'm'}, lab); sp.textContent = `· ${CORTO[b.rol]} · ${b.fase}`;
+    el('line', {x1: X(b.lo), x2: X(b.hi), y1: y, y2: y, class: 'ic'}, g);
+    const x0 = X(0), x1 = X(b.poa);
+    el('rect', {x: Math.min(x0, x1), y: y - 6, width: Math.max(2, Math.abs(x1 - x0)), height: 12, rx: 3, style: `fill:${col}`}, g);
+    el('text', {x: LW + PW + 12, y: y + 4, class: 'lbl2'}, g).textContent = `${fmt((b.poa >= 0 ? '+' : '') + b.poa.toFixed(2))} pts · ${b.n} veces${b.n < 15 ? ' (pocos casos)' : ''}`;
+    const hit = el('rect', {x: 0, y: y - FH / 2, width: LW + PW + VW, height: FH, fill: 'transparent'}, g);
+    hit.addEventListener('mousemove', e => mostrar(e, `<b>${b.nombre}</b><br><span class="m">${b.rol} · ${b.fase}</span><br>${b.n} veces<br><b>PoA: ${fmt((b.poa >= 0 ? '+' : '') + b.poa.toFixed(2))} pts</b><br>IC 95 %: ${fmt(b.lo.toFixed(2))} a ${fmt(b.hi.toFixed(2))}`));
+    hit.addEventListener('mouseleave', ocultar); }); }
+
+// ---------- Size: frequency or total PoA ----------
+const pmaxT = Math.max(...D.nodos.filter(n => n.poa !== undefined).map(n => n.poa), 1e-9);
+document.querySelectorAll('#tam button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#tam button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  const k = b.dataset.k;
+  nodosSvg.forEach(({n, c, t}) => { if (!n.rol) return;
+    const r = k === 'n' ? n.r : 3 + 21 * Math.sqrt(Math.max(0, n.poa || 0) / pmaxT);
+    c.setAttribute('r', r);
+    if (t) { t.setAttribute('x', n.x + r + 6); t.lastChild.textContent = k === 'n' ? n.n : fmt(((n.poa || 0) >= 0 ? '+' : '') + (n.poa || 0).toFixed(2)) + ' pts'; } });
+}));
+aplicarFiltro();
+</script>
+</body>
+</html>

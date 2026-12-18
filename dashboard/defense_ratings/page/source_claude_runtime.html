@@ -1,0 +1,1008 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&display=swap');
+#dash-root { --dash-gutter: 0; background-color: #0E1430; }
+.sd { --ln-bg: #0E1430; --ln-panel: #181F40; --ln-orange: #FD6A0F; --ln-white: #FFFFFF; --ln-grey: #8A8FA6;
+  --ln-green: #18C058; --ln-red: #AA151B; --ln-line: rgba(138,143,166,.28); --ln-font: 'DM Sans', system-ui, sans-serif;
+  max-width: 1240px; margin: 0 auto; background-color: var(--ln-bg); color: var(--ln-white); font-family: var(--ln-font);
+  font-weight: 700; padding: 28px max(16px, env(safe-area-inset-left, 0px)) 40px; }
+.sd * { box-sizing: border-box; }
+.sd .eyebrow { margin: 0 0 4px; font-size: var(--cds-font-size-caption); letter-spacing: .08em; text-transform: uppercase; color: var(--ln-grey); font-weight: 500; }
+.sd h1 { margin: 0 0 8px; font-weight: 700; font-size: 2rem; line-height: 1.15; text-wrap: balance; color: var(--ln-orange); }
+.sd .lede { margin: 0 0 20px; max-width: 72ch; color: var(--ln-grey); line-height: 1.5; font-weight: 500; }
+.sd .lede b { color: var(--ln-white); font-weight: 700; }
+.sd .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 8px; }
+.sd .card { text-align: left; font: inherit; color: inherit; background-color: var(--ln-panel); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); padding: 12px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.sd .card[aria-pressed="true"] { border-color: var(--ln-orange); box-shadow: inset 0 0 0 1px var(--ln-orange); }
+.sd .card .nm { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .card .big { font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.sd .card .sub { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .cardsnote { margin: 0 0 20px; font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .tabs { display: flex; gap: 8px; margin: 4px 0 16px; border-bottom: 1px solid var(--ln-line); }
+.sd .tab { font: inherit; color: var(--ln-grey); background-color: transparent; border: 0; border-bottom: 3px solid transparent; padding: 8px 14px; cursor: pointer; }
+.sd .tab[aria-selected="true"] { color: var(--ln-white); border-bottom-color: var(--ln-orange); }
+.sd .filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 14px; }
+.sd .filters label { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--ln-grey); min-width: 0; font-weight: 500; }
+.sd .dash-select { background-color: var(--ln-panel); color: var(--ln-white); border: 1px solid var(--ln-line); font-family: var(--ln-font); font-weight: 700; max-width: 100%; }
+.sd .dash-select option { background-color: var(--ln-panel); color: var(--ln-white); }
+.sd .panel { background-color: var(--ln-panel); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); padding: 18px; min-width: 0; }
+.sd h2 { margin: 0 0 4px; font-size: var(--cds-font-size-heading); font-weight: 700; color: var(--ln-white); }
+.sd .note { margin: 0 0 12px; font-size: var(--cds-font-size-caption); color: var(--ln-grey); line-height: 1.45; font-weight: 500; }
+.sd .scroll { overflow-x: auto; }
+.sd table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: var(--cds-font-size-body); }
+.sd th { text-align: left; font-weight: 500; font-size: var(--cds-font-size-caption); color: var(--ln-grey); padding: 6px 8px; border-bottom: 1px solid var(--ln-line); white-space: nowrap; }
+.sd th[data-field] { cursor: pointer; user-select: none; }
+.sd th[data-field]:hover { color: var(--ln-white); }
+.sd th[aria-sort="ascending"]::after { content: " \25B2"; color: var(--ln-orange); font-size: .75em; }
+.sd th[aria-sort="descending"]::after { content: " \25BC"; color: var(--ln-orange); font-size: .75em; }
+.sd td { padding: 7px 8px; border-bottom: 1px solid var(--ln-line); white-space: nowrap; }
+.sd td.num, .sd th.num { text-align: right; }
+.sd td.rk { color: var(--ln-grey); width: 2.2em; text-align: right; }
+.sd tbody tr.prow { cursor: pointer; }
+.sd tbody tr.prow:hover { background-color: color-mix(in srgb, var(--ln-white) 6%, transparent); }
+.sd .pill { display: inline-block; min-width: 26px; text-align: center; padding: 1px 8px; border-radius: 999px; font-weight: 700; border: 1px solid var(--ln-line); }
+.sd .r5 { background-color: color-mix(in srgb, var(--ln-green) 34%, transparent); }
+.sd .r4 { background-color: color-mix(in srgb, var(--ln-green) 16%, transparent); }
+.sd .r3 { background-color: transparent; }
+.sd .r2 { background-color: color-mix(in srgb, var(--ln-orange) 22%, transparent); }
+.sd .r1 { background-color: color-mix(in srgb, var(--ln-red) 45%, transparent); }
+.sd .tag { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .tag.ind { font-style: italic; }
+.sd .empty { color: var(--ln-grey); padding: 12px 0; font-weight: 500; }
+.sd .cases { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.sd .cases li { border-left: 3px solid var(--ln-line); padding: 2px 0 2px 10px; font-size: var(--cds-font-size-body); line-height: 1.4; }
+.sd .cases li.fail { border-left-color: var(--ln-orange); }
+.sd .cases .meta { display: block; font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 8px 0 16px; }
+.sd .tile { background-color: var(--ln-bg); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); padding: 10px 12px; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.sd .tile .k { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .tile .v { font-size: 1.5rem; line-height: 1.15; color: var(--ln-orange); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.sd .tile .s { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .dist { display: flex; flex-direction: column; gap: 6px; margin: 6px 0 14px; }
+.sd .drow { display: grid; grid-template-columns: 112px minmax(40px, 1fr) auto auto; gap: 10px; align-items: center; border-radius: 6px; padding: 4px 6px; }
+.sd .drow.pick { cursor: pointer; }
+.sd .drow[aria-selected="true"] { background-color: color-mix(in srgb, var(--ln-orange) 14%, transparent); }
+.sd .drow .bar { height: 10px; background-color: var(--ln-bg); border-radius: 6px; overflow: hidden; }
+.sd .drow .bar i { display: block; height: 100%; background-color: var(--ln-orange); }
+.sd .drow .dn { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sd .btn { font: inherit; color: var(--ln-white); background-color: var(--ln-orange); border: 0; border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.sd .btn.ghost { background-color: transparent; border: 1px solid var(--ln-line); }
+.sd .modal { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 16px; background-color: rgba(5, 8, 22, .75); }
+.sd .modal[hidden] { display: none; }
+.sd .modal .box { position: relative; width: 100%; max-width: 700px; max-height: calc(100vh - 32px); overflow-y: auto; background-color: var(--ln-panel); border: 1px solid var(--ln-line); border-radius: 12px; padding: 22px; }
+.sd .modal .x { position: absolute; top: 10px; right: 12px; font: inherit; font-size: 1.4rem; line-height: 1; color: var(--ln-grey); background-color: transparent; border: 0; cursor: pointer; }
+.sd .modal .x:hover { color: var(--ln-white); }
+.sd .cmpgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.sd .cmpgrid .tiles { grid-template-columns: minmax(0, 1fr); }
+.sd .matrix td, .sd .matrix th { text-align: center; }
+.sd .matrix td:first-child, .sd .matrix th:first-child { text-align: left; }
+.sd details { margin-top: 20px; font-size: var(--cds-font-size-body); color: var(--ln-grey); line-height: 1.5; font-weight: 500; }
+.sd details summary { cursor: pointer; color: var(--ln-white); font-weight: 700; }
+.sd details p { max-width: 75ch; }
+.sd .logos { display: flex; align-items: center; gap: 22px; margin: 0 0 18px; flex-wrap: wrap; }
+.sd .logos img { height: 44px; width: auto; display: block; }
+.sd .logos .by { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 0 0 22px; }
+.sd .kpi { background-color: var(--ln-panel); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sd .kpi .k { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .kpi .v { font-size: 1.7rem; line-height: 1.15; color: var(--ln-white); font-variant-numeric: tabular-nums; }
+.sd .kpi .s { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .section { margin: 26px 0 10px; font-size: var(--cds-font-size-heading); color: var(--ln-orange); font-weight: 700; }
+.sd .gap { height: 18px; }
+.sd .covgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 8px 0 14px; }
+.sd .cov { background-color: var(--ln-bg); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); padding: 10px 12px; min-width: 0; }
+.sd .cov h3 { margin: 0 0 6px; font-size: var(--cds-font-size-body); color: var(--ln-white); font-weight: 700; }
+.sd .cov table { font-size: var(--cds-font-size-caption); }
+@media (max-width: 560px) { .sd .tiles { grid-template-columns: minmax(0, 1fr); } .sd .drow { grid-template-columns: 90px minmax(30px, 1fr) auto auto; } }
+
+/* --- design pass --- */
+.sd [hidden] { display: none !important; }
+.sd { padding-top: 22px; line-height: 1.4; }
+.sd .logos { padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--ln-line); }
+.sd .logos img { height: 38px; }
+.sd h1 { font-size: 2.2rem; letter-spacing: -.01em; }
+.sd .eyebrow { margin-bottom: 8px; }
+.sd .lede { margin-bottom: 22px; font-size: 1.02rem; }
+.sd .kpi, .sd .card, .sd .panel, .sd .tile { box-shadow: 0 1px 0 rgba(255,255,255,.03) inset; }
+.sd .kpi .v { color: var(--ln-orange); }
+.sd .tabs { gap: 4px; margin: 8px 0 20px; position: sticky; top: 0; z-index: 5; background-color: var(--ln-bg); padding-top: 4px; overflow-x: auto; }
+.sd .tab { padding: 10px 16px; font-size: 1rem; white-space: nowrap; border-radius: 8px 8px 0 0; }
+.sd .tab:hover { color: var(--ln-white); background-color: color-mix(in srgb, var(--ln-white) 5%, transparent); }
+.sd .dash-select { padding: 8px 12px; border-radius: 8px; min-height: 38px; cursor: pointer; }
+.sd .dash-select:focus-visible, .sd .btn:focus-visible, .sd .tab:focus-visible, .sd tr.prow:focus-visible { outline: 2px solid var(--ln-orange); outline-offset: 2px; }
+.sd .dash-select.wide { min-width: min(340px, 100%); }
+.sd .filters { padding: 12px 14px; background-color: var(--ln-panel); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); gap: 14px 18px; }
+.sd .pickbar { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: end; padding: 12px 14px; margin-bottom: 16px; background-color: var(--ln-panel); border: 1px solid var(--ln-line); border-radius: var(--cds-radius); }
+.sd .pickbar label { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; min-width: 0; }
+.sd .pickbar .nav { display: flex; gap: 8px; }
+.sd .pickbar .btn { min-width: 40px; min-height: 38px; font-size: 1.2rem; line-height: 1; padding: 4px 12px; }
+.sd .btn:hover { filter: brightness(1.1); }
+.sd .btn.ghost:hover { background-color: color-mix(in srgb, var(--ln-white) 8%, transparent); filter: none; }
+.sd th { padding: 8px 10px; }
+.sd td { padding: 9px 10px; }
+.sd tbody tr:nth-child(even) td { background-color: color-mix(in srgb, var(--ln-white) 2.5%, transparent); }
+.sd tbody tr.prow[aria-selected="true"] td { background-color: color-mix(in srgb, var(--ln-orange) 14%, transparent); }
+.sd tbody tr.prow:hover td { background-color: color-mix(in srgb, var(--ln-white) 7%, transparent); }
+.sd .cards { gap: 14px; }
+.sd .card:hover { border-color: color-mix(in srgb, var(--ln-orange) 60%, var(--ln-line)); }
+.sd .panel { padding: 20px; }
+.sd .panel.profile { padding: 24px; }
+.sd .pgrid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 8px 32px; align-items: start; margin-top: 12px; }
+.sd .pcol { min-width: 0; }
+.sd .pcol > h2:first-child { margin-top: 0; }
+.sd .pgrid .tile .v { font-size: 1.3rem; }
+@media (max-width: 900px) { .sd .pgrid { grid-template-columns: minmax(0, 1fr); } }
+.sd .panel.profile > h2:first-child, .sd .modal .box [data-draw="profile"] > h2:first-of-type { font-size: 1.7rem; color: var(--ln-white); margin-bottom: 2px; }
+.sd .profile h2, .sd .modal h2 { margin-top: 18px; }
+.sd .profile h2:first-child { margin-top: 0; }
+.sd .tile .v { font-size: 1.6rem; }
+.sd .switch { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 34px 14px 0; padding-bottom: 14px; border-bottom: 1px solid var(--ln-line); }
+.sd .switch .k { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .switch .dash-select { flex: 1 1 220px; }
+.sd .modal .box { max-width: 760px; padding: 24px; }
+.sd .drow { padding: 7px 8px; }
+.sd .drow.pick:hover { background-color: color-mix(in srgb, var(--ln-white) 6%, transparent); }
+.sd .cases li.fail { background-color: color-mix(in srgb, var(--ln-orange) 6%, transparent); border-radius: 0 6px 6px 0; padding: 6px 10px; }
+@media (max-width: 560px) { .sd h1 { font-size: 1.7rem; } .sd .tab { padding: 9px 12px; } .sd .panel.profile { padding: 16px; } }
+
+/* popup v2 */
+.sd .modal .box { display: flex; flex-direction: column; padding: 0; overflow: hidden; max-width: 780px; height: min(700px, calc(100vh - 32px)); }
+.sd .modal .box > [data-draw="profile"] { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+.sd .modal .x { top: 14px; right: 14px; z-index: 2; width: 32px; height: 32px; border-radius: 8px; font-size: 1.5rem; }
+.sd .modal .x:hover { background-color: color-mix(in srgb, var(--ln-white) 10%, transparent); }
+.sd .mhead { flex: none; padding: 18px 56px 0 20px; border-bottom: 1px solid var(--ln-line); background-color: color-mix(in srgb, var(--ln-bg) 35%, var(--ln-panel)); }
+.sd .mtop { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.sd .mnav { display: flex; gap: 6px; }
+.sd .mnav .btn { width: 38px; min-height: 38px; padding: 0; font-size: 1.4rem; line-height: 1; }
+.sd .mwho { flex: 1 1 200px; min-width: 0; }
+.sd .mwho h2 { margin: 0; font-size: 1.5rem; color: var(--ln-white); }
+.sd .msub { white-space: nowrap; margin: 2px 0 0; color: var(--ln-grey); font-size: .9rem; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.sd .mact { display: flex; gap: 8px; }
+.sd .mact .btn { min-height: 38px; padding: 6px 14px; }
+.sd .mverdict { margin: 12px 0 0; color: var(--ln-grey); font-size: .95rem; }
+.sd .mverdict b { color: var(--ln-white); }
+.sd .mvrow { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-top: 12px; }
+.sd .mvrow .mverdict { margin: 0; flex: 1 1 260px; }
+.sd .mjump { flex: 0 1 290px; width: 290px; font-size: .9rem; min-height: 34px; padding: 5px 10px; }
+.sd .mtabs { display: flex; gap: 4px; margin-top: 12px; }
+.sd .mtab { font: inherit; font-size: .95rem; font-weight: 500; color: var(--ln-grey); background: transparent; border: 0; border-bottom: 3px solid transparent; padding: 10px 14px; cursor: pointer; }
+.sd .mtab:hover { color: var(--ln-white); }
+.sd .mtab[aria-selected="true"] { color: var(--ln-white); border-bottom-color: var(--ln-orange); }
+.sd .mtab:focus-visible, .sd .chip:focus-visible { outline: 2px solid var(--ln-orange); outline-offset: -2px; }
+.sd .mbody { flex: 1; min-height: 0; overflow-y: auto; padding: 8px 22px 18px; }
+.sd .mbody > h2:first-child { margin-top: 12px; }
+.sd .mfoot { flex: none; margin: 0; padding: 8px 20px; font-size: .8rem; color: var(--ln-grey); border-top: 1px solid var(--ln-line); text-align: center; }
+.sd .chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 4px; }
+.sd .chips .k { font-size: var(--cds-font-size-caption); color: var(--ln-grey); font-weight: 500; }
+.sd .chip { font: inherit; font-size: .9rem; color: var(--ln-white); background: transparent; border: 1px solid var(--ln-line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.sd .chip:hover { border-color: var(--ln-orange); }
+.sd .chip[aria-pressed="true"] { background-color: var(--ln-orange); border-color: var(--ln-orange); color: #fff; font-weight: 600; }
+.sd .good { margin: 12px 0; padding: 12px 14px; border-radius: 8px; background-color: color-mix(in srgb, #2e9e5b 16%, transparent); color: var(--ln-white); }
+@media (max-width: 600px) { .sd .mhead { padding-left: 14px; } .sd .mact { width: 100%; } .sd .mact .btn { flex: 1; } }
+
+/* popup positioned where the user clicked (page is tall, so fixed overlays end up off-screen) */
+.sd { position: relative; }
+.sd .modal { position: absolute; inset: auto; top: 0; left: 0; right: 0; display: block; padding: 0; }
+.sd .modal .box { position: absolute; left: 50%; transform: translateX(-50%); width: min(780px, calc(100% - 24px)); height: 680px; max-height: none; }
+@media (max-width: 800px) { .sd .modal .box { height: 600px; } }
+</style>
+
+<div class="sd">
+  <header>
+    <div class="logos">
+      <img src="data:image/png;base64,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" alt="Last Number Data" height="44">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAB4CAYAAAA5ZDbSAAANVUlEQVR42u2de5QUxRXGf7s85SmCgiCCK/h+EhFEUAFFAsZg4vtxElA0xqOcoEmO0bwVjTHi8ZGo0ZhINIJiVIyixqCioOILEBU0USEKCCgqLuDC3PxRd89Ohumqnpnuma6d/s7Zw2rv9HTX11Vdde93v6oREVI0X9SmTZASnCIlOEVS0TKGc+4EdALaAa3TJi4aXwGfAquAhkoS3BLYDzgGGATsBfQAuqQjREnYCnwIvA28AswAXi/0JDUlzKLbAscCE4ERwHYpJ7HiC+AB4FZgfpwEdwTOAs4GDkp7adnxOTAN+C3wQdQEDwJ+AxyZtnPF8R/gPOCfURH8TeB2oFvatonBWuBbwNxSCG4BnANcCXQt4Mu/BHwIk23RiWKHAiY/cd9XjbZ7GLwFnAosKpbgnyi5YRrqJeAR4B3gY22MmoST2xuYAvTLOdYArAAWauMt1/dffcwEi5K7A3AYcIKuSmxYqKuYNdueTcT2c5yINIgdGRF5QERGi0gbx/mS9tNVRGbn3M87InKTiAwXkfYi0qLC19hTRC4TkTUOHn4nIjW5n7edeFcRWeg46ZsicloCGqGYn1EisjjrXuaJyARt0CRe71ARednCxQYRGRSW4JYiMsNB7mMi0stDYtHeuV7vY72IXCQirT247p4iMt/CydSwBB/vGJpfEpFunpK7vYi8oPdRLyKne3b9B4rI2gBeFuQ+qPmCFN2An1nCmOuBi3WK7hvaAX/Q9fwK4AzgHs/uYaEGOvJhL2AgjmzScOBrli+4xrbuSjgu0SXFZxqJ+7un9zEzYCbfQR9eK8EjLCd+F7jN00bZG7hIf58OPOlxgOPf+pMPe9gIbg8MCfhgBrgZWOdpo4zXQM06vQ+fsQZYFnBsl+zXa+57dkCeBX8jVgOzPG2QrhowQN9fi0o8387APpiU6CqNJq0rc4DmC4KzfDVBBO+tE5F8WGEZFpKO4UAdJon+1xKJ/TFwJkbU0EIbe62+uqZqtKscaGGJhAUO0ftZTrgcf2VJJ+i/83QWWsw5zgDmAJN0RGil/7810BP4BfCEhgzjxvZAH8tIuyUfwS2A3Swn/cRTgtsDR+nvT2TffAEYDdwJ7Ik7nTrDsQqJAn2BAwKOvZ3di3MJ7uQIgvuInvqubFwFFIPztceG7V0TY76nw4E2ARPhN4OG6Fp92m1BAh/RS4fRzXmzLW4cAgwrosf3jnHCOD7g2Hv6GspLcMYyM2tsKB9Roz9bKE6dOAzoXOBndtUHI457mWJ5BTyns/q8BG/ByDSxrK86eUjwKkxeumWRKtLuRRIRh/LldGCC5fijNuF7Rru47cXuoxbrA72vNo5JZBDqi/zejRHfx0DgOstDOgd43FXZsMTyBa0xakrfVJQbMCoTgLFFXP9b+vBToPJxWcRr3l9higoIiGxdiImxWwl+SxskCKOK7AWVxmx9/44B+hf42eeA/xb4mXcpPVqWjXO17QmIal0W1DlzCX4do6cKQmfgux4SPFcbvJ0uYQrRia0kOD0XhDuATRFd+xiMJi5o5Llb1+gBi9ttE8o3OZQcy0Sku4eJ/mv0+leISO8CP9tZRJ6UcLgzQm1aPxFZafmu90VkN9s58j0VzzieqP7AwR724nlZq4FCI02fYfLIt1kiYRuAXwPf0zV3FJhEsKIyA1zqmBjnnZE9p++Qfo5hY7ZnBL+YdV+jgQcL/Pw6JW8GJt5ch6nH2gAs1fZ4IcLrPcUS0NiKiX3f6zxLQNe+wjEMLRGRjh4O09fp9S9VbVZSr3OAiKyztP8sEakNc66gF/cMxzquXxHhuyTgAR3a6oAjEnqNHYEbMcL3fNgEXBt26RZE8GLgIceaeLyHa+IFwLP6akrqmv4SglU1WzGVJnNLtXAQ4E+Oqf5YYH/PCN5MU8J/DEaVkSQcAUy2HL8FIyrIROHR8bwjGrMdcJKHw/S/MPHpdjTJeJKAbsD1BBfBLQZ+SYQmLPX5Yps5OBkjY/EJ79FUIX8ihVVMxoUOGL32wZb37s+LSXe63kGPhlgTD/GwFzdKZg/ACA0rjQn6sAXheorUcNeGUNG7Yqo+Zpheoik3PCQBgoRJluPPYHLAxEHwpxrrtGEERqbiE94EntbfRxJejhM1dsC4JtQFHF+GSTR8EacR2l25KgG2rYc51jOCN2ZFgQaQU89D+WSvV2tULQhTSk071oZURMxyXOhJnqYQ12B0aMdU4PtHY+qjbPOfmZTJyvDP2AXdo4lHgxQnPsJE7ABOs0SO4kB3TCy51hKQuQB7bj5Sgudh3NawaI+/42EvvleXg3s6hkoito+caukQH2NMb96nzGakzzqOf71IgVol8QpNAofjyxS6PBeTegzC7VGqQQq5occxtT1B2B3/EhAbMWK1xtl0f+IPRU4hWFHyDHADFbITfiWEGGCMx0GPbsBQ4s0SXUWwxnoFRk60ulIEf4VJt+GozemAf5YIy2MOerTBSF6HWNr2Rw49XFkMwe93XMQe+i7zbTb9UFbNT9Sx6f46mTsHu0hvBglwfF8L/MUxQxxPPEbjxOgsd5f2ov7A0RGe+yjgYWCc5W+WYrRcmaRY+j+CvcRlKLCvZ714EfCqtsfYiHrtzRqs2Au7n+ckjDQ3MZb+i3VdPNZiITARY3iSwR/7/GnAocBxmPDlByH1041Gpj2BA4HBmARMrxCj4QUhUrIloVjH9/OB32MPbw4OY1hNsspM52PKPpfrKFUTYnhvqzPwQt7dGUwBwTQSuinHPF1DBtn499BIjU8Ef6gz6t6Y8s9dY/qezzC6q2kkeFudJcA/HH8zFrxdExNjguNYTLSKJBO8RS9yq2MGuZNnBD9N8eWiOOqbLsWoNl7Ek42x5pLjB5GDPpjwn094F5PJiQpfAn/EhHCv1v/GF4Lr9eIzlnNPwK/NsepDlYPYZ8ZLgL9hkgqH6b8V8xerKXH30e6Yepy+lqH8aNwxbBLmirdIlz1BeFj/phVG27UOE0t+B6PA2EQz2dputQ5pfS3nP8kzgtfpBHKiwwz0p1TJ5pSu2fQ4ywOQVEx3TLbG0eS91ewJnuMItfXKcprzBc8CbzgmkIOrheDluMNtvgkBGoDXHO02oJr2D74De7npUY5JCwmtRLRh34TvCRUpwc9nSV/yoQ74hmcEL3Uc3wUP7B1rI8ypTncYlp7sWT3xJ46JVpdqIrhxNr3UkSce7hHBXzoslL3Y4bw24vXjU7hdAWo8IXgLdhVpbTW9g8kK1tswkvjScMRQO9TK8QBkqo1glytAD4+G6fbYy1nWx5R5SjTBK3GrA33RTu/kMEhfTQllnb4STAgLpkOAHT0guC9uBcjWaiT4Dewucn2w2xUkBYc6loULqKJIVu7N2yJbtZi62DYkexPLoY688ZxqJRiMOtE22ToAkwxPKo4kZw9AgstdqpJglwVTK+3FLRLYJh0wu5u1tYxQ91LcBh/NhmBwWzCNI/5yTYrUfB/pyJ7dh0fbvhFjOcgiR08ZRPK2oJ0cYq2/KiXYVAZM82hN3BJj9NkDe554Gvi1cWOccFkwDSM5m3ychjHhxmFH/FRKMP9nKPKQY7vWUQloh90x1fetHJLYK32ZXJWLYDD1xDYLprOxhwTjRheMEaitGnATpsxzMfi3t27cmI/dgmkglTEiy37AXN9/N3AP+Ll5MmVSKdpwYoXUHj0wG23gqAa8EfzdHZsy2QZudsym96T8AY2b9P2LxSH+BxS3a3hVEfwq9uqGLpS/UO1S4NuOv7kB265iKcFkWyTMDGESVi4MxFhM4Ig3X4XnKOd7byb2BMThjuEyKrQFLnf4eW3GON98mhJMQaI8mwVTzzLliS/A7eV1WwjTNy9QavloodgfI8zbwfKuHhLh3n+5OBhj09DVMTSP1AeStAdTsNrjecvxA4nP22Nn4FYHuR9hCrabBbmVIFiAx7BLVccTj6D8+yGs+2/EbNhBSjAlbfO60ZGAqCN6v8izcTsH3UkzQyUIdlkwdY54TdxNh+adHXLf84jYyrdaCQ5jwTQ2wvu7ArvYvgH4oWNukBJMtBZMB0U0TA8PMTTPxtNEQpIJrtdhM2NJApxC6bHmy7EbzazVgIakBEeP+wiWntZgPLY6lnD+y7F7g2Qw6skFNGNUkuCPHY1bV8JkawRwIW4nnbto5qh0xf0sx7WdW8SaeHeMGbet+v414GKd8KUEE6/550rHjmqF9uLJ2F3WwWirVlIFqDTBK7AL5GswCfftQp5vJEYdiSOr9ShVgiSYokx19KajMSWpwxzBkYsxJqBdHNZIk7FH0poVyp1NosgtAqBpX4XpGHXjRkx0aqiudQeHcIId5TA4Swkmvo2jHgtp79CAkbFmMDrmsFZG12IiVqQEVwaH6BDbL4ZzP6gz8jXVRnCSjMleBk4gwp03aRLen1WN5JJA57k3lOS5EZ3vFu25G6hSJGmIzsaOGEPuUzEyHwpUcD6tE7L7k+S+nhK8LToBZ2Li0vs41sOfa8+/FXuELCU4gWiLqXw4AmPju70GQRp0+fOa9toPqYLwY3MkOEUzmWSlSAlOkRKcIiW4WvA/E9uIHpRYeqMAAAAASUVORK5CYII=" alt="PySport" height="44">
+      <img src="data:image/png;base64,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" alt="SkillCorner" height="44">
+    </div>
+    <p class="eyebrow">LN Data · Analytics Cup 2.0 · ACB 2025-26, 10 games</p>
+    <h1>Defense ratings by role</h1>
+    <p class="lede" id="lede" data-draw="lede">—</p>
+  </header>
+
+  <section class="kpis" data-draw="kpis"></section>
+
+  <section class="filters" id="filters">
+    <label>Team
+      <select class="dash-select" id="f-team" aria-label="Team" data-draw="teams" data-source="ratings"></select>
+    </label>
+    <label>Sample
+      <select class="dash-select" id="f-status" aria-label="Sample">
+        <option value="all">Official and indicative (5+ actions)</option>
+        <option value="official">Official only (10+ actions)</option>
+      </select>
+    </label>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" id="tab-rank" role="tab" aria-selected="true" type="button">Overall rankings</button>
+    <button class="tab" id="tab-role" role="tab" aria-selected="false" type="button">Rankings by role</button>
+    <button class="tab" id="tab-player" role="tab" aria-selected="false" type="button">Player profile</button>
+    <button class="tab" id="tab-compare" role="tab" aria-selected="false" type="button">Compare players</button>
+  </div>
+
+  <section id="view-rank">
+    <section class="panel" id="overall">
+      <h2>Top 10 overall</h2>
+      <p class="note">All roles together. Each player counts once, with his rating averaged over his roles and weighted by actions. Ties go to the lower adjusted first-failure rate. Players need 10+ actions in total. Click a player to open his card.</p>
+      <div class="scroll">
+        <table data-source="player_summary" data-row-key="playerId">
+          <thead><tr>
+            <th class="num">#</th><th>Player</th><th>Team</th>
+            <th class="num">Avg rating</th><th class="num">Actions</th><th>Most frequent role</th><th>Best-rated role</th>
+          </tr></thead>
+          <tbody data-draw="top10"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <section id="view-role" hidden>
+    <section class="cards" id="roles" aria-label="Defensive roles" data-draw="rolecards"></section>
+  <p class="cardsnote">The large figure is each role's share of all first failures, so the five add up to 100 %. The rate below it is measured inside the role (first failures over its own actions), so those do not add up.</p>
+    <section class="panel" id="covpanel">
+      <h2>Coverage by role</h2>
+      <p class="note">Coverage as tracked by SkillCorner for the selected role. Actions and first failures are from the 615 show actions; picks counts every pick the player defended in the 10 games, whatever the coverage.</p>
+      <div data-draw="covsummary">—</div>
+    </section>
+    <div class="gap"></div>
+    <section class="panel" id="ranking">
+      <h2 id="rank-title" data-draw="ranktitle">—</h2>
+      <p class="note">Rating from 1 to 5 within the role: 5 is the lowest adjusted first-failure rate. Click a column header to sort, and a player to open his card.</p>
+      <div class="scroll">
+        <table data-source="ratings" data-row-key="playerId,role" id="rank-table">
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th data-field="player" aria-sort="none">Player</th>
+              <th data-field="team" aria-sort="none">Team</th>
+              <th class="num" data-field="actions" aria-sort="none">Actions</th>
+              <th class="num" data-field="first_failures" aria-sort="none">First failures</th>
+              <th class="num" data-field="first_failure_rate" aria-sort="none">Rate %</th>
+              <th class="num" data-field="adjusted_rate" aria-sort="none">Adj. %</th>
+              <th class="num" data-field="rating" aria-sort="descending">Rating</th>
+              <th data-field="status" aria-sort="none">Sample</th>
+            </tr>
+          </thead>
+          <tbody data-draw="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+
+  <section id="view-player" hidden>
+    <div class="pickbar" data-draw="pfilters"></div>
+    <div data-draw="pview">—</div>
+  </section>
+
+  <section id="view-compare" hidden>
+    <section class="filters">
+      <label>Player A <select class="dash-select" data-draw="cmpslot" data-slot="0" aria-label="Player A"></select></label>
+      <label>Player B <select class="dash-select" data-draw="cmpslot" data-slot="1" aria-label="Player B"></select></label>
+      <label>Player C <select class="dash-select" data-draw="cmpslot" data-slot="2" aria-label="Player C"></select></label>
+    </section>
+    <div data-draw="cmpcards">—</div>
+  </section>
+
+  <div class="modal" id="modal" hidden>
+    <div class="box" role="dialog" aria-modal="true" aria-label="Player card">
+      <button class="x" id="modal-x" type="button" aria-label="Close">×</button>
+      <div data-draw="profile">—</div>
+    </div>
+  </div>
+
+  <details id="method">
+    <summary>How the rating is built</summary>
+    <p>Each show action has up to six defensive roles assigned from tracking one second before the screen: ball defender, screener defender, Next, Goalkeeper, Last and no role. A player is the first responsible when his role is the first one to fail the action. The rate is first failures divided by actions in that role; lower is better. A role's share is its first failures over the first failures of the five roles shown.</p>
+    <p>The adjusted rate pulls each player towards the role average as if he had 10 extra average actions, so a player with 5 clean actions does not look perfect. The rating splits adjusted rates in five bands, using the players with 10 or more actions as reference (all players where fewer than 8 reach 10 actions). First failures are rare for Goalkeeper, Last and Next, so many players tie and the bands are uneven. The average rating on a player card weights each role's rating by his actions in it. Read every rating as a prompt to watch the cases, not as a verdict.</p>
+    <p>Coverage comes from SkillCorner's own pick tags: over, under, switch, ice and blitz for the ball defender; show, soft, switch, ice, blitz and none for the screener defender. Our show sample only contains over and under for the ball defender, so the other coverages are shown as context (picks defended) without a first-failure rate.</p>
+    <p>Only SkillCorner Open Data from 10 ACB games is used. Players with fewer than 5 actions in a role are not shown.</p>
+  </details>
+</div>
+
+<script>
+(function () {
+  const ROLE_NAME = { BD: 'Ball defender', SD: 'Screener defender', N: 'Next', GK: 'Goalkeeper', L: 'Last' };
+  const ORDER = ['BD', 'SD', 'N', 'GK', 'L'];
+  const COLS = { player: 's', team: 's', actions: 'n', first_failures: 'n', first_failure_rate: 'n', adjusted_rate: 'n', rating: 'n', status: 's' };
+  const DEFDIR = { actions: 'desc', first_failures: 'desc', first_failure_rate: 'asc', adjusted_rate: 'asc', rating: 'desc' };
+  const S = { role: 'SD', team: '', status: 'all', sortKey: 'rating', sortDir: 'desc', sel: null, cmp: [null, null, null], tab: 'rank', player: null, prole: null, pteam: '', mrole: null, mtab: 'overview' };
+
+  const el = (tag, cls, text, attrs) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]);
+    return e;
+  };
+  const rowsOf = (id) => { const g = dash.data(id); return g.status === 'ok' ? g.data : []; };
+  const enc = (v) => encodeURIComponent(v);
+  const $ = (id) => document.getElementById(id);
+
+  dash.calc('role_summary', {
+    inputs: ['ratings'],
+    title: 'Players per role',
+    description: 'How many players are shown per role and how many reach the official sample.',
+    fn: (ratings) => {
+      const m = {};
+      ratings.forEach((r) => {
+        const o = (m[r.role] = m[r.role] || { role: r.role, players: 0, official: 0 });
+        o.players++;
+        if (r.status === 'official') o.official++;
+      });
+      return ['BD', 'SD', 'N', 'GK', 'L'].filter((k) => m[k]).map((k) => m[k]);
+    },
+  });
+
+  dash.calc('player_summary', {
+    inputs: ['ratings'],
+    title: 'Player summary',
+    description: 'Per player: average rating weighted by actions in each role, most frequent role and best-rated role.',
+    fn: (ratings) => {
+      const m = {};
+      ratings.forEach((r) => { (m[r.playerId] = m[r.playerId] || []).push(r); });
+      return Object.keys(m).map((id) => {
+        const rs = m[id];
+        const tot = rs.reduce((s, r) => s + +r.actions, 0);
+        const avg = rs.reduce((s, r) => s + +r.rating * +r.actions, 0) / tot;
+        const freq = rs.slice().sort((a, b) => +b.actions - +a.actions)[0];
+        const best = rs.slice().sort((a, b) => +b.rating - +a.rating || +b.actions - +a.actions)[0];
+        return { playerId: id, player: rs[0].player, team: rs[0].team, avg_adj: +(rs.reduce((s, r) => s + +r.adjusted_rate * +r.actions, 0) / tot).toFixed(2), avg_rating: +avg.toFixed(2), total_actions: tot,
+          top_role: freq.role_name, top_role_actions: +freq.actions, best_role: best.role_name, best_role_rating: +best.rating };
+      });
+    },
+  });
+
+  dash.calc('coverage_summary', {
+    inputs: ['coverage'],
+    title: 'Coverage by role',
+    description: 'Per role and coverage: players, picks defended, show actions, first failures and first-failure rate.',
+    fn: (cov) => {
+      const m = {};
+      cov.forEach((c) => {
+        const key = c.role + '|' + c.coverage;
+        const o = (m[key] = m[key] || { key: key, role: c.role, coverage: c.coverage, players: 0, all_picks: 0, show_actions: 0, show_first_failures: 0 });
+        o.players++;
+        o.all_picks += +c.all_picks;
+        o.show_actions += +c.show_actions;
+        o.show_first_failures += +c.show_first_failures;
+      });
+      return Object.keys(m).map((k) => {
+        const o = m[k];
+        o.rate = o.show_actions ? +(o.show_first_failures / o.show_actions * 100).toFixed(1) : null;
+        return o;
+      });
+    },
+  });
+
+  dash.calc('kpis', {
+    inputs: ['roles', 'ratings', 'coverage_summary'],
+    title: 'Headline metrics',
+    description: 'Show actions, actions with a first failure, players rated, official players, over and under first-failure rates.',
+    fn: (roles, ratings, cs) => {
+      const acts = Math.max.apply(null, roles.map((r) => +r.actions));
+      const ff = roles.reduce((s, r) => s + +r.first_failures, 0);
+      const ids = new Set(ratings.map((r) => r.playerId));
+      const off = new Set(ratings.filter((r) => r.status === 'official').map((r) => r.playerId));
+      const ov = cs.find((c) => c.role === 'BD' && c.coverage === 'over');
+      const un = cs.find((c) => c.role === 'BD' && c.coverage === 'under');
+      return [{ show_actions: acts, first_failures: ff, ff_pct: +(ff / acts * 100).toFixed(1), players: ids.size, official: off.size,
+        over_rate: ov ? ov.rate : null, under_rate: un ? un.rate : null }];
+    },
+  });
+
+  $('f-team').addEventListener('change', (e) => { S.team = e.target.value; refresh(); });
+  $('f-status').addEventListener('change', (e) => { S.status = e.target.value; refresh(); });
+
+  function setSort(k) {
+    if (S.sortKey === k) S.sortDir = S.sortDir === 'asc' ? 'desc' : 'asc';
+    else { S.sortKey = k; S.sortDir = COLS[k] === 's' ? 'asc' : DEFDIR[k]; }
+    document.querySelectorAll('#rank-table th[data-field]').forEach((th) => {
+      th.setAttribute('aria-sort', th.dataset.field === S.sortKey ? (S.sortDir === 'asc' ? 'ascending' : 'descending') : 'none');
+    });
+    dash.draw('rows');
+  }
+  document.querySelectorAll('#rank-table th[data-field]').forEach((th) => {
+    th.tabIndex = 0;
+    th.addEventListener('click', () => setSort(th.dataset.field));
+    th.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setSort(th.dataset.field); } });
+  });
+
+  function setTab(name) {
+    S.tab = name;
+    $('view-rank').hidden = name !== 'rank';
+    $('view-role').hidden = name !== 'role';
+    $('view-compare').hidden = name !== 'compare';
+    $('view-player').hidden = name !== 'player';
+    $('filters').hidden = name !== 'rank' && name !== 'role';
+    $('tab-player').setAttribute('aria-selected', String(name === 'player'));
+    $('tab-rank').setAttribute('aria-selected', String(name === 'rank'));
+    $('tab-role').setAttribute('aria-selected', String(name === 'role'));
+    $('tab-compare').setAttribute('aria-selected', String(name === 'compare'));
+    if (name === 'rank') { dash.draw('teams'); dash.draw('top10'); }
+    else if (name === 'role') { dash.draw('teams'); dash.draw('rolecards'); dash.draw('covsummary'); dash.draw('ranktitle'); dash.draw('rows'); }
+    else if (name === 'player') { dash.draw('pfilters'); dash.draw('pview'); }
+    else { dash.draw('cmpslot'); dash.draw('cmpcards'); }
+  }
+  $('tab-rank').addEventListener('click', () => setTab('rank'));
+  $('tab-role').addEventListener('click', () => setTab('role'));
+  $('tab-compare').addEventListener('click', () => setTab('compare'));
+  $('tab-player').addEventListener('click', () => setTab('player'));
+
+  let lastY = null;
+  document.addEventListener('pointerdown', (e) => { lastY = e.pageY; }, true);
+  function placeCard() {
+    const m = $('modal'), box = m.querySelector('.box');
+    const par = m.offsetParent || document.body;
+    const off = par.getBoundingClientRect().top + window.scrollY;
+    const docH = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+    m.style.height = (docH - off) + 'px';
+    let y = lastY;
+    if (y == null && document.activeElement && document.activeElement.getBoundingClientRect) y = document.activeElement.getBoundingClientRect().top + window.scrollY;
+    if (y == null) y = window.scrollY + 60;
+    const bh = box.offsetHeight || 680;
+    let top = y - off - 90;
+    top = Math.max(12, Math.min(top, docH - off - bh - 12));
+    box.style.top = top + 'px';
+    try { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { /* ignore */ }
+  }
+  function openCard(id) {
+    S.sel = id;
+    S.mrole = null;
+    S.mtab = 'overview';
+    $('modal').hidden = false;
+    dash.draw('profile');
+    dash.draw('rows');
+    placeCard();
+  }
+  function closeCard() { $('modal').hidden = true; }
+  $('modal-x').addEventListener('click', closeCard);
+  $('modal').addEventListener('click', (e) => { if (e.target === $('modal')) closeCard(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(); });
+
+  function addToCompare(id) {
+    if (!S.cmp.includes(id)) {
+      const free = S.cmp.indexOf(null);
+      S.cmp[free === -1 ? 2 : free] = id;
+    }
+    closeCard();
+    setTab('compare');
+  }
+
+  function refresh() {
+    dash.draw('top10');
+    dash.draw('covsummary');
+    dash.draw('ranktitle');
+    dash.draw('rows');
+    dash.draw('profile');
+    dash.draw('rolecards');
+  }
+
+  function filtered() {
+    return rowsOf('ratings').filter((r) =>
+      r.role === S.role &&
+      (!S.team || r.team === S.team) &&
+      (S.status === 'all' || r.status === 'official'));
+  }
+
+  dash.draw('lede', (p) => {
+    const g = dash.data('roles');
+    if (g.status !== 'ok' || !g.data.length) { p.textContent = '—'; return; }
+    const rs = g.data.slice().sort((a, b) => +b.share - +a.share);
+    const top = rs[0], low = rs[rs.length - 1];
+    p.replaceChildren(
+      document.createTextNode('In a show, the ' + top.role_name.toLowerCase() + ' is the first to fail in '),
+      el('b', null, (+top.share).toFixed(1) + ' %', { 'data-source': 'roles', 'data-field': 'share', 'data-where': 'role=' + enc(top.role) }),
+      document.createTextNode(' of the actions that end in a first failure, against '),
+      el('b', null, (+low.share).toFixed(1) + ' %', { 'data-source': 'roles', 'data-field': 'share', 'data-where': 'role=' + enc(low.role) }),
+      document.createTextNode(' for ' + low.role_name.toLowerCase() + '. See the overall ranking, rank players role by role, open any player from the tables or the Player profile tab, or compare several in the last tab.'),
+    );
+  });
+
+  dash.draw('rolecards', (box) => {
+    const g = dash.data('roles');
+    const cnt = rowsOf('role_summary');
+    if (g.status !== 'ok') { box.replaceChildren(); return; }
+    const byRole = {};
+    g.data.forEach((r) => { byRole[r.role] = r; });
+    box.replaceChildren(...ORDER.filter((k) => byRole[k]).map((k) => {
+      const r = byRole[k];
+      const c = cnt.find((x) => x.role === k);
+      const w = 'role=' + enc(k);
+      const b = el('button', 'card', null, { type: 'button', 'aria-pressed': String(k === S.role) });
+      b.appendChild(el('span', 'nm', r.role_name + ' (' + k + ')'));
+      b.appendChild(el('span', 'big', (+r.share).toFixed(1) + ' %', { 'data-source': 'roles', 'data-field': 'share', 'data-where': w }));
+      b.appendChild(el('span', 'sub', 'of all first failures'));
+      const s1 = el('span', 'sub');
+      s1.appendChild(el('span', null, (+r.rate).toFixed(1) + ' %', { 'data-source': 'roles', 'data-field': 'rate', 'data-where': w }));
+      s1.appendChild(document.createTextNode(' of its own actions'));
+      b.appendChild(s1);
+      if (c) {
+        const s2 = el('span', 'sub');
+        s2.appendChild(el('span', null, String(c.players), { 'data-source': 'role_summary', 'data-field': 'players', 'data-where': w }));
+        s2.appendChild(document.createTextNode(' players shown, '));
+        s2.appendChild(el('span', null, String(c.official), { 'data-source': 'role_summary', 'data-field': 'official', 'data-where': w }));
+        s2.appendChild(document.createTextNode(' official'));
+        b.appendChild(s2);
+      }
+      b.onclick = () => { S.role = k; refresh(); };
+      return b;
+    }));
+  });
+
+  dash.draw('kpis', (box) => {
+    const g = dash.data('kpis');
+    if (g.status !== 'ok' || !g.data.length) { box.replaceChildren(); return; }
+    const k = g.data[0];
+    const tile = (label, field, text, sub) => {
+      const t = el('div', 'kpi');
+      t.appendChild(el('span', 'k', label));
+      t.appendChild(el('span', 'v', text, { 'data-source': 'kpis', 'data-field': field }));
+      t.appendChild(el('span', 's', sub));
+      return t;
+    };
+    const pct = (v) => (v == null ? '—' : (+v).toFixed(1) + ' %');
+    box.replaceChildren(
+      tile('Show actions', 'show_actions', String(k.show_actions), '10 ACB games, direct pick-and-roll'),
+      tile('Actions with a first failure', 'ff_pct', pct(k.ff_pct), k.first_failures + ' first failures by the five roles'),
+      tile('Players rated', 'players', String(k.players), k.official + ' with an official sample'),
+      tile('Ball defender, over', 'over_rate', pct(k.over_rate), 'first-failure rate in shows'),
+      tile('Ball defender, under', 'under_rate', pct(k.under_rate), 'first-failure rate in shows'),
+    );
+  });
+
+  dash.draw('top10', (tb) => {
+    const g = dash.data('player_summary');
+    if (g.status !== 'ok') { tb.replaceChildren(); return; }
+    const rs = g.data.filter((p) =>
+      (!S.team || p.team === S.team) &&
+      p.total_actions >= 10);
+    rs.sort((a, b) => b.avg_rating - a.avg_rating || a.avg_adj - b.avg_adj || b.total_actions - a.total_actions);
+    const top = rs.slice(0, 10);
+    if (!top.length) {
+      const tr = el('tr');
+      tr.appendChild(el('td', 'empty', 'No player with 10+ actions matches these filters.', { colspan: '7' }));
+      tb.replaceChildren(tr);
+      return;
+    }
+    tb.replaceChildren(...top.map((p, i) => {
+      const tr = el('tr', 'prow', null, { 'data-key': enc(p.playerId), tabindex: '0' });
+      const cell = (txt, cls) => tr.appendChild(el('td', cls, txt));
+      cell(String(i + 1), 'rk');
+      cell(p.player);
+      cell(p.team);
+      const r = el('td', 'num');
+      r.appendChild(el('span', 'pill r' + Math.min(5, Math.max(1, Math.round(p.avg_rating))), p.avg_rating.toFixed(1)));
+      tr.appendChild(r);
+      cell(String(p.total_actions), 'num');
+      cell(p.top_role);
+      cell(p.best_role);
+      tr.onclick = () => openCard(p.playerId);
+      tr.onkeydown = (e) => { if (e.key === 'Enter') openCard(p.playerId); };
+      return tr;
+    }));
+  });
+
+  dash.draw('covsummary', (box) => {
+    const g = dash.data('coverage_summary');
+    if (g.status !== 'ok') { box.replaceChildren(); return; }
+    if (S.role !== 'BD' && S.role !== 'SD') {
+      box.replaceChildren(el('p', 'note', 'Coverage is defined for the ball defender and the screener defender. Select one of those roles to see it.'));
+      return;
+    }
+    const rows = g.data.filter((c) => c.role === S.role).sort((a, b) => b.all_picks - a.all_picks);
+    const t = el('table');
+    const hd = el('tr');
+    ['Coverage', 'Players', 'Picks defended', 'Show actions', 'First failures', 'Rate %'].forEach((x, i) => hd.appendChild(el('th', i ? 'num' : null, x)));
+    const th = el('thead'); th.appendChild(hd); t.appendChild(th);
+    const tb = el('tbody');
+    rows.forEach((c) => {
+      const w = 'key=' + enc(c.key);
+      const tr = el('tr');
+      tr.appendChild(el('td', null, c.coverage));
+      tr.appendChild(el('td', 'num', String(c.players), { 'data-source': 'coverage_summary', 'data-field': 'players', 'data-where': w }));
+      tr.appendChild(el('td', 'num', String(c.all_picks), { 'data-source': 'coverage_summary', 'data-field': 'all_picks', 'data-where': w }));
+      tr.appendChild(el('td', 'num', c.show_actions ? String(c.show_actions) : '—', { 'data-source': 'coverage_summary', 'data-field': 'show_actions', 'data-where': w }));
+      tr.appendChild(el('td', 'num', c.show_actions ? String(c.show_first_failures) : '—', { 'data-source': 'coverage_summary', 'data-field': 'show_first_failures', 'data-where': w }));
+      tr.appendChild(el('td', 'num', c.rate == null ? '—' : c.rate.toFixed(1), { 'data-source': 'coverage_summary', 'data-field': 'rate', 'data-where': w }));
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb);
+    const wrap = el('div', 'scroll'); wrap.appendChild(t);
+    const nt = el('p', 'note', S.role === 'BD'
+      ? 'Within shows the ball defender only goes over or under; switch, ice and blitz are other pick coverages and are not part of the show sample.'
+      : 'Every action in the sample is a show by definition; soft, switch, ice, blitz and none are the screener defender\'s coverage in the other picks.');
+    box.replaceChildren(wrap, nt);
+  });
+
+  dash.draw('teams', (sel) => {
+    const teams = Array.from(new Set(rowsOf('ratings').map((r) => r.team))).sort();
+    sel.replaceChildren(new Option('All teams', ''), ...teams.map((t) => new Option(t, t)));
+    sel.value = S.team;
+  });
+
+  dash.draw('ranktitle', (h) => { h.textContent = 'Ranking · ' + ROLE_NAME[S.role]; });
+
+  function sortedRows() {
+    const rs = filtered();
+    const k = S.sortKey, dir = S.sortDir === 'asc' ? 1 : -1;
+    rs.sort((a, b) => {
+      let c = COLS[k] === 's' ? String(a[k]).localeCompare(String(b[k])) : (+a[k] - +b[k]);
+      c *= dir;
+      if (c) return c;
+      if (k === 'rating') return +a.adjusted_rate - +b.adjusted_rate || +b.actions - +a.actions;
+      return +b.actions - +a.actions || String(a.player).localeCompare(String(b.player));
+    });
+    return rs;
+  }
+
+  dash.draw('rows', (tb) => {
+    const g = dash.data('ratings');
+    if (g.status !== 'ok') { tb.replaceChildren(); return; }
+    const rs = sortedRows();
+    if (!rs.length) {
+      const tr = el('tr');
+      tr.appendChild(el('td', 'empty', 'No players match these filters.', { colspan: '9' }));
+      tb.replaceChildren(tr);
+      return;
+    }
+    tb.replaceChildren(...rs.map((r, i) => {
+      const tr = el('tr', 'prow', null, { 'data-key': enc(r.playerId) + ',' + enc(r.role), 'aria-selected': String(S.sel === r.playerId) });
+      const cell = (txt, cls) => { const td = el('td', cls, txt); tr.appendChild(td); return td; };
+      cell(String(i + 1), 'rk');
+      cell(r.player);
+      cell(r.team);
+      cell(r.actions, 'num');
+      cell(r.first_failures, 'num');
+      cell(r.first_failure_rate, 'num');
+      cell(r.adjusted_rate, 'num');
+      const rt = cell('', 'num');
+      rt.appendChild(el('span', 'pill r' + r.rating, r.rating));
+      const st = cell(r.status);
+      st.className = 'tag' + (r.status === 'official' ? '' : ' ind');
+      tr.tabIndex = 0;
+      tr.onclick = () => openCard(r.playerId);
+      tr.onkeydown = (e) => { if (e.key === 'Enter') openCard(r.playerId); };
+      return tr;
+    }));
+  });
+
+  function ficha(id, withCases, caseRole, onRole, wantParts) {
+    const CR = caseRole || S.role;
+    const mine = rowsOf('ratings').filter((r) => r.playerId === id);
+    if (!mine.length) return [el('p', 'empty', 'No data for this player.')];
+    const first = mine[0];
+    const sm = dash.data('player_summary');
+    const s = sm.status === 'ok' ? sm.data.find((x) => x.playerId === id) : null;
+    const wp = 'playerId=' + enc(id);
+    const P = { head: [], tiles: [], roles: [], cov: [], btn: [], cases: [] };
+    let out = P.head;
+    out.push(el('h2', null, first.player));
+    out.push(el('p', 'note', first.team));
+
+    const tiles = el('div', 'tiles');
+    const tile = (k, v, sub, field) => {
+      const t = el('div', 'tile');
+      t.appendChild(el('span', 'k', k));
+      t.appendChild(el('span', 'v', v, s ? { 'data-source': 'player_summary', 'data-field': field, 'data-where': wp } : null));
+      t.appendChild(el('span', 's', sub));
+      return t;
+    };
+    tiles.appendChild(tile('Average rating', s ? s.avg_rating.toFixed(1) : '—', 'weighted by actions in each role', 'avg_rating'));
+    tiles.appendChild(tile('Most frequent role', s ? s.top_role : '—', s ? s.top_role_actions + ' of ' + s.total_actions + ' actions' : '', 'top_role'));
+    tiles.appendChild(tile('Best-rated role', s ? s.best_role : '—', s ? 'rating ' + s.best_role_rating : '', 'best_role'));
+    out = P.tiles;
+    out.push(tiles);
+
+    out = P.roles;
+    out.push(el('h2', null, 'Roles and ratings'));
+    const tot = mine.reduce((a, r) => a + +r.actions, 0);
+    const dist = el('div', 'dist');
+    mine.slice().sort((a, b) => ORDER.indexOf(a.role) - ORDER.indexOf(b.role)).forEach((r) => {
+      const w = 'playerId=' + enc(r.playerId) + '&role=' + enc(r.role);
+      const row = el('div', withCases ? 'drow pick' : 'drow', null, { 'aria-selected': String(withCases && r.role === CR) });
+      row.appendChild(el('span', null, r.role_name));
+      const bar = el('span', 'bar');
+      const fill = el('i');
+      fill.style.width = (+r.actions / tot * 100).toFixed(1) + '%';
+      bar.appendChild(fill);
+      row.appendChild(bar);
+      const dn = el('span', 'dn');
+      dn.appendChild(el('span', null, r.actions, { 'data-source': 'ratings', 'data-field': 'actions', 'data-where': w }));
+      dn.appendChild(document.createTextNode(' actions · ' + Math.round(+r.actions / tot * 100) + ' %'));
+      row.appendChild(dn);
+      row.appendChild(el('span', 'pill r' + r.rating, r.rating, { 'data-source': 'ratings', 'data-field': 'rating', 'data-where': w }));
+      if (withCases) row.onclick = () => { if (onRole) onRole(r.role); else { S.role = r.role; refresh(); } };
+      dist.appendChild(row);
+    });
+    out.push(dist);
+    out.push(el('p', 'note', 'Roles with fewer than 5 actions are not shown. Each bar is the share of his shown actions in that role.' + (withCases ? ' Click a role to see his cases in it.' : '')));
+
+    const cv = rowsOf('coverage').filter((c) => c.playerId === id);
+    out = P.cov;
+    if (cv.length) {
+      out.push(el('h2', null, 'Coverage', { style: 'margin-top:4px' }));
+      const grid = el('div', 'covgrid');
+      ['BD', 'SD'].forEach((role) => {
+        const rows = cv.filter((c) => c.role === role).sort((a, b) => +b.all_picks - +a.all_picks);
+        if (!rows.length) return;
+        const box = el('div', 'cov');
+        box.appendChild(el('h3', null, ROLE_NAME[role]));
+        const t = el('table');
+        const hd = el('tr');
+        ['Coverage', 'Picks', 'Shows', 'First fail.'].forEach((x, i) => hd.appendChild(el('th', i ? 'num' : null, x)));
+        const th = el('thead'); th.appendChild(hd); t.appendChild(th);
+        const tb = el('tbody');
+        rows.forEach((c) => {
+          const w = 'playerId=' + enc(id) + '&role=' + enc(role) + '&coverage=' + enc(c.coverage);
+          const tr = el('tr');
+          tr.appendChild(el('td', null, c.coverage));
+          tr.appendChild(el('td', 'num', String(c.all_picks), { 'data-source': 'coverage', 'data-field': 'all_picks', 'data-where': w }));
+          tr.appendChild(el('td', 'num', +c.show_actions ? String(c.show_actions) : '—', { 'data-source': 'coverage', 'data-field': 'show_actions', 'data-where': w }));
+          tr.appendChild(el('td', 'num', +c.show_actions ? String(c.show_first_failures) : '—', { 'data-source': 'coverage', 'data-field': 'show_first_failures', 'data-where': w }));
+          tb.appendChild(tr);
+        });
+        t.appendChild(tb);
+        box.appendChild(t);
+        grid.appendChild(box);
+      });
+      out.push(grid);
+      out.push(el('p', 'note', 'Picks counts every pick he defended in the role, any coverage. Shows and first failures only exist for over, under and show.'));
+    }
+
+    if (withCases) {
+      const bt = el('button', 'btn', 'Compare with other players', { type: 'button' });
+      bt.onclick = () => addToCompare(id);
+      out = P.btn;
+      out.push(bt);
+      out = P.cases;
+      const cs = dash.data('cases');
+      out.push(el('h2', null, 'Cases as ' + ROLE_NAME[CR], { style: 'margin-top:18px' }));
+      if (cs.status !== 'ok') {
+        out.push(el('p', 'note', cs.status === 'loading' ? 'Loading cases…' : 'Cases are not available.'));
+      } else {
+        const mineC = cs.data.filter((c) => c.playerId === id && c.role === CR);
+        const fails = mineC.filter((c) => c.first_failure === 'yes');
+        out.push(el('p', 'note', fails.length + (fails.length === 1 ? ' first failure' : ' first failures') + ' in ' + mineC.length + ' actions. ' + (mineC.length - fails.length) + ' actions had no first failure from this role.'));
+        const ul = el('ul', 'cases');
+        fails.forEach((c) => {
+          const li = el('li', 'fail');
+          li.appendChild(document.createTextNode(c.motive));
+          li.appendChild(el('span', 'meta', 'Game ' + c.game + ' · ' + c.pick + ' · result: ' + c.outcome));
+          ul.appendChild(li);
+        });
+        out.push(ul);
+      }
+    }
+    if (wantParts) return P;
+    return [].concat(P.head, P.tiles, P.roles, P.cov, P.btn, P.cases);
+  }
+
+  function playerOptions(sel, teamFilter) {
+    const ps = rowsOf('player_summary').slice().sort((a, b) => String(a.player).localeCompare(String(b.player)));
+    const teams = Array.from(new Set(ps.map((p) => p.team))).sort();
+    sel.replaceChildren(...teams.filter((t) => !teamFilter || t === teamFilter).map((t) => {
+      const og = document.createElement('optgroup');
+      og.label = t;
+      ps.filter((p) => p.team === t).forEach((p) => og.appendChild(new Option(p.player + '  ·  ' + p.total_actions + ' actions', p.playerId)));
+      return og;
+    }));
+  }
+
+  function navIds() {
+    const ids = Array.from(new Set(sortedRows().map((r) => r.playerId)));
+    if (ids.includes(S.sel)) return ids;
+    return rowsOf('player_summary').slice().sort((a, b) => String(a.player).localeCompare(String(b.player))).map((p) => p.playerId);
+  }
+  function stepCard(d) {
+    const ids = navIds();
+    if (!ids.length) return;
+    const i = ids.indexOf(S.sel);
+    S.sel = ids[(i + d + ids.length) % ids.length];
+    S.mrole = null;
+    dash.draw('profile'); dash.draw('rows');
+  }
+  document.addEventListener('keydown', (e) => {
+    if ($('modal').hidden) return;
+    if (e.target && /^(SELECT|INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); stepCard(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); stepCard(1); }
+  });
+
+  dash.draw('profile', (box) => {
+    const g = dash.data('ratings');
+    if (g.status !== 'ok') { box.replaceChildren(); return; }
+    if (!S.sel) { box.replaceChildren(el('p', 'empty', 'Select a player in the table to open his card.')); return; }
+    const id = S.sel;
+    const mine = rowsOf('ratings').filter((r) => r.playerId === id);
+    if (!mine.length) { box.replaceChildren(el('p', 'empty', 'No data for this player.')); return; }
+    const sm = dash.data('player_summary');
+    const s = sm.status === 'ok' ? sm.data.find((x) => x.playerId === id) : null;
+    const has = mine.some((r) => r.role === (S.mrole || S.role));
+    const cr = has ? (S.mrole || S.role) : defaultRole(id);
+    const tab = S.mtab || 'overview';
+    const parts = ficha(id, true, cr, (role) => { S.mrole = role; S.mtab = 'cases'; dash.draw('profile'); }, true);
+
+    const head = el('div', 'mhead');
+    const nav = el('div', 'mnav');
+    const prev = el('button', 'btn ghost', '‹', { type: 'button', 'aria-label': 'Previous player', title: 'Previous player (←)' });
+    const next = el('button', 'btn ghost', '›', { type: 'button', 'aria-label': 'Next player', title: 'Next player (→)' });
+    prev.onclick = () => stepCard(-1); next.onclick = () => stepCard(1);
+    nav.append(prev, next);
+    const who = el('div', 'mwho');
+    who.appendChild(el('h2', null, mine[0].player));
+    const sub = el('p', 'msub');
+    sub.appendChild(document.createTextNode(mine[0].team + (s ? ' · ' + s.total_actions + ' actions · avg' : '')));
+    if (s) sub.appendChild(el('span', 'pill r' + Math.round(+s.avg_rating), (+s.avg_rating).toFixed(1)));
+    who.appendChild(sub);
+    const acts = el('div', 'mact');
+    const full = el('button', 'btn ghost', 'Full profile', { type: 'button', title: 'Open this player in the Player profile tab' });
+    full.onclick = () => { S.player = id; S.prole = null; closeCard(); setTab('player'); };
+    const cmp = el('button', 'btn', 'Compare', { type: 'button', title: 'Add this player to the Compare tab' });
+    cmp.onclick = () => addToCompare(id);
+    acts.append(full, cmp);
+    const top = el('div', 'mtop');
+    top.append(nav, who, acts);
+    head.appendChild(top);
+
+    const cs = dash.data('cases');
+    let fails = [];
+    if (cs.status === 'ok') fails = cs.data.filter((c) => c.playerId === id && c.first_failure === 'yes');
+    const vrow = el('div', 'mvrow');
+    head.appendChild(vrow);
+    if (s) {
+      const v = el('p', 'mverdict');
+      v.appendChild(document.createTextNode('Best as '));
+      v.appendChild(el('b', null, s.best_role));
+      v.appendChild(document.createTextNode(' (rating ' + s.best_role_rating + ')' + (cs.status === 'ok' ? ' · ' + fails.length + (fails.length === 1 ? ' first failure' : ' first failures') + ' in total' : '')));
+      vrow.appendChild(v);
+    }
+    const jump = el('select', 'dash-select mjump', null, { 'aria-label': 'Jump to another player' });
+    playerOptions(jump, '');
+    jump.value = id;
+    jump.onchange = () => { S.sel = jump.value; S.mrole = null; dash.draw('profile'); dash.draw('rows'); };
+    vrow.appendChild(jump);
+
+    const tabs = el('div', 'mtabs', null, { role: 'tablist' });
+    [['overview', 'Overview'], ['coverage', 'Coverage'], ['cases', 'Cases' + (cs.status === 'ok' ? ' (' + fails.length + ')' : '')]].forEach(([k, lbl]) => {
+      const b = el('button', 'mtab', lbl, { type: 'button', role: 'tab', 'aria-selected': String(tab === k) });
+      b.onclick = () => { S.mtab = k; dash.draw('profile'); };
+      tabs.appendChild(b);
+    });
+    head.appendChild(tabs);
+
+    const body = el('div', 'mbody');
+    if (tab === 'overview') {
+      body.append(...parts.tiles, ...parts.roles);
+    } else if (tab === 'coverage') {
+      body.append(...(parts.cov.length ? parts.cov : [el('p', 'note', 'No coverage data for this player.')]));
+    } else {
+      const chips = el('div', 'chips');
+      chips.appendChild(el('span', 'k', 'Role'));
+      mine.slice().sort((a, b) => ORDER.indexOf(a.role) - ORDER.indexOf(b.role)).forEach((r) => {
+        const c = el('button', 'chip', r.role_name + ' · ' + r.actions, { type: 'button', 'aria-pressed': String(r.role === cr) });
+        c.onclick = () => { S.mrole = r.role; dash.draw('profile'); };
+        chips.appendChild(c);
+      });
+      body.appendChild(chips);
+      body.append(...parts.cases.slice(1));
+      if (cs.status === 'ok' && !body.querySelector('li')) body.appendChild(el('p', 'good', 'Clean sheet: no first failure from this role in the actions shown.'));
+    }
+    box.replaceChildren(head, body, el('p', 'mfoot', '← → switch player · Esc closes'));
+  });
+
+  function defaultRole(id) {
+    const mine = rowsOf('ratings').filter((r) => r.playerId === id).sort((a, b) => +b.actions - +a.actions);
+    return mine.length ? mine[0].role : S.role;
+  }
+
+  dash.draw('pfilters', (box) => {
+    const g = dash.data('player_summary');
+    if (g.status !== 'ok') { box.replaceChildren(); return; }
+    if (!S.player) {
+      const best = g.data.filter((p) => p.total_actions >= 10).sort((a, b) => b.avg_rating - a.avg_rating || b.total_actions - a.total_actions)[0] || g.data[0];
+      S.player = best ? best.playerId : null;
+    }
+    const lab = (txt, ctl) => { const l = el('label'); l.appendChild(el('span', null, txt)); l.appendChild(ctl); return l; };
+    const tsel = el('select', 'dash-select', null, { 'aria-label': 'Team' });
+    const teams = Array.from(new Set(g.data.map((p) => p.team))).sort();
+    tsel.replaceChildren(new Option('All teams', ''), ...teams.map((t) => new Option(t, t)));
+    tsel.value = S.pteam;
+    const psel = el('select', 'dash-select wide', null, { 'aria-label': 'Player' });
+    playerOptions(psel, S.pteam);
+    if (!Array.from(psel.options).some((o) => o.value === S.player)) { S.player = psel.options.length ? psel.options[0].value : null; S.prole = null; }
+    psel.value = S.player || '';
+    tsel.onchange = () => { S.pteam = tsel.value; S.prole = null; dash.draw('pfilters'); dash.draw('pview'); };
+    psel.onchange = () => { S.player = psel.value; S.prole = null; dash.draw('pview'); };
+    const prev = el('button', 'btn ghost', '‹', { type: 'button', 'aria-label': 'Previous player' });
+    const next = el('button', 'btn ghost', '›', { type: 'button', 'aria-label': 'Next player' });
+    const step = (d) => { const o = Array.from(psel.options); const i = o.findIndex((x) => x.value === psel.value); const n = o[(i + d + o.length) % o.length]; if (n) { psel.value = n.value; psel.onchange(); } };
+    prev.onclick = () => step(-1);
+    next.onclick = () => step(1);
+    const nav = el('div', 'nav');
+    nav.append(prev, next);
+    box.replaceChildren(lab('Team', tsel), lab('Player', psel), nav);
+  });
+
+  dash.draw('pview', (box) => {
+    const g = dash.data('ratings');
+    if (g.status !== 'ok') { box.replaceChildren(); return; }
+    if (!S.player) { box.replaceChildren(el('p', 'empty', 'Choose a player to see his performance.')); return; }
+    if (!S.prole || !rowsOf('ratings').some((r) => r.playerId === S.player && r.role === S.prole)) S.prole = defaultRole(S.player);
+    const panel = el('div', 'panel profile');
+    const nodes = ficha(S.player, true, S.prole, (role) => { S.prole = role; dash.draw('pview'); });
+    const bi = nodes.findIndex((n) => n.tagName === 'BUTTON');
+    if (bi < 0) { nodes.forEach((n) => panel.appendChild(n)); box.replaceChildren(panel); return; }
+    const grid = el('div', 'pgrid');
+    const left = el('div', 'pcol'), right = el('div', 'pcol');
+    nodes.slice(2, bi + 1).forEach((n) => left.appendChild(n));
+    nodes.slice(bi + 1).forEach((n) => right.appendChild(n));
+    grid.append(left, right);
+    panel.append(nodes[0], nodes[1], grid);
+    box.replaceChildren(panel);
+  });
+
+  dash.draw('cmpslot', (sel) => {
+    const slot = +sel.getAttribute('data-slot');
+    const ps = rowsOf('player_summary').slice().sort((a, b) => String(a.player).localeCompare(String(b.player)));
+    sel.replaceChildren(new Option('Choose a player', ''), ...ps.map((p) => new Option(p.player, p.playerId)));
+    sel.value = S.cmp[slot] || '';
+    sel.onchange = () => { S.cmp[slot] = sel.value || null; dash.draw('cmpcards'); };
+  });
+
+  dash.draw('cmpcards', (box) => {
+    const g = dash.data('ratings');
+    if (g.status !== 'ok') { box.replaceChildren(); return; }
+    const ids = S.cmp.filter(Boolean);
+    if (!ids.length) { box.replaceChildren(el('p', 'empty', 'Choose up to three players, or add them from a player card with "Compare with other players".')); return; }
+    const out = [];
+    const grid = el('div', 'cmpgrid');
+    ids.forEach((id) => {
+      const p = el('div', 'panel');
+      ficha(id, false).forEach((n) => p.appendChild(n));
+      const rm = el('button', 'btn ghost', 'Remove', { type: 'button' });
+      rm.onclick = () => { S.cmp[S.cmp.indexOf(id)] = null; dash.draw('cmpslot'); dash.draw('cmpcards'); };
+      p.appendChild(rm);
+      grid.appendChild(p);
+    });
+    out.push(grid);
+
+    const all = rowsOf('ratings');
+    const pl = ids.map((id) => all.find((r) => r.playerId === id)).filter(Boolean);
+    const panel = el('div', 'panel');
+    panel.appendChild(el('h2', null, 'Rating by role'));
+    panel.appendChild(el('p', 'note', 'Rating from 1 to 5 and actions in each role. A dash means fewer than 5 actions.'));
+    const wrap = el('div', 'scroll');
+    const tbl = el('table', 'matrix');
+    const hr = el('tr');
+    hr.appendChild(el('th', null, 'Role'));
+    pl.forEach((p) => hr.appendChild(el('th', null, p.player)));
+    const th = el('thead'); th.appendChild(hr); tbl.appendChild(th);
+    const tb = el('tbody');
+    ORDER.forEach((role) => {
+      const tr = el('tr');
+      tr.appendChild(el('td', null, ROLE_NAME[role]));
+      ids.forEach((id) => {
+        const r = all.find((x) => x.playerId === id && x.role === role);
+        const td = el('td');
+        if (r) {
+          const w = 'playerId=' + enc(id) + '&role=' + enc(role);
+          td.appendChild(el('span', 'pill r' + r.rating, r.rating, { 'data-source': 'ratings', 'data-field': 'rating', 'data-where': w }));
+          td.appendChild(document.createTextNode(' '));
+          const a = el('span', 'tag');
+          a.appendChild(el('span', null, r.actions, { 'data-source': 'ratings', 'data-field': 'actions', 'data-where': w }));
+          a.appendChild(document.createTextNode(' act.'));
+          td.appendChild(a);
+        } else td.textContent = '—';
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+    tbl.appendChild(tb);
+    wrap.appendChild(tbl);
+    panel.appendChild(wrap);
+    out.push(panel);
+    box.replaceChildren(...out);
+  });
+})();
+</script>

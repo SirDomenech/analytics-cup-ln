@@ -1,0 +1,882 @@
+game,pick,cobertura,scrDefType,tiro,tramo,estado
+191313,pick-191313-1-0,show,show,shot-191313-1-0,cerca (<10 pies),canasta
+191313,pick-191313-1-1,resto,soft,shot-191313-1-1,cerca (<10 pies),rebote defensivo
+191313,pick-191313-1-3,resto,soft,shot-191313-1-3,cerca (<10 pies),canasta
+191313,pick-191313-1-5,resto,soft,shot-191313-1-4,triple,rebote ofensivo
+191313,pick-191313-1-6,resto,switch,shot-191313-1-5,cerca (<10 pies),rebote defensivo
+191313,pick-191313-1-7,resto,soft,shot-191313-1-6,media (10-22 pies),canasta
+191313,pick-191313-1-8,show,show,shot-191313-1-7,triple,canasta
+191313,pick-191313-1-9,resto,switch,shot-191313-1-8,triple,canasta
+191313,pick-191313-1-11,resto,switch,shot-191313-1-9,media (10-22 pies),rebote ofensivo
+191313,pick-191313-1-13,resto,switch,shot-191313-1-14,cerca (<10 pies),canasta
+191313,pick-191313-1-14,resto,switch,shot-191313-1-15,triple,rebote defensivo
+191313,pick-191313-1-15,resto,soft,shot-191313-1-17,triple,canasta
+191313,pick-191313-1-19,resto,soft,shot-191313-1-18,cerca (<10 pies),rebote defensivo
+191313,pick-191313-1-20,resto,switch,shot-191313-1-20,triple,rebote defensivo
+191313,pick-191313-1-21,show,show,shot-191313-1-21,cerca (<10 pies),canasta
+191313,pick-191313-1-23,resto,soft,shot-191313-1-23,triple,canasta
+191313,pick-191313-1-24,resto,switch,shot-191313-1-24,cerca (<10 pies),canasta
+191313,pick-191313-1-25,resto,soft,shot-191313-1-25,cerca (<10 pies),canasta
+191313,pick-191313-1-27,show,show,shot-191313-1-28,triple,canasta
+191313,pick-191313-1-29,resto,soft,shot-191313-1-29,cerca (<10 pies),sin rebote registrado
+191313,pick-191313-1-31,resto,soft,shot-191313-1-31,cerca (<10 pies),falta
+191313,pick-191313-1-32,resto,switch,shot-191313-1-34,triple,rebote defensivo
+191313,pick-191313-1-33,resto,soft,shot-191313-1-35,media (10-22 pies),rebote defensivo
+191313,pick-191313-2-35,resto,soft,shot-191313-2-36,triple,rebote defensivo
+191313,pick-191313-2-36,show,show,shot-191313-2-37,cerca (<10 pies),canasta
+191313,pick-191313-2-39,resto,soft,shot-191313-2-38,media (10-22 pies),canasta
+191313,pick-191313-2-40,resto,soft,shot-191313-2-39,media (10-22 pies),canasta
+191313,pick-191313-2-41,resto,soft,shot-191313-2-40,triple,canasta
+191313,pick-191313-2-42,resto,soft,shot-191313-2-41,cerca (<10 pies),canasta
+191313,pick-191313-2-43,resto,switch,shot-191313-2-42,cerca (<10 pies),canasta
+191313,pick-191313-2-48,resto,soft,shot-191313-2-43,triple,canasta
+191313,pick-191313-2-49,resto,soft,shot-191313-2-46,media (10-22 pies),canasta
+191313,pick-191313-2-51,resto,soft,shot-191313-2-47,cerca (<10 pies),rebote ofensivo
+191313,pick-191313-2-52,show,show,shot-191313-2-49,media (10-22 pies),rebote ofensivo
+191313,pick-191313-2-55,resto,soft,shot-191313-2-51,media (10-22 pies),rebote ofensivo
+191313,pick-191313-2-56,show,show,shot-191313-2-52,cerca (<10 pies),falta
+191313,pick-191313-2-57,resto,soft,shot-191313-2-57,media (10-22 pies),rebote defensivo
+191313,pick-191313-2-63,resto,soft,shot-191313-2-61,triple,rebote defensivo
+191313,pick-191313-2-64,resto,soft,shot-191313-2-62,triple,canasta
+191313,pick-191313-2-65,resto,soft,shot-191313-2-63,cerca (<10 pies),canasta
+191313,pick-191313-2-66,resto,soft,shot-191313-2-64,cerca (<10 pies),rebote ofensivo
+191313,pick-191313-2-67,resto,soft,shot-191313-2-65,cerca (<10 pies),canasta
+191313,pick-191313-2-69,show,show,shot-191313-2-67,triple,rebote defensivo
+191313,pick-191313-2-70,resto,blitz,shot-191313-2-68,cerca (<10 pies),rebote ofensivo
+191313,pick-191313-3-71,resto,switch,shot-191313-3-71,triple,rebote ofensivo
+191313,pick-191313-3-72,show,show,shot-191313-3-73,media (10-22 pies),rebote defensivo
+191313,pick-191313-3-73,show,show,shot-191313-3-74,triple,canasta
+191313,pick-191313-3-75,resto,switch,shot-191313-3-75,triple,canasta
+191313,pick-191313-3-76,resto,switch,shot-191313-3-76,cerca (<10 pies),rebote defensivo
+191313,pick-191313-3-77,resto,soft,shot-191313-3-77,triple,rebote ofensivo
+191313,pick-191313-3-78,show,show,shot-191313-3-80,cerca (<10 pies),canasta
+191313,pick-191313-3-79,resto,switch,shot-191313-3-81,triple,rebote defensivo
+191313,pick-191313-3-82,resto,switch,shot-191313-3-84,cerca (<10 pies),rebote defensivo
+191313,pick-191313-3-83,show,show,shot-191313-3-89,cerca (<10 pies),canasta
+191313,pick-191313-3-86,resto,switch,shot-191313-3-90,triple,canasta
+191313,pick-191313-3-88,show,show,shot-191313-3-91,triple,rebote defensivo
+191313,pick-191313-3-90,resto,soft,shot-191313-3-93,triple,rebote ofensivo
+191313,pick-191313-3-91,resto,switch,shot-191313-3-95,triple,rebote ofensivo
+191313,pick-191313-3-92,resto,soft,shot-191313-3-96,cerca (<10 pies),canasta
+191313,pick-191313-3-93,show,show,shot-191313-3-97,cerca (<10 pies),canasta
+191313,pick-191313-3-94,resto,soft,shot-191313-3-98,cerca (<10 pies),canasta
+191313,pick-191313-3-96,show,show,shot-191313-3-101,triple,canasta
+191313,pick-191313-3-97,resto,none,shot-191313-3-103,triple,canasta
+191313,pick-191313-3-98,resto,switch,shot-191313-3-104,triple,rebote defensivo
+191313,pick-191313-3-100,resto,soft,shot-191313-3-105,cerca (<10 pies),falta
+191313,pick-191313-3-102,show,show,shot-191313-3-107,triple,canasta
+191313,pick-191313-3-103,show,show,shot-191313-3-108,media (10-22 pies),canasta
+191313,pick-191313-4-106,resto,switch,shot-191313-4-110,triple,rebote ofensivo
+191313,pick-191313-4-107,show,show,shot-191313-4-112,triple,canasta
+191313,pick-191313-4-108,resto,soft,shot-191313-4-113,cerca (<10 pies),falta
+191313,pick-191313-4-109,show,show,shot-191313-4-114,cerca (<10 pies),falta
+191313,pick-191313-4-110,resto,soft,shot-191313-4-115,triple,rebote defensivo
+191313,pick-191313-4-112,show,show,shot-191313-4-116,media (10-22 pies),canasta
+191313,pick-191313-4-114,show,show,shot-191313-4-118,cerca (<10 pies),canasta
+191313,pick-191313-4-115,resto,soft,shot-191313-4-119,triple,rebote defensivo
+191313,pick-191313-4-116,show,show,shot-191313-4-120,triple,rebote defensivo
+191313,pick-191313-4-119,show,show,shot-191313-4-121,triple,rebote ofensivo
+191313,pick-191313-4-120,resto,switch,shot-191313-4-123,triple,canasta
+191313,pick-191313-4-121,show,show,shot-191313-4-124,triple,canasta
+191313,pick-191313-4-123,resto,switch,shot-191313-4-125,triple,rebote ofensivo
+191313,pick-191313-4-125,resto,soft,shot-191313-4-126,cerca (<10 pies),canasta
+191313,pick-191313-4-127,resto,switch,shot-191313-4-127,triple,canasta
+191313,pick-191313-4-129,resto,soft,shot-191313-4-128,media (10-22 pies),rebote defensivo
+191313,pick-191313-4-130,show,show,shot-191313-4-129,triple,canasta
+191313,pick-191313-4-133,show,show,shot-191313-4-130,cerca (<10 pies),canasta
+191313,pick-191313-4-136,show,show,shot-191313-4-131,triple,sin rebote registrado
+191313,pick-191313-4-138,resto,switch,shot-191313-4-132,media (10-22 pies),canasta
+191313,pick-191313-4-140,show,show,shot-191313-4-133,cerca (<10 pies),canasta
+191313,pick-191313-4-142,show,show,shot-191313-4-134,triple,rebote defensivo
+191313,pick-191313-4-147,resto,soft,shot-191313-4-135,triple,sin rebote registrado
+114086,pick-114086-1-0,show,show,shot-114086-1-0,cerca (<10 pies),rebote ofensivo
+114086,pick-114086-1-3,show,show,shot-114086-1-2,media (10-22 pies),rebote defensivo
+114086,pick-114086-1-5,show,show,shot-114086-1-3,cerca (<10 pies),rebote defensivo
+114086,pick-114086-1-6,show,show,shot-114086-1-4,cerca (<10 pies),rebote defensivo
+114086,pick-114086-1-8,show,show,shot-114086-1-5,cerca (<10 pies),falta
+114086,pick-114086-1-9,resto,switch,shot-114086-1-9,triple,rebote defensivo
+114086,pick-114086-1-12,resto,soft,shot-114086-1-12,media (10-22 pies),falta
+114086,pick-114086-1-13,show,show,shot-114086-1-13,triple,rebote ofensivo
+114086,pick-114086-1-14,resto,soft,shot-114086-1-14,cerca (<10 pies),canasta
+114086,pick-114086-1-16,show,show,shot-114086-1-16,cerca (<10 pies),falta
+114086,pick-114086-1-17,resto,soft,shot-114086-1-17,triple,canasta
+114086,pick-114086-1-18,resto,soft,shot-114086-1-18,cerca (<10 pies),rebote defensivo
+114086,pick-114086-1-19,show,show,shot-114086-1-20,cerca (<10 pies),canasta
+114086,pick-114086-1-22,show,show,shot-114086-1-22,cerca (<10 pies),rebote defensivo
+114086,pick-114086-1-29,show,show,shot-114086-1-25,media (10-22 pies),canasta
+114086,pick-114086-1-30,resto,ice,shot-114086-1-26,triple,rebote defensivo
+114086,pick-114086-1-31,resto,soft,shot-114086-1-27,triple,canasta
+114086,pick-114086-1-36,show,show,shot-114086-1-29,triple,canasta
+114086,pick-114086-1-37,resto,switch,shot-114086-1-30,cerca (<10 pies),canasta
+114086,pick-114086-1-40,resto,soft,shot-114086-1-31,cerca (<10 pies),canasta
+114086,pick-114086-1-42,resto,switch,shot-114086-1-32,triple,canasta
+114086,pick-114086-2-43,resto,soft,shot-114086-2-34,cerca (<10 pies),canasta
+114086,pick-114086-2-44,show,show,shot-114086-2-36,triple,rebote ofensivo
+114086,pick-114086-2-45,show,show,shot-114086-2-37,cerca (<10 pies),canasta
+114086,pick-114086-2-46,show,show,shot-114086-2-38,triple,canasta
+114086,pick-114086-2-47,resto,soft,shot-114086-2-39,triple,rebote defensivo
+114086,pick-114086-2-50,resto,switch,shot-114086-2-40,media (10-22 pies),rebote defensivo
+114086,pick-114086-2-51,show,show,shot-114086-2-42,triple,rebote defensivo
+114086,pick-114086-2-52,resto,switch,shot-114086-2-43,triple,rebote defensivo
+114086,pick-114086-2-53,resto,soft,shot-114086-2-46,cerca (<10 pies),canasta
+114086,pick-114086-2-57,show,show,shot-114086-2-48,media (10-22 pies),rebote defensivo
+114086,pick-114086-2-59,show,show,shot-114086-2-49,triple,rebote defensivo
+114086,pick-114086-2-61,show,show,shot-114086-2-54,cerca (<10 pies),falta
+114086,pick-114086-2-62,show,show,shot-114086-2-55,cerca (<10 pies),rebote defensivo
+114086,pick-114086-2-64,show,show,shot-114086-2-56,triple,rebote defensivo
+114086,pick-114086-2-67,resto,soft,shot-114086-2-57,cerca (<10 pies),rebote defensivo
+114086,pick-114086-2-71,resto,switch,shot-114086-2-58,cerca (<10 pies),canasta
+114086,pick-114086-2-74,resto,soft,shot-114086-2-59,media (10-22 pies),rebote ofensivo
+114086,pick-114086-2-75,show,show,shot-114086-2-60,media (10-22 pies),rebote defensivo
+114086,pick-114086-2-77,show,show,shot-114086-2-64,cerca (<10 pies),canasta
+114086,pick-114086-3-78,show,show,shot-114086-3-65,cerca (<10 pies),canasta
+114086,pick-114086-3-80,show,show,shot-114086-3-66,media (10-22 pies),canasta
+114086,pick-114086-3-82,resto,soft,shot-114086-3-68,cerca (<10 pies),falta
+114086,pick-114086-3-83,show,show,shot-114086-3-69,triple,canasta
+114086,pick-114086-3-84,show,show,shot-114086-3-70,cerca (<10 pies),canasta
+114086,pick-114086-3-85,show,show,shot-114086-3-71,media (10-22 pies),falta
+114086,pick-114086-3-86,resto,soft,shot-114086-3-72,triple,canasta
+114086,pick-114086-3-87,show,show,shot-114086-3-75,triple,canasta
+114086,pick-114086-3-89,show,show,shot-114086-3-77,triple,rebote ofensivo
+114086,pick-114086-3-90,show,show,shot-114086-3-81,cerca (<10 pies),canasta
+114086,pick-114086-3-93,show,show,shot-114086-3-82,cerca (<10 pies),rebote ofensivo
+114086,pick-114086-3-94,show,show,shot-114086-3-84,triple,canasta
+114086,pick-114086-3-96,resto,soft,shot-114086-3-85,cerca (<10 pies),rebote defensivo
+114086,pick-114086-3-97,resto,soft,shot-114086-3-86,cerca (<10 pies),canasta
+114086,pick-114086-3-99,resto,switch,shot-114086-3-90,cerca (<10 pies),rebote ofensivo
+114086,pick-114086-3-100,show,show,shot-114086-3-92,triple,canasta
+114086,pick-114086-3-103,resto,soft,shot-114086-3-94,triple,canasta
+114086,pick-114086-3-105,show,show,shot-114086-3-95,cerca (<10 pies),canasta
+114086,pick-114086-3-106,resto,switch,shot-114086-3-96,cerca (<10 pies),rebote defensivo
+114086,pick-114086-3-107,resto,switch,shot-114086-3-98,cerca (<10 pies),rebote defensivo
+114086,pick-114086-3-108,show,show,shot-114086-3-100,sin dato de posición,canasta
+114086,pick-114086-4-109,resto,switch,shot-114086-4-101,triple,canasta
+114086,pick-114086-4-110,resto,soft,shot-114086-4-102,cerca (<10 pies),canasta
+114086,pick-114086-4-113,resto,soft,shot-114086-4-105,cerca (<10 pies),rebote ofensivo
+114086,pick-114086-4-116,resto,switch,shot-114086-4-107,triple,rebote ofensivo
+114086,pick-114086-4-117,resto,soft,shot-114086-4-109,triple,canasta
+114086,pick-114086-4-119,resto,soft,shot-114086-4-111,triple,rebote defensivo
+114086,pick-114086-4-120,resto,soft,shot-114086-4-114,cerca (<10 pies),canasta
+114086,pick-114086-4-122,resto,switch,shot-114086-4-116,media (10-22 pies),rebote ofensivo
+114086,pick-114086-4-124,show,show,shot-114086-4-117,triple,canasta
+114086,pick-114086-4-125,resto,soft,shot-114086-4-119,cerca (<10 pies),rebote ofensivo
+114086,pick-114086-4-126,resto,soft,shot-114086-4-121,triple,canasta
+114086,pick-114086-4-127,resto,switch,shot-114086-4-122,triple,rebote defensivo
+114086,pick-114086-4-128,resto,soft,shot-114086-4-123,cerca (<10 pies),falta
+114086,pick-114086-4-130,resto,ice,shot-114086-4-124,media (10-22 pies),canasta
+114086,pick-114086-4-131,show,show,shot-114086-4-125,media (10-22 pies),rebote defensivo
+114086,pick-114086-4-133,resto,ice,shot-114086-4-126,media (10-22 pies),canasta
+114086,pick-114086-4-134,resto,soft,shot-114086-4-127,cerca (<10 pies),canasta
+114086,pick-114086-4-137,resto,switch,shot-114086-4-128,media (10-22 pies),rebote defensivo
+114086,pick-114086-4-139,resto,soft,shot-114086-4-130,triple,rebote defensivo
+114086,pick-114086-4-141,show,show,shot-114086-4-131,cerca (<10 pies),rebote defensivo
+114086,pick-114086-4-142,resto,ice,shot-114086-4-132,triple,canasta
+114086,pick-114086-4-143,show,show,shot-114086-4-136,cerca (<10 pies),canasta
+114099,pick-114099-1-2,resto,switch,shot-114099-1-0,cerca (<10 pies),canasta
+114099,pick-114099-1-8,resto,switch,shot-114099-1-3,triple,rebote defensivo
+114099,pick-114099-1-10,show,show,shot-114099-1-9,cerca (<10 pies),canasta
+114099,pick-114099-1-11,show,show,shot-114099-1-10,cerca (<10 pies),rebote defensivo
+114099,pick-114099-1-13,show,show,shot-114099-1-12,media (10-22 pies),canasta
+114099,pick-114099-1-14,show,show,shot-114099-1-13,cerca (<10 pies),canasta
+114099,pick-114099-1-15,show,show,shot-114099-1-15,triple,rebote defensivo
+114099,pick-114099-1-19,resto,switch,shot-114099-1-16,cerca (<10 pies),canasta
+114099,pick-114099-1-22,resto,soft,shot-114099-1-18,media (10-22 pies),rebote ofensivo
+114099,pick-114099-1-24,show,show,shot-114099-1-20,triple,rebote ofensivo
+114099,pick-114099-1-25,show,show,shot-114099-1-23,cerca (<10 pies),rebote defensivo
+114099,pick-114099-1-27,show,show,shot-114099-1-24,triple,canasta
+114099,pick-114099-1-28,show,show,shot-114099-1-25,cerca (<10 pies),canasta
+114099,pick-114099-1-29,resto,soft,shot-114099-1-26,media (10-22 pies),rebote defensivo
+114099,pick-114099-1-31,show,show,shot-114099-1-31,media (10-22 pies),canasta
+114099,pick-114099-1-33,show,show,shot-114099-1-33,cerca (<10 pies),canasta
+114099,pick-114099-1-35,show,show,shot-114099-1-34,cerca (<10 pies),falta
+114099,pick-114099-2-38,show,show,shot-114099-2-40,triple,sin rebote registrado
+114099,pick-114099-2-39,show,show,shot-114099-2-41,triple,rebote defensivo
+114099,pick-114099-2-42,resto,soft,shot-114099-2-42,cerca (<10 pies),canasta
+114099,pick-114099-2-43,show,show,shot-114099-2-43,media (10-22 pies),rebote ofensivo
+114099,pick-114099-2-45,resto,switch,shot-114099-2-45,media (10-22 pies),rebote defensivo
+114099,pick-114099-2-46,show,show,shot-114099-2-46,cerca (<10 pies),canasta
+114099,pick-114099-2-47,resto,soft,shot-114099-2-47,cerca (<10 pies),rebote defensivo
+114099,pick-114099-2-48,show,show,shot-114099-2-49,cerca (<10 pies),rebote ofensivo
+114099,pick-114099-2-49,resto,soft,shot-114099-2-52,cerca (<10 pies),canasta
+114099,pick-114099-2-50,show,show,shot-114099-2-53,triple,rebote defensivo
+114099,pick-114099-2-52,show,show,shot-114099-2-54,media (10-22 pies),rebote defensivo
+114099,pick-114099-2-53,show,show,shot-114099-2-55,triple,rebote defensivo
+114099,pick-114099-2-54,show,show,shot-114099-2-57,cerca (<10 pies),rebote defensivo
+114099,pick-114099-2-57,resto,switch,shot-114099-2-58,cerca (<10 pies),canasta
+114099,pick-114099-2-60,show,show,shot-114099-2-59,media (10-22 pies),rebote defensivo
+114099,pick-114099-2-62,show,show,shot-114099-2-62,cerca (<10 pies),sin rebote registrado
+114099,pick-114099-2-63,show,show,shot-114099-2-63,triple,rebote ofensivo
+114099,pick-114099-2-64,resto,soft,shot-114099-2-65,triple,rebote defensivo
+114099,pick-114099-2-65,resto,soft,shot-114099-2-66,triple,rebote defensivo
+114099,pick-114099-2-68,resto,soft,shot-114099-2-69,triple,rebote defensivo
+114099,pick-114099-2-70,resto,switch,shot-114099-2-71,triple,rebote defensivo
+114099,pick-114099-2-71,show,show,shot-114099-2-73,triple,canasta
+114099,pick-114099-3-73,resto,soft,shot-114099-3-75,triple,rebote defensivo
+114099,pick-114099-3-75,show,show,shot-114099-3-76,triple,canasta
+114099,pick-114099-3-76,show,show,shot-114099-3-77,triple,canasta
+114099,pick-114099-3-77,resto,soft,shot-114099-3-78,cerca (<10 pies),rebote defensivo
+114099,pick-114099-3-78,show,show,shot-114099-3-79,cerca (<10 pies),rebote defensivo
+114099,pick-114099-3-79,show,show,shot-114099-3-80,triple,rebote defensivo
+114099,pick-114099-3-80,resto,switch,shot-114099-3-81,cerca (<10 pies),rebote defensivo
+114099,pick-114099-3-84,resto,soft,shot-114099-3-83,media (10-22 pies),canasta
+114099,pick-114099-3-85,show,show,shot-114099-3-84,triple,rebote defensivo
+114099,pick-114099-3-86,resto,switch,shot-114099-3-85,triple,sin rebote registrado
+114099,pick-114099-3-87,resto,soft,shot-114099-3-90,cerca (<10 pies),canasta
+114099,pick-114099-3-88,show,show,shot-114099-3-92,triple,rebote defensivo
+114099,pick-114099-3-89,resto,soft,shot-114099-3-93,media (10-22 pies),rebote defensivo
+114099,pick-114099-3-90,show,show,shot-114099-3-96,cerca (<10 pies),canasta
+114099,pick-114099-3-93,resto,soft,shot-114099-3-97,cerca (<10 pies),falta
+114099,pick-114099-3-94,show,show,shot-114099-3-98,triple,rebote defensivo
+114099,pick-114099-3-95,resto,soft,shot-114099-3-99,cerca (<10 pies),rebote defensivo
+114099,pick-114099-3-96,show,show,shot-114099-3-101,triple,rebote ofensivo
+114099,pick-114099-3-100,resto,switch,shot-114099-3-102,triple,rebote defensivo
+114099,pick-114099-3-101,show,show,shot-114099-3-104,triple,canasta
+114099,pick-114099-3-102,resto,soft,shot-114099-3-105,triple,sin rebote registrado
+114099,pick-114099-3-103,resto,soft,shot-114099-3-106,media (10-22 pies),canasta
+114099,pick-114099-3-106,show,show,shot-114099-3-111,triple,rebote ofensivo
+114099,pick-114099-3-107,resto,switch,shot-114099-3-114,triple,rebote ofensivo
+114099,pick-114099-4-108,resto,soft,shot-114099-4-116,cerca (<10 pies),canasta
+114099,pick-114099-4-112,resto,switch,shot-114099-4-117,triple,rebote defensivo
+114099,pick-114099-4-113,resto,switch,shot-114099-4-120,cerca (<10 pies),falta
+114099,pick-114099-4-114,show,show,shot-114099-4-122,triple,rebote defensivo
+114099,pick-114099-4-115,resto,soft,shot-114099-4-123,cerca (<10 pies),rebote defensivo
+114099,pick-114099-4-116,show,show,shot-114099-4-124,triple,canasta
+114099,pick-114099-4-118,show,show,shot-114099-4-126,triple,canasta
+114099,pick-114099-4-119,show,show,shot-114099-4-127,triple,canasta
+114099,pick-114099-4-120,show,show,shot-114099-4-128,triple,canasta
+114099,pick-114099-4-121,resto,switch,shot-114099-4-129,triple,rebote defensivo
+114099,pick-114099-4-122,show,show,shot-114099-4-130,triple,sin rebote registrado
+114099,pick-114099-4-123,show,show,shot-114099-4-132,cerca (<10 pies),rebote ofensivo
+114099,pick-114099-4-124,show,show,shot-114099-4-134,cerca (<10 pies),canasta
+114099,pick-114099-4-126,resto,switch,shot-114099-4-135,media (10-22 pies),rebote defensivo
+114099,pick-114099-4-127,show,show,shot-114099-4-136,triple,sin rebote registrado
+114099,pick-114099-4-128,show,show,shot-114099-4-137,triple,sin rebote registrado
+114099,pick-114099-4-131,resto,switch,shot-114099-4-140,triple,sin rebote registrado
+114099,pick-114099-4-132,show,show,shot-114099-4-141,triple,canasta
+114099,pick-114099-4-133,resto,soft,shot-114099-4-142,cerca (<10 pies),canasta
+114099,pick-114099-4-134,resto,soft,shot-114099-4-143,media (10-22 pies),rebote ofensivo
+114099,pick-114099-4-135,resto,soft,shot-114099-4-145,cerca (<10 pies),canasta
+114099,pick-114099-4-136,show,show,shot-114099-4-146,cerca (<10 pies),rebote defensivo
+114099,pick-114099-4-138,show,show,shot-114099-4-147,cerca (<10 pies),rebote defensivo
+114169,pick-114169-1-0,resto,soft,shot-114169-1-0,cerca (<10 pies),canasta
+114169,pick-114169-1-2,show,show,shot-114169-1-1,cerca (<10 pies),rebote defensivo
+114169,pick-114169-1-4,resto,soft,shot-114169-1-4,cerca (<10 pies),canasta
+114169,pick-114169-1-6,resto,soft,shot-114169-1-5,triple,canasta
+114169,pick-114169-1-7,resto,soft,shot-114169-1-7,media (10-22 pies),rebote ofensivo
+114169,pick-114169-1-8,resto,soft,shot-114169-1-8,cerca (<10 pies),canasta
+114169,pick-114169-1-9,resto,soft,shot-114169-1-9,triple,canasta
+114169,pick-114169-1-10,resto,soft,shot-114169-1-11,triple,canasta
+114169,pick-114169-1-11,resto,soft,shot-114169-1-13,media (10-22 pies),canasta
+114169,pick-114169-1-12,resto,soft,shot-114169-1-14,cerca (<10 pies),canasta
+114169,pick-114169-1-13,resto,soft,shot-114169-1-17,triple,rebote ofensivo
+114169,pick-114169-1-14,resto,soft,shot-114169-1-18,triple,sin rebote registrado
+114169,pick-114169-1-16,resto,switch,shot-114169-1-21,media (10-22 pies),canasta
+114169,pick-114169-1-19,show,show,shot-114169-1-22,triple,rebote defensivo
+114169,pick-114169-1-20,show,show,shot-114169-1-23,triple,sin rebote registrado
+114169,pick-114169-1-21,resto,soft,shot-114169-1-24,cerca (<10 pies),falta
+114169,pick-114169-1-23,resto,switch,shot-114169-1-25,triple,canasta
+114169,pick-114169-1-24,show,show,shot-114169-1-26,cerca (<10 pies),rebote defensivo
+114169,pick-114169-1-26,resto,switch,shot-114169-1-27,triple,rebote defensivo
+114169,pick-114169-1-27,resto,soft,shot-114169-1-28,triple,rebote defensivo
+114169,pick-114169-1-30,resto,soft,shot-114169-1-29,cerca (<10 pies),rebote defensivo
+114169,pick-114169-1-33,resto,switch,shot-114169-1-31,sin dato de posición,rebote ofensivo
+114169,pick-114169-1-34,show,show,shot-114169-1-33,media (10-22 pies),sin rebote registrado
+114169,pick-114169-1-35,resto,soft,shot-114169-1-34,media (10-22 pies),canasta
+114169,pick-114169-1-37,resto,soft,shot-114169-1-35,triple,rebote defensivo
+114169,pick-114169-2-38,resto,soft,shot-114169-2-39,media (10-22 pies),rebote defensivo
+114169,pick-114169-2-41,resto,soft,shot-114169-2-41,cerca (<10 pies),rebote defensivo
+114169,pick-114169-2-43,resto,ice,shot-114169-2-42,media (10-22 pies),rebote defensivo
+114169,pick-114169-2-45,resto,switch,shot-114169-2-45,triple,rebote ofensivo
+114169,pick-114169-2-47,show,show,shot-114169-2-46,triple,rebote defensivo
+114169,pick-114169-2-48,resto,soft,shot-114169-2-47,cerca (<10 pies),canasta
+114169,pick-114169-2-50,resto,soft,shot-114169-2-48,media (10-22 pies),canasta
+114169,pick-114169-2-56,resto,soft,shot-114169-2-49,cerca (<10 pies),rebote defensivo
+114169,pick-114169-2-58,show,show,shot-114169-2-50,triple,rebote defensivo
+114169,pick-114169-2-64,resto,switch,shot-114169-2-52,media (10-22 pies),sin rebote registrado
+114169,pick-114169-2-67,resto,soft,shot-114169-2-57,cerca (<10 pies),canasta
+114169,pick-114169-2-69,resto,soft,shot-114169-2-58,cerca (<10 pies),rebote defensivo
+114169,pick-114169-2-72,resto,soft,shot-114169-2-60,cerca (<10 pies),canasta
+114169,pick-114169-2-74,show,show,shot-114169-2-61,cerca (<10 pies),canasta
+114169,pick-114169-2-76,resto,soft,shot-114169-2-63,media (10-22 pies),rebote ofensivo
+114169,pick-114169-2-77,resto,soft,shot-114169-2-64,cerca (<10 pies),rebote defensivo
+114169,pick-114169-2-81,resto,switch,shot-114169-2-66,media (10-22 pies),canasta
+114169,pick-114169-2-82,show,show,shot-114169-2-67,triple,rebote defensivo
+114169,pick-114169-2-83,resto,soft,shot-114169-2-69,media (10-22 pies),rebote defensivo
+114169,pick-114169-2-84,resto,soft,shot-114169-2-70,cerca (<10 pies),falta
+114169,pick-114169-2-86,resto,soft,shot-114169-2-71,media (10-22 pies),canasta
+114169,pick-114169-2-89,show,show,shot-114169-2-73,cerca (<10 pies),canasta
+114169,pick-114169-2-90,resto,soft,shot-114169-2-74,media (10-22 pies),rebote defensivo
+114169,pick-114169-3-93,resto,soft,shot-114169-3-76,cerca (<10 pies),sin rebote registrado
+114169,pick-114169-3-94,resto,soft,shot-114169-3-79,media (10-22 pies),rebote defensivo
+114169,pick-114169-3-95,resto,ice,shot-114169-3-81,media (10-22 pies),rebote ofensivo
+114169,pick-114169-3-97,show,show,shot-114169-3-83,cerca (<10 pies),canasta
+114169,pick-114169-3-98,resto,soft,shot-114169-3-84,media (10-22 pies),rebote defensivo
+114169,pick-114169-3-99,resto,soft,shot-114169-3-85,media (10-22 pies),rebote defensivo
+114169,pick-114169-3-100,show,show,shot-114169-3-86,media (10-22 pies),rebote defensivo
+114169,pick-114169-3-101,resto,soft,shot-114169-3-87,cerca (<10 pies),canasta
+114169,pick-114169-3-102,resto,soft,shot-114169-3-88,triple,canasta
+114169,pick-114169-3-104,resto,soft,shot-114169-3-89,triple,rebote defensivo
+114169,pick-114169-3-105,resto,soft,shot-114169-3-91,cerca (<10 pies),canasta
+114169,pick-114169-3-106,show,show,shot-114169-3-92,cerca (<10 pies),falta
+114169,pick-114169-3-108,show,show,shot-114169-3-93,cerca (<10 pies),canasta
+114169,pick-114169-3-110,resto,switch,shot-114169-3-94,cerca (<10 pies),canasta
+114169,pick-114169-3-111,show,show,shot-114169-3-96,media (10-22 pies),rebote defensivo
+114169,pick-114169-3-112,show,show,shot-114169-3-98,cerca (<10 pies),rebote defensivo
+114169,pick-114169-3-113,resto,soft,shot-114169-3-99,media (10-22 pies),sin rebote registrado
+114169,pick-114169-3-115,resto,soft,shot-114169-3-100,cerca (<10 pies),falta
+114169,pick-114169-3-116,show,show,shot-114169-3-103,triple,canasta
+114169,pick-114169-3-118,resto,soft,shot-114169-3-104,media (10-22 pies),canasta
+114169,pick-114169-3-127,resto,soft,shot-114169-3-105,triple,sin rebote registrado
+114169,pick-114169-3-129,show,show,shot-114169-3-106,media (10-22 pies),canasta
+114169,pick-114169-3-132,show,show,shot-114169-3-107,cerca (<10 pies),rebote defensivo
+114169,pick-114169-4-137,resto,soft,shot-114169-4-110,media (10-22 pies),rebote defensivo
+114169,pick-114169-4-140,resto,soft,shot-114169-4-111,triple,rebote defensivo
+114169,pick-114169-4-143,resto,soft,shot-114169-4-113,triple,rebote defensivo
+114169,pick-114169-4-144,resto,switch,shot-114169-4-115,cerca (<10 pies),canasta
+114169,pick-114169-4-145,resto,switch,shot-114169-4-116,triple,canasta
+114169,pick-114169-4-147,show,show,shot-114169-4-117,cerca (<10 pies),rebote defensivo
+114169,pick-114169-4-148,show,show,shot-114169-4-118,triple,rebote defensivo
+114169,pick-114169-4-149,resto,ice,shot-114169-4-119,triple,canasta
+114169,pick-114169-4-151,resto,switch,shot-114169-4-120,cerca (<10 pies),rebote ofensivo
+114169,pick-114169-4-152,resto,switch,shot-114169-4-121,cerca (<10 pies),canasta
+114169,pick-114169-4-153,resto,switch,shot-114169-4-122,cerca (<10 pies),rebote ofensivo
+114169,pick-114169-4-154,show,show,shot-114169-4-124,cerca (<10 pies),sin rebote registrado
+114169,pick-114169-4-157,resto,switch,shot-114169-4-125,triple,rebote defensivo
+114169,pick-114169-4-160,show,show,shot-114169-4-126,cerca (<10 pies),sin rebote registrado
+114169,pick-114169-4-161,resto,none,shot-114169-4-127,triple,canasta
+114169,pick-114169-4-162,show,show,shot-114169-4-128,triple,rebote ofensivo
+114169,pick-114169-4-163,resto,soft,shot-114169-4-130,cerca (<10 pies),rebote defensivo
+114169,pick-114169-4-164,show,show,shot-114169-4-134,triple,rebote defensivo
+114169,pick-114169-4-165,show,show,shot-114169-4-136,triple,rebote ofensivo
+114169,pick-114169-4-166,show,show,shot-114169-4-137,cerca (<10 pies),canasta
+114169,pick-114169-4-168,resto,switch,shot-114169-4-138,cerca (<10 pies),canasta
+114169,pick-114169-4-169,resto,soft,shot-114169-4-139,triple,rebote defensivo
+114169,pick-114169-4-172,resto,soft,shot-114169-4-141,cerca (<10 pies),canasta
+114169,pick-114169-4-173,resto,soft,shot-114169-4-142,cerca (<10 pies),sin rebote registrado
+114169,pick-114169-4-174,show,show,shot-114169-4-143,cerca (<10 pies),sin rebote registrado
+114234,pick-114234-1-0,resto,soft,shot-114234-1-0,cerca (<10 pies),canasta
+114234,pick-114234-1-1,show,show,shot-114234-1-1,triple,rebote defensivo
+114234,pick-114234-1-2,resto,switch,shot-114234-1-2,cerca (<10 pies),rebote defensivo
+114234,pick-114234-1-5,resto,soft,shot-114234-1-4,cerca (<10 pies),falta
+114234,pick-114234-1-6,resto,soft,shot-114234-1-6,media (10-22 pies),canasta
+114234,pick-114234-1-8,show,show,shot-114234-1-7,triple,canasta
+114234,pick-114234-1-10,resto,soft,shot-114234-1-8,cerca (<10 pies),canasta
+114234,pick-114234-1-14,show,show,shot-114234-1-10,cerca (<10 pies),rebote defensivo
+114234,pick-114234-1-15,show,show,shot-114234-1-12,cerca (<10 pies),rebote defensivo
+114234,pick-114234-1-16,show,show,shot-114234-1-13,cerca (<10 pies),falta
+114234,pick-114234-1-21,resto,soft,shot-114234-1-17,cerca (<10 pies),sin rebote registrado
+114234,pick-114234-1-22,show,show,shot-114234-1-19,triple,rebote defensivo
+114234,pick-114234-1-25,resto,switch,shot-114234-1-21,triple,rebote defensivo
+114234,pick-114234-1-26,show,show,shot-114234-1-22,media (10-22 pies),rebote defensivo
+114234,pick-114234-1-27,resto,soft,shot-114234-1-23,cerca (<10 pies),rebote defensivo
+114234,pick-114234-1-29,resto,soft,shot-114234-1-24,triple,rebote defensivo
+114234,pick-114234-1-32,resto,soft,shot-114234-1-28,cerca (<10 pies),rebote ofensivo
+114234,pick-114234-1-33,show,show,shot-114234-1-30,triple,rebote defensivo
+114234,pick-114234-1-34,show,show,shot-114234-1-32,triple,rebote ofensivo
+114234,pick-114234-1-35,resto,soft,shot-114234-1-33,cerca (<10 pies),canasta
+114234,pick-114234-1-38,resto,soft,shot-114234-1-34,triple,sin rebote registrado
+114234,pick-114234-2-40,show,show,shot-114234-2-36,triple,canasta
+114234,pick-114234-2-41,show,show,shot-114234-2-37,cerca (<10 pies),rebote defensivo
+114234,pick-114234-2-42,show,show,shot-114234-2-40,media (10-22 pies),canasta
+114234,pick-114234-2-44,show,show,shot-114234-2-42,cerca (<10 pies),canasta
+114234,pick-114234-2-45,show,show,shot-114234-2-43,triple,rebote defensivo
+114234,pick-114234-2-47,show,show,shot-114234-2-44,triple,rebote defensivo
+114234,pick-114234-2-49,resto,switch,shot-114234-2-46,triple,rebote ofensivo
+114234,pick-114234-2-51,resto,soft,shot-114234-2-48,cerca (<10 pies),canasta
+114234,pick-114234-2-53,show,show,shot-114234-2-49,media (10-22 pies),rebote defensivo
+114234,pick-114234-2-54,resto,soft,shot-114234-2-50,media (10-22 pies),canasta
+114234,pick-114234-2-55,show,show,shot-114234-2-51,triple,sin rebote registrado
+114234,pick-114234-2-57,show,show,shot-114234-2-54,cerca (<10 pies),canasta
+114234,pick-114234-2-58,resto,switch,shot-114234-2-55,triple,rebote defensivo
+114234,pick-114234-2-59,show,show,shot-114234-2-57,cerca (<10 pies),falta
+114234,pick-114234-2-60,resto,soft,shot-114234-2-58,media (10-22 pies),canasta
+114234,pick-114234-2-61,resto,switch,shot-114234-2-60,triple,rebote defensivo
+114234,pick-114234-2-63,show,show,shot-114234-2-62,cerca (<10 pies),canasta
+114234,pick-114234-2-65,resto,switch,shot-114234-2-63,cerca (<10 pies),canasta
+114234,pick-114234-2-66,show,show,shot-114234-2-64,cerca (<10 pies),canasta
+114234,pick-114234-2-68,resto,soft,shot-114234-2-68,triple,rebote ofensivo
+114234,pick-114234-2-69,resto,soft,shot-114234-2-69,cerca (<10 pies),canasta
+114234,pick-114234-2-70,resto,soft,shot-114234-2-71,cerca (<10 pies),canasta
+114234,pick-114234-3-71,show,show,shot-114234-3-73,triple,canasta
+114234,pick-114234-3-73,show,show,shot-114234-3-76,triple,rebote ofensivo
+114234,pick-114234-3-74,show,show,shot-114234-3-78,media (10-22 pies),canasta
+114234,pick-114234-3-75,resto,soft,shot-114234-3-79,triple,rebote ofensivo
+114234,pick-114234-3-76,show,show,shot-114234-3-81,cerca (<10 pies),falta
+114234,pick-114234-3-77,show,show,shot-114234-3-82,media (10-22 pies),canasta
+114234,pick-114234-3-78,show,show,shot-114234-3-83,triple,sin rebote registrado
+114234,pick-114234-3-83,resto,soft,shot-114234-3-88,triple,canasta
+114234,pick-114234-3-84,show,show,shot-114234-3-89,triple,sin rebote registrado
+114234,pick-114234-3-85,show,show,shot-114234-3-90,cerca (<10 pies),canasta
+114234,pick-114234-3-88,resto,soft,shot-114234-3-92,media (10-22 pies),rebote defensivo
+114234,pick-114234-3-89,show,show,shot-114234-3-93,cerca (<10 pies),canasta
+114234,pick-114234-3-91,show,show,shot-114234-3-94,triple,sin rebote registrado
+114234,pick-114234-3-93,show,show,shot-114234-3-95,triple,rebote defensivo
+114234,pick-114234-3-94,resto,soft,shot-114234-3-96,triple,rebote defensivo
+114234,pick-114234-3-96,show,show,shot-114234-3-99,cerca (<10 pies),canasta
+114234,pick-114234-3-99,resto,soft,shot-114234-3-101,media (10-22 pies),canasta
+114234,pick-114234-3-103,resto,soft,shot-114234-3-102,media (10-22 pies),canasta
+114234,pick-114234-3-104,show,show,shot-114234-3-103,media (10-22 pies),canasta
+114234,pick-114234-3-105,show,show,shot-114234-3-104,cerca (<10 pies),rebote defensivo
+114234,pick-114234-3-106,resto,soft,shot-114234-3-105,triple,rebote ofensivo
+114234,pick-114234-3-109,resto,switch,shot-114234-3-106,triple,sin rebote registrado
+114234,pick-114234-4-111,show,show,shot-114234-4-108,triple,rebote defensivo
+114234,pick-114234-4-112,resto,soft,shot-114234-4-111,cerca (<10 pies),falta
+114234,pick-114234-4-113,show,show,shot-114234-4-112,media (10-22 pies),rebote ofensivo
+114234,pick-114234-4-114,show,show,shot-114234-4-113,cerca (<10 pies),rebote defensivo
+114234,pick-114234-4-119,show,show,shot-114234-4-116,cerca (<10 pies),canasta
+114234,pick-114234-4-121,show,show,shot-114234-4-117,cerca (<10 pies),canasta
+114234,pick-114234-4-122,show,show,shot-114234-4-118,cerca (<10 pies),falta
+114234,pick-114234-4-124,show,show,shot-114234-4-120,media (10-22 pies),rebote defensivo
+114234,pick-114234-4-128,resto,soft,shot-114234-4-123,triple,canasta
+114234,pick-114234-4-130,show,show,shot-114234-4-125,cerca (<10 pies),canasta
+114234,pick-114234-4-131,show,show,shot-114234-4-126,cerca (<10 pies),falta
+114234,pick-114234-4-132,show,show,shot-114234-4-129,media (10-22 pies),rebote defensivo
+114234,pick-114234-4-133,resto,soft,shot-114234-4-131,media (10-22 pies),rebote ofensivo
+114234,pick-114234-4-134,resto,soft,shot-114234-4-132,cerca (<10 pies),falta
+114234,pick-114234-4-137,show,show,shot-114234-4-133,cerca (<10 pies),rebote ofensivo
+114234,pick-114234-4-140,show,show,shot-114234-4-138,media (10-22 pies),rebote ofensivo
+114234,pick-114234-4-141,resto,soft,shot-114234-4-137,cerca (<10 pies),rebote defensivo
+114234,pick-114234-4-142,show,show,shot-114234-4-139,triple,rebote defensivo
+114243,pick-114243-1-2,show,show,shot-114243-1-3,triple,canasta
+114243,pick-114243-1-4,show,show,shot-114243-1-4,media-larga (>22 pies),canasta
+114243,pick-114243-1-5,resto,soft,shot-114243-1-5,triple,rebote defensivo
+114243,pick-114243-1-6,show,show,shot-114243-1-6,triple,rebote defensivo
+114243,pick-114243-1-7,resto,soft,shot-114243-1-10,triple,rebote defensivo
+114243,pick-114243-1-8,resto,soft,shot-114243-1-11,cerca (<10 pies),rebote defensivo
+114243,pick-114243-1-9,resto,soft,shot-114243-1-12,cerca (<10 pies),rebote defensivo
+114243,pick-114243-1-10,resto,soft,shot-114243-1-13,media (10-22 pies),rebote defensivo
+114243,pick-114243-1-11,show,show,shot-114243-1-14,triple,canasta
+114243,pick-114243-1-13,resto,soft,shot-114243-1-15,cerca (<10 pies),canasta
+114243,pick-114243-1-14,resto,soft,shot-114243-1-17,triple,canasta
+114243,pick-114243-1-15,resto,soft,shot-114243-1-18,triple,rebote defensivo
+114243,pick-114243-1-16,resto,none,shot-114243-1-19,cerca (<10 pies),canasta
+114243,pick-114243-1-20,resto,soft,shot-114243-1-24,media (10-22 pies),rebote defensivo
+114243,pick-114243-1-21,show,show,shot-114243-1-26,cerca (<10 pies),sin rebote registrado
+114243,pick-114243-1-23,resto,soft,shot-114243-1-29,triple,rebote ofensivo
+114243,pick-114243-1-24,resto,blitz,shot-114243-1-30,cerca (<10 pies),falta
+114243,pick-114243-1-28,resto,soft,shot-114243-1-31,cerca (<10 pies),sin rebote registrado
+114243,pick-114243-1-29,resto,soft,shot-114243-1-32,cerca (<10 pies),canasta
+114243,pick-114243-1-31,show,show,shot-114243-1-34,triple,rebote defensivo
+114243,pick-114243-1-33,resto,soft,shot-114243-1-35,cerca (<10 pies),rebote defensivo
+114243,pick-114243-2-35,resto,soft,shot-114243-2-39,triple,rebote ofensivo
+114243,pick-114243-2-36,resto,soft,shot-114243-2-40,media (10-22 pies),sin rebote registrado
+114243,pick-114243-2-38,resto,soft,shot-114243-2-41,cerca (<10 pies),rebote defensivo
+114243,pick-114243-2-39,show,show,shot-114243-2-42,cerca (<10 pies),canasta
+114243,pick-114243-2-40,show,show,shot-114243-2-44,media (10-22 pies),rebote ofensivo
+114243,pick-114243-2-41,show,show,shot-114243-2-46,triple,rebote defensivo
+114243,pick-114243-2-42,resto,switch,shot-114243-2-47,cerca (<10 pies),canasta
+114243,pick-114243-2-44,show,show,shot-114243-2-51,triple,rebote defensivo
+114243,pick-114243-2-46,show,show,shot-114243-2-53,triple,rebote ofensivo
+114243,pick-114243-2-47,resto,soft,shot-114243-2-54,cerca (<10 pies),rebote defensivo
+114243,pick-114243-2-49,show,show,shot-114243-2-59,cerca (<10 pies),falta
+114243,pick-114243-2-50,show,show,shot-114243-2-60,media (10-22 pies),rebote ofensivo
+114243,pick-114243-2-54,resto,soft,shot-114243-2-63,media (10-22 pies),canasta
+114243,pick-114243-2-57,show,show,shot-114243-2-64,triple,canasta
+114243,pick-114243-2-58,resto,soft,shot-114243-2-65,media (10-22 pies),rebote defensivo
+114243,pick-114243-2-59,resto,soft,shot-114243-2-67,triple,canasta
+114243,pick-114243-2-60,resto,soft,shot-114243-2-68,media (10-22 pies),rebote ofensivo
+114243,pick-114243-2-61,show,show,shot-114243-2-69,media (10-22 pies),rebote defensivo
+114243,pick-114243-2-62,resto,switch,shot-114243-2-70,triple,rebote defensivo
+114243,pick-114243-3-66,resto,soft,shot-114243-3-75,cerca (<10 pies),canasta
+114243,pick-114243-3-67,show,show,shot-114243-3-76,cerca (<10 pies),rebote defensivo
+114243,pick-114243-3-68,resto,switch,shot-114243-3-77,media (10-22 pies),falta
+114243,pick-114243-3-70,show,show,shot-114243-3-78,cerca (<10 pies),canasta
+114243,pick-114243-3-72,show,show,shot-114243-3-79,cerca (<10 pies),canasta
+114243,pick-114243-3-73,resto,soft,shot-114243-3-80,media (10-22 pies),rebote ofensivo
+114243,pick-114243-3-75,show,show,shot-114243-3-82,triple,rebote defensivo
+114243,pick-114243-3-76,resto,soft,shot-114243-3-83,cerca (<10 pies),rebote defensivo
+114243,pick-114243-3-78,show,show,shot-114243-3-84,triple,canasta
+114243,pick-114243-3-79,show,show,shot-114243-3-87,cerca (<10 pies),falta
+114243,pick-114243-3-81,resto,soft,shot-114243-3-89,triple,canasta
+114243,pick-114243-3-82,resto,soft,shot-114243-3-94,triple,canasta
+114243,pick-114243-3-83,show,show,shot-114243-3-96,triple,canasta
+114243,pick-114243-3-84,resto,soft,shot-114243-3-98,media (10-22 pies),rebote ofensivo
+114243,pick-114243-3-88,resto,soft,shot-114243-3-101,triple,rebote defensivo
+114243,pick-114243-3-89,show,show,shot-114243-3-105,cerca (<10 pies),canasta
+114243,pick-114243-3-90,resto,switch,shot-114243-3-106,cerca (<10 pies),rebote defensivo
+114243,pick-114243-3-91,resto,switch,shot-114243-3-107,cerca (<10 pies),canasta
+114243,pick-114243-3-96,show,show,shot-114243-3-113,cerca (<10 pies),canasta
+114243,pick-114243-3-97,resto,soft,shot-114243-3-117,cerca (<10 pies),canasta
+114243,pick-114243-4-99,resto,soft,shot-114243-4-118,cerca (<10 pies),canasta
+114243,pick-114243-4-100,show,show,shot-114243-4-119,triple,rebote defensivo
+114243,pick-114243-4-102,show,show,shot-114243-4-120,cerca (<10 pies),canasta
+114243,pick-114243-4-103,resto,switch,shot-114243-4-121,triple,rebote defensivo
+114243,pick-114243-4-104,resto,soft,shot-114243-4-123,triple,rebote defensivo
+114243,pick-114243-4-106,resto,soft,shot-114243-4-124,cerca (<10 pies),sin rebote registrado
+114243,pick-114243-4-109,show,show,shot-114243-4-125,cerca (<10 pies),rebote ofensivo
+114243,pick-114243-4-110,show,show,shot-114243-4-129,triple,rebote defensivo
+114243,pick-114243-4-113,show,show,shot-114243-4-130,cerca (<10 pies),sin rebote registrado
+114243,pick-114243-4-115,resto,switch,shot-114243-4-132,cerca (<10 pies),falta
+114243,pick-114243-4-116,show,show,shot-114243-4-133,cerca (<10 pies),sin rebote registrado
+114243,pick-114243-4-118,show,show,shot-114243-4-135,triple,rebote ofensivo
+114243,pick-114243-4-120,resto,switch,shot-114243-4-136,cerca (<10 pies),falta
+114243,pick-114243-4-122,show,show,shot-114243-4-139,triple,rebote ofensivo
+114243,pick-114243-4-125,resto,switch,shot-114243-4-140,triple,sin rebote registrado
+114243,pick-114243-4-127,show,show,shot-114243-4-142,triple,canasta
+114243,pick-114243-4-128,resto,soft,shot-114243-4-143,cerca (<10 pies),rebote defensivo
+114243,pick-114243-4-129,show,show,shot-114243-4-146,cerca (<10 pies),canasta
+114243,pick-114243-4-130,resto,switch,shot-114243-4-148,triple,canasta
+114243,pick-114243-4-131,resto,switch,shot-114243-4-152,triple,rebote defensivo
+114243,pick-114243-4-132,show,show,shot-114243-4-153,triple,canasta
+114243,pick-114243-4-133,show,show,shot-114243-4-154,triple,rebote defensivo
+114243,pick-114243-4-134,show,show,shot-114243-4-155,cerca (<10 pies),rebote defensivo
+114243,pick-114243-4-135,show,show,shot-114243-4-157,cerca (<10 pies),falta
+178442,pick-178442-1-0,resto,soft,shot-178442-1-0,triple,canasta
+178442,pick-178442-1-1,show,show,shot-178442-1-1,triple,rebote defensivo
+178442,pick-178442-1-4,resto,switch,shot-178442-1-2,cerca (<10 pies),canasta
+178442,pick-178442-1-5,resto,soft,shot-178442-1-3,triple,rebote defensivo
+178442,pick-178442-1-6,show,show,shot-178442-1-4,cerca (<10 pies),falta
+178442,pick-178442-1-7,resto,soft,shot-178442-1-5,triple,rebote defensivo
+178442,pick-178442-1-8,resto,ice,shot-178442-1-7,media (10-22 pies),canasta
+178442,pick-178442-1-10,resto,soft,shot-178442-1-8,cerca (<10 pies),rebote defensivo
+178442,pick-178442-1-11,resto,soft,shot-178442-1-9,cerca (<10 pies),rebote defensivo
+178442,pick-178442-1-12,resto,soft,shot-178442-1-11,media (10-22 pies),rebote defensivo
+178442,pick-178442-1-13,show,show,shot-178442-1-12,triple,canasta
+178442,pick-178442-1-14,resto,soft,shot-178442-1-13,cerca (<10 pies),falta
+178442,pick-178442-1-16,resto,soft,shot-178442-1-14,triple,rebote defensivo
+178442,pick-178442-1-17,resto,soft,shot-178442-1-15,triple,sin rebote registrado
+178442,pick-178442-1-19,resto,switch,shot-178442-1-17,cerca (<10 pies),rebote ofensivo
+178442,pick-178442-1-20,show,show,shot-178442-1-18,media (10-22 pies),canasta
+178442,pick-178442-1-22,show,show,shot-178442-1-19,triple,canasta
+178442,pick-178442-1-24,resto,soft,shot-178442-1-20,triple,rebote defensivo
+178442,pick-178442-1-27,resto,switch,shot-178442-1-21,cerca (<10 pies),rebote ofensivo
+178442,pick-178442-1-29,resto,switch,shot-178442-1-23,triple,sin rebote registrado
+178442,pick-178442-1-30,resto,soft,shot-178442-1-26,triple,rebote defensivo
+178442,pick-178442-1-31,show,show,shot-178442-1-28,triple,rebote defensivo
+178442,pick-178442-1-32,show,show,shot-178442-1-32,cerca (<10 pies),canasta
+178442,pick-178442-1-33,resto,soft,shot-178442-1-33,media (10-22 pies),rebote defensivo
+178442,pick-178442-2-35,show,show,shot-178442-2-37,cerca (<10 pies),canasta
+178442,pick-178442-2-37,resto,soft,shot-178442-2-42,cerca (<10 pies),falta
+178442,pick-178442-2-38,show,show,shot-178442-2-43,cerca (<10 pies),canasta
+178442,pick-178442-2-39,resto,soft,shot-178442-2-44,triple,rebote defensivo
+178442,pick-178442-2-41,resto,soft,shot-178442-2-45,cerca (<10 pies),canasta
+178442,pick-178442-2-43,resto,soft,shot-178442-2-46,triple,rebote ofensivo
+178442,pick-178442-2-46,resto,soft,shot-178442-2-48,triple,canasta
+178442,pick-178442-2-47,resto,soft,shot-178442-2-50,triple,rebote defensivo
+178442,pick-178442-2-49,resto,switch,shot-178442-2-51,cerca (<10 pies),rebote defensivo
+178442,pick-178442-2-50,show,show,shot-178442-2-53,triple,canasta
+178442,pick-178442-2-52,resto,soft,shot-178442-2-54,cerca (<10 pies),canasta
+178442,pick-178442-2-53,resto,soft,shot-178442-2-55,media (10-22 pies),falta
+178442,pick-178442-2-55,show,show,shot-178442-2-56,triple,canasta
+178442,pick-178442-2-56,resto,soft,shot-178442-2-57,triple,canasta
+178442,pick-178442-2-57,resto,soft,shot-178442-2-58,cerca (<10 pies),canasta
+178442,pick-178442-2-59,resto,soft,shot-178442-2-59,media (10-22 pies),canasta
+178442,pick-178442-2-60,show,show,shot-178442-2-60,triple,sin rebote registrado
+178442,pick-178442-2-63,show,show,shot-178442-2-62,triple,canasta
+178442,pick-178442-2-65,resto,soft,shot-178442-2-63,cerca (<10 pies),rebote defensivo
+178442,pick-178442-2-66,resto,soft,shot-178442-2-64,triple,rebote defensivo
+178442,pick-178442-2-67,resto,soft,shot-178442-2-65,triple,rebote defensivo
+178442,pick-178442-2-68,show,show,shot-178442-2-66,media-larga (>22 pies),rebote defensivo
+178442,pick-178442-2-69,resto,soft,shot-178442-2-68,media (10-22 pies),falta
+178442,pick-178442-2-72,resto,switch,shot-178442-2-69,cerca (<10 pies),canasta
+178442,pick-178442-2-73,show,show,shot-178442-2-70,triple,canasta
+178442,pick-178442-3-74,resto,soft,shot-178442-3-73,media (10-22 pies),canasta
+178442,pick-178442-3-76,resto,soft,shot-178442-3-76,cerca (<10 pies),rebote defensivo
+178442,pick-178442-3-80,show,show,shot-178442-3-78,media-larga (>22 pies),canasta
+178442,pick-178442-3-82,show,show,shot-178442-3-79,cerca (<10 pies),canasta
+178442,pick-178442-3-83,resto,soft,shot-178442-3-80,cerca (<10 pies),canasta
+178442,pick-178442-3-84,show,show,shot-178442-3-81,triple,rebote ofensivo
+178442,pick-178442-3-87,show,show,shot-178442-3-85,triple,rebote defensivo
+178442,pick-178442-3-88,resto,soft,shot-178442-3-86,media (10-22 pies),rebote defensivo
+178442,pick-178442-3-91,resto,switch,shot-178442-3-90,triple,rebote defensivo
+178442,pick-178442-3-92,resto,soft,shot-178442-3-91,cerca (<10 pies),rebote defensivo
+178442,pick-178442-3-95,resto,soft,shot-178442-3-92,media (10-22 pies),canasta
+178442,pick-178442-3-96,resto,soft,shot-178442-3-94,cerca (<10 pies),canasta
+178442,pick-178442-3-98,resto,soft,shot-178442-3-96,cerca (<10 pies),canasta
+178442,pick-178442-3-102,resto,soft,shot-178442-3-97,triple,rebote defensivo
+178442,pick-178442-3-103,resto,soft,shot-178442-3-98,media (10-22 pies),rebote ofensivo
+178442,pick-178442-3-104,show,show,shot-178442-3-99,cerca (<10 pies),canasta
+178442,pick-178442-3-105,resto,switch,shot-178442-3-100,media (10-22 pies),rebote defensivo
+178442,pick-178442-3-106,resto,switch,shot-178442-3-101,media (10-22 pies),rebote defensivo
+178442,pick-178442-4-109,show,show,shot-178442-4-106,cerca (<10 pies),falta
+178442,pick-178442-4-111,resto,soft,shot-178442-4-108,triple,canasta
+178442,pick-178442-4-113,show,show,shot-178442-4-109,triple,rebote ofensivo
+178442,pick-178442-4-114,resto,soft,shot-178442-4-110,cerca (<10 pies),falta
+178442,pick-178442-4-119,resto,soft,shot-178442-4-112,triple,canasta
+178442,pick-178442-4-121,resto,soft,shot-178442-4-114,media (10-22 pies),canasta
+178442,pick-178442-4-123,resto,soft,shot-178442-4-116,triple,rebote ofensivo
+178442,pick-178442-4-124,resto,soft,shot-178442-4-118,cerca (<10 pies),sin rebote registrado
+178442,pick-178442-4-126,resto,soft,shot-178442-4-120,cerca (<10 pies),rebote ofensivo
+178442,pick-178442-4-129,resto,soft,shot-178442-4-122,triple,rebote ofensivo
+178442,pick-178442-4-130,resto,soft,shot-178442-4-124,triple,rebote defensivo
+178442,pick-178442-4-131,resto,soft,shot-178442-4-125,triple,rebote defensivo
+178442,pick-178442-4-133,resto,soft,shot-178442-4-128,cerca (<10 pies),sin rebote registrado
+178442,pick-178442-4-135,show,show,shot-178442-4-129,cerca (<10 pies),rebote ofensivo
+178442,pick-178442-4-139,show,show,shot-178442-4-132,cerca (<10 pies),rebote defensivo
+178442,pick-178442-4-140,show,show,shot-178442-4-133,triple,canasta
+178442,pick-178442-4-142,resto,soft,shot-178442-4-134,triple,rebote defensivo
+178442,pick-178442-4-144,resto,soft,shot-178442-4-135,cerca (<10 pies),canasta
+178442,pick-178442-4-146,resto,soft,shot-178442-4-136,cerca (<10 pies),canasta
+178442,pick-178442-4-147,show,show,shot-178442-4-137,triple,sin rebote registrado
+178442,pick-178442-5-148,show,show,shot-178442-5-139,triple,canasta
+178442,pick-178442-5-149,resto,switch,shot-178442-5-140,triple,rebote defensivo
+178442,pick-178442-5-152,resto,soft,shot-178442-5-143,media (10-22 pies),rebote defensivo
+178442,pick-178442-5-153,show,show,shot-178442-5-145,triple,canasta
+178442,pick-178442-5-154,resto,soft,shot-178442-5-147,cerca (<10 pies),canasta
+178442,pick-178442-5-155,resto,soft,shot-178442-5-148,cerca (<10 pies),rebote defensivo
+178442,pick-178442-5-157,show,show,shot-178442-5-149,cerca (<10 pies),rebote ofensivo
+178442,pick-178442-5-158,resto,soft,shot-178442-5-151,media (10-22 pies),rebote defensivo
+178442,pick-178442-5-160,resto,soft,shot-178442-5-152,media (10-22 pies),rebote defensivo
+178442,pick-178442-5-163,show,show,shot-178442-5-154,cerca (<10 pies),canasta
+178442,pick-178442-5-164,resto,switch,shot-178442-5-155,triple,rebote defensivo
+178442,pick-178442-5-165,resto,soft,shot-178442-5-156,triple,canasta
+178442,pick-178442-5-166,show,show,shot-178442-5-157,triple,sin rebote registrado
+179612,pick-179612-1-0,show,show,shot-179612-1-0,media (10-22 pies),falta
+179612,pick-179612-1-1,resto,soft,shot-179612-1-2,cerca (<10 pies),rebote defensivo
+179612,pick-179612-1-3,resto,soft,shot-179612-1-4,triple,canasta
+179612,pick-179612-1-4,resto,soft,shot-179612-1-5,cerca (<10 pies),canasta
+179612,pick-179612-1-5,show,show,shot-179612-1-6,triple,rebote defensivo
+179612,pick-179612-1-6,resto,soft,shot-179612-1-7,cerca (<10 pies),canasta
+179612,pick-179612-1-7,show,show,shot-179612-1-9,cerca (<10 pies),canasta
+179612,pick-179612-1-8,show,show,shot-179612-1-10,cerca (<10 pies),rebote defensivo
+179612,pick-179612-1-9,resto,soft,shot-179612-1-11,triple,rebote defensivo
+179612,pick-179612-1-10,resto,soft,shot-179612-1-13,media (10-22 pies),rebote defensivo
+179612,pick-179612-1-11,show,show,shot-179612-1-14,triple,rebote ofensivo
+179612,pick-179612-1-12,resto,switch,shot-179612-1-16,cerca (<10 pies),canasta
+179612,pick-179612-1-14,show,show,shot-179612-1-17,media (10-22 pies),sin rebote registrado
+179612,pick-179612-1-15,resto,soft,shot-179612-1-19,cerca (<10 pies),canasta
+179612,pick-179612-1-16,show,show,shot-179612-1-21,cerca (<10 pies),rebote ofensivo
+179612,pick-179612-1-17,resto,soft,shot-179612-1-28,triple,rebote ofensivo
+179612,pick-179612-1-19,resto,switch,shot-179612-1-29,cerca (<10 pies),canasta
+179612,pick-179612-1-21,show,show,shot-179612-1-31,cerca (<10 pies),canasta
+179612,pick-179612-1-23,show,show,shot-179612-1-33,media (10-22 pies),rebote defensivo
+179612,pick-179612-1-24,show,show,shot-179612-1-34,cerca (<10 pies),rebote defensivo
+179612,pick-179612-1-27,show,show,shot-179612-1-35,media (10-22 pies),canasta
+179612,pick-179612-1-29,resto,soft,shot-179612-1-38,triple,canasta
+179612,pick-179612-2-33,show,show,shot-179612-2-40,triple,canasta
+179612,pick-179612-2-35,show,show,shot-179612-2-41,media (10-22 pies),canasta
+179612,pick-179612-2-39,show,show,shot-179612-2-43,triple,canasta
+179612,pick-179612-2-42,show,show,shot-179612-2-44,triple,sin rebote registrado
+179612,pick-179612-2-44,resto,soft,shot-179612-2-45,triple,rebote defensivo
+179612,pick-179612-2-45,show,show,shot-179612-2-46,media (10-22 pies),rebote ofensivo
+179612,pick-179612-2-47,resto,switch,shot-179612-2-47,triple,canasta
+179612,pick-179612-2-48,show,show,shot-179612-2-48,media (10-22 pies),canasta
+179612,pick-179612-2-49,resto,soft,shot-179612-2-49,cerca (<10 pies),canasta
+179612,pick-179612-2-54,show,show,shot-179612-2-52,media (10-22 pies),canasta
+179612,pick-179612-2-56,show,show,shot-179612-2-53,cerca (<10 pies),canasta
+179612,pick-179612-2-57,resto,soft,shot-179612-2-54,triple,canasta
+179612,pick-179612-2-58,resto,soft,shot-179612-2-55,triple,rebote defensivo
+179612,pick-179612-2-59,resto,soft,shot-179612-2-56,cerca (<10 pies),canasta
+179612,pick-179612-2-63,show,show,shot-179612-2-57,triple,rebote defensivo
+179612,pick-179612-2-67,resto,soft,shot-179612-2-59,cerca (<10 pies),rebote defensivo
+179612,pick-179612-2-70,resto,soft,shot-179612-2-60,cerca (<10 pies),rebote defensivo
+179612,pick-179612-2-71,show,show,shot-179612-2-61,media (10-22 pies),rebote defensivo
+179612,pick-179612-2-72,show,show,shot-179612-2-65,triple,canasta
+179612,pick-179612-2-73,resto,soft,shot-179612-2-66,cerca (<10 pies),falta
+179612,pick-179612-2-76,resto,soft,shot-179612-2-67,media (10-22 pies),rebote defensivo
+179612,pick-179612-2-78,show,show,shot-179612-2-68,triple,canasta
+179612,pick-179612-2-79,resto,soft,shot-179612-2-69,media (10-22 pies),canasta
+179612,pick-179612-2-80,resto,soft,shot-179612-2-70,cerca (<10 pies),rebote ofensivo
+179612,pick-179612-3-81,show,show,shot-179612-3-73,cerca (<10 pies),canasta
+179612,pick-179612-3-82,show,show,shot-179612-3-74,triple,rebote ofensivo
+179612,pick-179612-3-84,show,show,shot-179612-3-75,cerca (<10 pies),canasta
+179612,pick-179612-3-87,show,show,shot-179612-3-77,triple,rebote defensivo
+179612,pick-179612-3-91,show,show,shot-179612-3-78,triple,canasta
+179612,pick-179612-3-92,show,show,shot-179612-3-79,cerca (<10 pies),canasta
+179612,pick-179612-3-93,show,show,shot-179612-3-80,triple,rebote defensivo
+179612,pick-179612-3-94,resto,switch,shot-179612-3-81,cerca (<10 pies),rebote ofensivo
+179612,pick-179612-3-96,show,show,shot-179612-3-83,cerca (<10 pies),canasta
+179612,pick-179612-3-98,resto,soft,shot-179612-3-84,cerca (<10 pies),canasta
+179612,pick-179612-3-100,show,show,shot-179612-3-85,triple,rebote defensivo
+179612,pick-179612-3-101,show,show,shot-179612-3-87,triple,sin rebote registrado
+179612,pick-179612-3-102,show,show,shot-179612-3-88,cerca (<10 pies),falta
+179612,pick-179612-3-103,show,show,shot-179612-3-89,triple,canasta
+179612,pick-179612-3-107,show,show,shot-179612-3-91,cerca (<10 pies),rebote defensivo
+179612,pick-179612-3-108,show,show,shot-179612-3-93,cerca (<10 pies),canasta
+179612,pick-179612-3-111,resto,soft,shot-179612-3-95,triple,rebote defensivo
+179612,pick-179612-3-112,resto,switch,shot-179612-3-96,cerca (<10 pies),canasta
+179612,pick-179612-3-113,show,show,shot-179612-3-97,triple,rebote ofensivo
+179612,pick-179612-3-115,show,show,shot-179612-3-100,triple,canasta
+179612,pick-179612-3-117,show,show,shot-179612-3-101,cerca (<10 pies),falta
+179612,pick-179612-3-118,resto,blitz,shot-179612-3-104,triple,rebote ofensivo
+179612,pick-179612-3-119,show,show,shot-179612-3-106,triple,canasta
+179612,pick-179612-4-122,resto,soft,shot-179612-4-108,triple,rebote defensivo
+179612,pick-179612-4-125,resto,switch,shot-179612-4-109,triple,rebote ofensivo
+179612,pick-179612-4-126,resto,soft,shot-179612-4-112,cerca (<10 pies),sin rebote registrado
+179612,pick-179612-4-127,show,show,shot-179612-4-113,cerca (<10 pies),canasta
+179612,pick-179612-4-128,show,show,shot-179612-4-114,triple,canasta
+179612,pick-179612-4-129,show,show,shot-179612-4-116,triple,falta
+179612,pick-179612-4-130,show,show,shot-179612-4-117,triple,rebote ofensivo
+179612,pick-179612-4-133,show,show,shot-179612-4-120,triple,rebote defensivo
+179612,pick-179612-4-134,resto,soft,shot-179612-4-121,cerca (<10 pies),rebote ofensivo
+179612,pick-179612-4-136,show,show,shot-179612-4-122,triple,rebote defensivo
+179612,pick-179612-4-138,resto,soft,shot-179612-4-123,cerca (<10 pies),canasta
+179612,pick-179612-4-141,show,show,shot-179612-4-128,cerca (<10 pies),falta
+179612,pick-179612-4-142,show,show,shot-179612-4-130,triple,rebote defensivo
+179612,pick-179612-4-143,resto,switch,shot-179612-4-132,media (10-22 pies),sin rebote registrado
+179612,pick-179612-4-144,show,show,shot-179612-4-134,media (10-22 pies),rebote defensivo
+179612,pick-179612-4-146,resto,soft,shot-179612-4-135,triple,rebote defensivo
+179612,pick-179612-4-148,show,show,shot-179612-4-136,media (10-22 pies),canasta
+179612,pick-179612-4-149,show,show,shot-179612-4-138,media (10-22 pies),canasta
+179612,pick-179612-4-150,show,show,shot-179612-4-139,triple,rebote ofensivo
+179612,pick-179612-4-152,show,show,shot-179612-4-144,cerca (<10 pies),rebote defensivo
+184439,pick-184439-1-0,resto,soft,shot-184439-1-0,cerca (<10 pies),canasta
+184439,pick-184439-1-4,resto,soft,shot-184439-1-1,media (10-22 pies),canasta
+184439,pick-184439-1-5,resto,soft,shot-184439-1-2,triple,canasta
+184439,pick-184439-1-6,resto,soft,shot-184439-1-5,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-1-7,resto,soft,shot-184439-1-7,cerca (<10 pies),falta
+184439,pick-184439-1-8,resto,soft,shot-184439-1-9,triple,canasta
+184439,pick-184439-1-11,resto,soft,shot-184439-1-10,media (10-22 pies),canasta
+184439,pick-184439-1-12,resto,soft,shot-184439-1-14,triple,rebote defensivo
+184439,pick-184439-1-18,show,show,shot-184439-1-16,cerca (<10 pies),canasta
+184439,pick-184439-1-19,resto,soft,shot-184439-1-17,cerca (<10 pies),rebote defensivo
+184439,pick-184439-1-20,show,show,shot-184439-1-19,cerca (<10 pies),canasta
+184439,pick-184439-1-22,resto,soft,shot-184439-1-20,cerca (<10 pies),canasta
+184439,pick-184439-1-24,resto,soft,shot-184439-1-23,cerca (<10 pies),rebote defensivo
+184439,pick-184439-1-25,resto,soft,shot-184439-1-25,media (10-22 pies),canasta
+184439,pick-184439-1-26,resto,soft,shot-184439-1-26,cerca (<10 pies),canasta
+184439,pick-184439-1-30,show,show,shot-184439-1-27,cerca (<10 pies),canasta
+184439,pick-184439-1-31,resto,soft,shot-184439-1-28,triple,falta
+184439,pick-184439-1-34,show,show,shot-184439-1-29,media (10-22 pies),rebote ofensivo
+184439,pick-184439-1-35,resto,soft,shot-184439-1-30,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-1-36,show,show,shot-184439-1-32,cerca (<10 pies),rebote defensivo
+184439,pick-184439-2-38,resto,switch,shot-184439-2-34,media (10-22 pies),falta
+184439,pick-184439-2-40,resto,switch,shot-184439-2-35,triple,rebote defensivo
+184439,pick-184439-2-41,resto,soft,shot-184439-2-36,triple,rebote defensivo
+184439,pick-184439-2-44,resto,switch,shot-184439-2-37,cerca (<10 pies),canasta
+184439,pick-184439-2-46,resto,soft,shot-184439-2-40,triple,canasta
+184439,pick-184439-2-48,show,show,shot-184439-2-41,triple,canasta
+184439,pick-184439-2-51,show,show,shot-184439-2-42,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-2-52,resto,soft,shot-184439-2-44,cerca (<10 pies),rebote defensivo
+184439,pick-184439-2-53,resto,ice,shot-184439-2-46,triple,rebote defensivo
+184439,pick-184439-2-54,resto,soft,shot-184439-2-47,media (10-22 pies),rebote defensivo
+184439,pick-184439-2-59,show,show,shot-184439-2-49,media (10-22 pies),rebote ofensivo
+184439,pick-184439-2-60,resto,soft,shot-184439-2-51,media (10-22 pies),canasta
+184439,pick-184439-2-61,resto,soft,shot-184439-2-52,cerca (<10 pies),canasta
+184439,pick-184439-2-63,show,show,shot-184439-2-53,cerca (<10 pies),canasta
+184439,pick-184439-2-66,show,show,shot-184439-2-54,triple,rebote ofensivo
+184439,pick-184439-2-67,show,show,shot-184439-2-55,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-2-69,show,show,shot-184439-2-59,triple,rebote defensivo
+184439,pick-184439-2-70,resto,soft,shot-184439-2-61,cerca (<10 pies),rebote defensivo
+184439,pick-184439-2-72,resto,soft,shot-184439-2-63,cerca (<10 pies),falta
+184439,pick-184439-2-73,resto,soft,shot-184439-2-64,cerca (<10 pies),canasta
+184439,pick-184439-2-77,resto,soft,shot-184439-2-65,triple,rebote defensivo
+184439,pick-184439-2-80,resto,soft,shot-184439-2-67,triple,sin rebote registrado
+184439,pick-184439-2-82,resto,soft,shot-184439-2-68,triple,rebote defensivo
+184439,pick-184439-2-83,resto,soft,shot-184439-2-69,triple,rebote defensivo
+184439,pick-184439-3-85,resto,soft,shot-184439-3-72,media (10-22 pies),canasta
+184439,pick-184439-3-88,resto,soft,shot-184439-3-73,cerca (<10 pies),canasta
+184439,pick-184439-3-92,resto,soft,shot-184439-3-74,media (10-22 pies),rebote defensivo
+184439,pick-184439-3-95,show,show,shot-184439-3-75,cerca (<10 pies),canasta
+184439,pick-184439-3-97,resto,soft,shot-184439-3-76,media (10-22 pies),rebote defensivo
+184439,pick-184439-3-98,resto,soft,shot-184439-3-77,cerca (<10 pies),rebote defensivo
+184439,pick-184439-3-100,resto,soft,shot-184439-3-78,cerca (<10 pies),canasta
+184439,pick-184439-3-102,show,show,shot-184439-3-79,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-3-105,resto,soft,shot-184439-3-81,media (10-22 pies),canasta
+184439,pick-184439-3-106,resto,switch,shot-184439-3-82,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-3-108,resto,soft,shot-184439-3-84,triple,rebote defensivo
+184439,pick-184439-3-112,show,show,shot-184439-3-85,cerca (<10 pies),canasta
+184439,pick-184439-3-113,show,show,shot-184439-3-86,media (10-22 pies),rebote defensivo
+184439,pick-184439-3-114,resto,soft,shot-184439-3-87,triple,rebote defensivo
+184439,pick-184439-3-115,resto,soft,shot-184439-3-90,media (10-22 pies),canasta
+184439,pick-184439-3-116,resto,soft,shot-184439-3-91,triple,rebote ofensivo
+184439,pick-184439-3-119,show,show,shot-184439-3-93,triple,rebote defensivo
+184439,pick-184439-3-120,resto,soft,shot-184439-3-94,cerca (<10 pies),canasta
+184439,pick-184439-3-122,resto,soft,shot-184439-3-95,media (10-22 pies),canasta
+184439,pick-184439-3-125,show,show,shot-184439-3-98,cerca (<10 pies),falta
+184439,pick-184439-3-126,show,show,shot-184439-3-99,triple,sin rebote registrado
+184439,pick-184439-3-129,show,show,shot-184439-3-100,cerca (<10 pies),canasta
+184439,pick-184439-3-130,resto,switch,shot-184439-3-101,cerca (<10 pies),rebote ofensivo
+184439,pick-184439-3-132,resto,switch,shot-184439-3-103,cerca (<10 pies),falta
+184439,pick-184439-3-135,resto,switch,shot-184439-3-105,triple,canasta
+184439,pick-184439-4-136,resto,soft,shot-184439-4-107,cerca (<10 pies),rebote defensivo
+184439,pick-184439-4-137,resto,soft,shot-184439-4-108,triple,rebote defensivo
+184439,pick-184439-4-138,resto,soft,shot-184439-4-109,cerca (<10 pies),canasta
+184439,pick-184439-4-139,resto,switch,shot-184439-4-110,triple,rebote defensivo
+184439,pick-184439-4-140,resto,soft,shot-184439-4-111,cerca (<10 pies),canasta
+184439,pick-184439-4-142,show,show,shot-184439-4-114,triple,canasta
+184439,pick-184439-4-143,resto,soft,shot-184439-4-115,cerca (<10 pies),sin rebote registrado
+184439,pick-184439-4-147,resto,switch,shot-184439-4-118,triple,canasta
+184439,pick-184439-4-148,show,show,shot-184439-4-119,triple,rebote defensivo
+184439,pick-184439-4-150,resto,switch,shot-184439-4-120,media (10-22 pies),rebote defensivo
+184439,pick-184439-4-152,resto,soft,shot-184439-4-121,cerca (<10 pies),canasta
+184439,pick-184439-4-156,show,show,shot-184439-4-123,cerca (<10 pies),canasta
+184439,pick-184439-4-158,resto,soft,shot-184439-4-124,triple,falta
+184439,pick-184439-4-160,resto,switch,shot-184439-4-127,triple,rebote defensivo
+184439,pick-184439-4-161,show,show,shot-184439-4-128,media (10-22 pies),rebote defensivo
+184439,pick-184439-4-166,show,show,shot-184439-4-130,triple,canasta
+184439,pick-184439-4-168,resto,switch,shot-184439-4-131,cerca (<10 pies),rebote defensivo
+184439,pick-184439-4-172,resto,soft,shot-184439-4-132,cerca (<10 pies),canasta
+184439,pick-184439-4-174,show,show,shot-184439-4-133,triple,rebote defensivo
+184439,pick-184439-4-175,resto,soft,shot-184439-4-135,media (10-22 pies),canasta
+188630,pick-188630-1-0,resto,soft,shot-188630-1-3,media (10-22 pies),canasta
+188630,pick-188630-1-2,show,show,shot-188630-1-4,triple,rebote defensivo
+188630,pick-188630-1-3,resto,switch,shot-188630-1-5,cerca (<10 pies),rebote defensivo
+188630,pick-188630-1-4,resto,switch,shot-188630-1-7,triple,canasta
+188630,pick-188630-1-6,resto,soft,shot-188630-1-8,cerca (<10 pies),rebote ofensivo
+188630,pick-188630-1-7,show,show,shot-188630-1-11,triple,canasta
+188630,pick-188630-1-9,show,show,shot-188630-1-13,triple,canasta
+188630,pick-188630-1-11,resto,soft,shot-188630-1-14,media (10-22 pies),rebote defensivo
+188630,pick-188630-1-12,resto,soft,shot-188630-1-16,triple,sin rebote registrado
+188630,pick-188630-1-14,resto,switch,shot-188630-1-17,triple,canasta
+188630,pick-188630-1-17,resto,soft,shot-188630-1-19,cerca (<10 pies),canasta
+188630,pick-188630-1-18,resto,soft,shot-188630-1-21,triple,canasta
+188630,pick-188630-1-25,show,show,shot-188630-1-26,cerca (<10 pies),rebote defensivo
+188630,pick-188630-1-26,resto,switch,shot-188630-1-27,media (10-22 pies),canasta
+188630,pick-188630-1-28,resto,switch,shot-188630-1-28,cerca (<10 pies),canasta
+188630,pick-188630-1-29,show,show,shot-188630-1-32,cerca (<10 pies),canasta
+188630,pick-188630-2-30,resto,soft,shot-188630-2-34,triple,rebote defensivo
+188630,pick-188630-2-31,resto,soft,shot-188630-2-35,triple,rebote defensivo
+188630,pick-188630-2-32,resto,soft,shot-188630-2-37,media (10-22 pies),rebote defensivo
+188630,pick-188630-2-33,resto,switch,shot-188630-2-38,cerca (<10 pies),falta
+188630,pick-188630-2-34,resto,soft,shot-188630-2-39,cerca (<10 pies),falta
+188630,pick-188630-2-35,resto,soft,shot-188630-2-41,cerca (<10 pies),sin rebote registrado
+188630,pick-188630-2-37,resto,soft,shot-188630-2-42,media (10-22 pies),rebote defensivo
+188630,pick-188630-2-38,resto,soft,shot-188630-2-43,cerca (<10 pies),canasta
+188630,pick-188630-2-40,show,show,shot-188630-2-45,cerca (<10 pies),canasta
+188630,pick-188630-2-44,show,show,shot-188630-2-46,cerca (<10 pies),canasta
+188630,pick-188630-2-46,resto,soft,shot-188630-2-48,cerca (<10 pies),rebote ofensivo
+188630,pick-188630-2-48,resto,soft,shot-188630-2-54,triple,rebote defensivo
+188630,pick-188630-2-49,resto,soft,shot-188630-2-55,sin dato de posición,rebote defensivo
+188630,pick-188630-2-50,resto,switch,shot-188630-2-56,triple,canasta
+188630,pick-188630-2-52,resto,soft,shot-188630-2-57,triple,rebote defensivo
+188630,pick-188630-2-53,resto,soft,shot-188630-2-58,cerca (<10 pies),canasta
+188630,pick-188630-2-54,show,show,shot-188630-2-59,triple,sin rebote registrado
+188630,pick-188630-2-56,show,show,shot-188630-2-60,cerca (<10 pies),rebote defensivo
+188630,pick-188630-2-58,resto,soft,shot-188630-2-62,cerca (<10 pies),rebote ofensivo
+188630,pick-188630-3-60,resto,soft,shot-188630-3-67,media (10-22 pies),rebote defensivo
+188630,pick-188630-3-63,resto,soft,shot-188630-3-69,triple,rebote defensivo
+188630,pick-188630-3-65,show,show,shot-188630-3-70,triple,rebote ofensivo
+188630,pick-188630-3-66,show,show,shot-188630-3-73,triple,rebote defensivo
+188630,pick-188630-3-67,show,show,shot-188630-3-75,cerca (<10 pies),rebote defensivo
+188630,pick-188630-3-68,resto,soft,shot-188630-3-76,cerca (<10 pies),canasta
+188630,pick-188630-3-70,resto,switch,shot-188630-3-77,triple,rebote defensivo
+188630,pick-188630-3-72,resto,soft,shot-188630-3-79,cerca (<10 pies),falta
+188630,pick-188630-3-73,resto,switch,shot-188630-3-80,triple,rebote defensivo
+188630,pick-188630-3-75,resto,switch,shot-188630-3-81,triple,canasta
+188630,pick-188630-3-78,resto,switch,shot-188630-3-82,media (10-22 pies),rebote ofensivo
+188630,pick-188630-3-79,resto,soft,shot-188630-3-84,cerca (<10 pies),canasta
+188630,pick-188630-3-80,resto,soft,shot-188630-3-85,triple,canasta
+188630,pick-188630-3-81,resto,switch,shot-188630-3-86,media (10-22 pies),sin rebote registrado
+188630,pick-188630-3-82,show,show,shot-188630-3-87,triple,rebote ofensivo
+188630,pick-188630-3-83,show,show,shot-188630-3-88,cerca (<10 pies),rebote ofensivo
+188630,pick-188630-3-84,resto,soft,shot-188630-3-91,triple,rebote defensivo
+188630,pick-188630-3-86,resto,soft,shot-188630-3-92,triple,canasta
+188630,pick-188630-3-89,show,show,shot-188630-3-93,cerca (<10 pies),falta
+188630,pick-188630-3-90,show,show,shot-188630-3-94,triple,rebote defensivo
+188630,pick-188630-3-92,show,show,shot-188630-3-95,triple,rebote defensivo
+188630,pick-188630-3-93,show,show,shot-188630-3-96,triple,sin rebote registrado
+188630,pick-188630-4-94,show,show,shot-188630-4-98,cerca (<10 pies),rebote ofensivo
+188630,pick-188630-4-95,resto,soft,shot-188630-4-100,triple,canasta
+188630,pick-188630-4-96,resto,soft,shot-188630-4-101,media (10-22 pies),canasta
+188630,pick-188630-4-97,resto,soft,shot-188630-4-103,cerca (<10 pies),canasta
+188630,pick-188630-4-99,show,show,shot-188630-4-104,triple,canasta
+188630,pick-188630-4-100,resto,soft,shot-188630-4-105,cerca (<10 pies),canasta
+188630,pick-188630-4-103,resto,soft,shot-188630-4-106,cerca (<10 pies),falta
+188630,pick-188630-4-104,resto,soft,shot-188630-4-107,sin dato de posición,rebote ofensivo
+188630,pick-188630-4-111,resto,soft,shot-188630-4-109,cerca (<10 pies),rebote ofensivo
+188630,pick-188630-4-112,show,show,shot-188630-4-111,triple,rebote defensivo
+188630,pick-188630-4-113,resto,soft,shot-188630-4-113,cerca (<10 pies),rebote defensivo
+188630,pick-188630-4-114,resto,switch,shot-188630-4-114,triple,rebote defensivo
+188630,pick-188630-4-115,resto,switch,shot-188630-4-115,triple,canasta
+188630,pick-188630-4-116,resto,soft,shot-188630-4-116,cerca (<10 pies),canasta
+188630,pick-188630-4-118,resto,soft,shot-188630-4-118,cerca (<10 pies),canasta
+188630,pick-188630-4-119,resto,soft,shot-188630-4-119,media (10-22 pies),rebote defensivo
+188630,pick-188630-4-122,show,show,shot-188630-4-120,media (10-22 pies),rebote defensivo
+188630,pick-188630-4-124,resto,switch,shot-188630-4-121,cerca (<10 pies),rebote defensivo
+188630,pick-188630-4-125,show,show,shot-188630-4-122,triple,rebote ofensivo
+188630,pick-188630-4-127,resto,soft,shot-188630-4-124,cerca (<10 pies),falta
+188630,pick-188630-4-129,show,show,shot-188630-4-127,triple,canasta
+188630,pick-188630-4-133,show,show,shot-188630-4-129,cerca (<10 pies),canasta
+188630,pick-188630-4-137,resto,soft,shot-188630-4-130,cerca (<10 pies),rebote defensivo
+188630,pick-188630-4-140,resto,switch,shot-188630-4-132,cerca (<10 pies),canasta
