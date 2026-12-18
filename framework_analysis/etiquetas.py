@@ -76,7 +76,7 @@ def medidas_drive(d, TR):
 
 def main(ev_dir, trk_dir, out_dir):
     tiros, drives = [], []
-    for f in sorted(glob.glob(os.path.join(ev_dir, '*dynamic_events*.json'))):
+    for f in sorted(glob.glob(os.path.join(ev_dir, '**', '*dynamic_events*.json'), recursive=True)):
         ev = json.load(open(f, encoding='utf-8'))
         g = int(os.path.basename(f).split('_')[0])
         trk = mp.buscar(trk_dir, f'{g}_tracking_data*.jsonl.gz')

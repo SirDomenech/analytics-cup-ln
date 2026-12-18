@@ -67,7 +67,7 @@ def build(acc, roster):
 
 def coverage(events_glob, acc, shows, ids):
     rows = []
-    for f in glob.glob(events_glob):
+    for f in glob.glob(events_glob, recursive=True):
         for p in json.load(open(f))['picks']:
             rows.append(dict(bd=p.get('ballhandlerDefId'), sd=p.get('screenerDefId'), bt=p.get('bhrDefType'), st=p.get('scrDefType')))
     P = pd.DataFrame(rows)
@@ -106,7 +106,7 @@ def anonymise(ratings, cov):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--res', default='resultados_marco')
-    ap.add_argument('--events', default='data/skillcorner_open_data/json/*_dynamic_events*.json')
+    ap.add_argument('--events', default='data/skillcorner_open_data/json/**/*_dynamic_events*.json')
     ap.add_argument('--roster', required=True, help='private roster.csv: playerId,nombre,equipo,posicion_cancha')
     ap.add_argument('--out', required=True)
     ap.add_argument('--anonymous', action='store_true')

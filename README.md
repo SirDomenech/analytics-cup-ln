@@ -73,6 +73,7 @@ pip install -r requirements.txt
 # data: https://github.com/SkillCorner/opendata-basketball (data/matches/<gameId>/)
 # put *_dynamic_events.json and *_game_data.json in data/skillcorner_open_data/json/
 # and *_tracking_data.jsonl.gz in data/skillcorner_open_data/tracking/
+# (flat or in the per-game subfolders as downloaded: both work)
 cd framework_analysis
 python marco_pipeline.py ../data/skillcorner_open_data/json ../data/skillcorner_open_data/tracking ../results
 python poa.py ../data/skillcorner_open_data/json ../results/shows_roles_fases.csv ../results

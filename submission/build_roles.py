@@ -24,7 +24,7 @@ GAMES = ['191313','114086','114099','114169','114234','114243','178442','179612'
 RNG = np.random.default_rng(2026)
 
 def find(g, kind):
-    hits = sorted(glob.glob(os.path.join(DATA_DIR, f'{g}_{kind}*')))
+    hits = sorted(glob.glob(os.path.join(DATA_DIR, '**', f'{g}_{kind}*'), recursive=True))
     if not hits:
         raise FileNotFoundError(f'Cannot find {g}_{kind}* in {DATA_DIR}')
     return hits[0]

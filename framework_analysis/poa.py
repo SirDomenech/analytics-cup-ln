@@ -26,7 +26,7 @@ N_BOOT, SEMILLA = 2000, 2026
 
 def puntos(ev_dir, d):
     ev = {}
-    for f in glob.glob(os.path.join(ev_dir, '*dynamic_events*.json')):
+    for f in glob.glob(os.path.join(ev_dir, '**', '*dynamic_events*.json'), recursive=True):
         ev[int(os.path.basename(f).split('_')[0])] = json.load(open(f, encoding='utf-8'))
     out = []
     for _, r in d.iterrows():
